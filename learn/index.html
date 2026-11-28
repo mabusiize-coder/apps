@@ -112,6 +112,19 @@ figcaption{font-size:12.5px;line-height:1.7;color:var(--sub);margin-top:8px;padd
 .pbar i{position:absolute;left:0;top:0;bottom:0;background:var(--bk)}
 .ptime{max-width:660px;margin:4px auto 0;display:flex;justify-content:space-between;font:500 11px/1 var(--f-en);color:#aaa}
 .err{color:#c00;font-size:13px}
+.ask{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);background:#fff;padding:7px 12px 6px;font:700 12.5px/1 var(--f-jp);letter-spacing:.06em;text-decoration:none;cursor:pointer;color:var(--ink)}
+.ask::before{content:"?";display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--bk);color:#fff;font:800 11px/1 var(--f-en)}
+.blk .ask{margin:4px 0 10px}
+.qbox{margin-top:30px;border-top:1px solid var(--ink);padding-top:22px}
+.qbox h3{font:800 12px/1 var(--f-en);letter-spacing:.14em;margin:0 0 8px}
+.qbox p{font-size:13px;color:var(--sub);line-height:1.8}
+.qbox textarea{width:100%;min-height:96px;border:1.5px solid var(--ink);padding:10px;font:16px/1.7 var(--f-jp);resize:vertical;border-radius:0}
+.qbox .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.qbox .sug{border:1px solid var(--rule);background:var(--cream);padding:6px 10px;font:500 12.5px/1.4 var(--f-jp);cursor:pointer}
+.qbox .go{margin-left:0;margin-top:12px}
+.selask{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:10;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+body.listening .selask{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
+
 </style>
 </head>
 <body>
@@ -187,10 +200,14 @@ function showLesson(C,IDX,L){
     var f=s.fig&&svg(s.fig.svg), body=paras(s.body), ps=body.split('</p>');
     // 図は最初の段落のあとに置く
     if(f){ps.splice(1,0,'<figure><div class="fg">'+f+'</div>'+(s.fig.cap?'<figcaption>'+esc(s.fig.cap)+'</figcaption>':'')+'</figure>');body=ps.join('</p>');}
-    h+=body+'</section>';});
+    h+=body+'<a class="ask" href="#" data-ask-sec="'+i+'">この節についてClaudeに聞く</a></section>';});
   h+='<div class="keys" data-ch="今日の要点"><h3 class="en">KEY POINTS — 今日の要点</h3><ol>'+L.keys.map(function(k){return '<li>'+esc(k)+'</li>';}).join('')+'</ol></div>';
   var P=L.practice||{};
   h+='<div class="prac" data-ch="今日の課題"><h3 class="en">PRACTICE — 今日の課題</h3><h4>'+esc(P.title)+'</h4>'+paras(P.body)+'<label><input type="checkbox" id="done">やった</label></div>';
+  h+='<div class="qbox" id="qbox"><h3 class="en">QUESTIONS — 質問する</h3><p>気になったこと、分からなかったことを書いて「Claudeに聞く」を押すと、この講の内容を添えてClaudeが開きます。文章を指でなぞって選んでも聞けます。</p>'+
+     '<textarea id="qtext" placeholder="例：サムネで1位と2位の差はどれくらいつければいい？"></textarea><div class="row">'+
+     ['もっと具体例がほしい','自分の動画にどう活かす？','ここが分からなかった：'].map(function(x){return '<button type="button" class="sug">'+x+'</button>';}).join('')+
+     '</div><button type="button" class="go" id="qgo">Claudeに聞く</button></div>';
   if(L.books&&L.books.length){h+='<div class="books"><h3 class="en">BOOKS — もっと深く</h3>';L.books.forEach(function(b){h+='<div><b>『'+esc(b.title)+'』</b> '+esc(b.who)+'<span>'+esc(b.why)+'</span></div>';});h+='</div>';}
   // 前後の講
   var i=IDX.findIndex(function(x){return x.no===L.no;}),pv=IDX[i-1],nx=IDX[i+1],nextPlan=C.lessons[L.no];
@@ -202,10 +219,30 @@ function showLesson(C,IDX,L){
     var ps=M.querySelectorAll('.blk p,.lede p');for(var k=0;k<ps.length;k++){var p=ps[k],x=p.innerHTML.indexOf(esc(t.w));
       if(x>=0){p.innerHTML=p.innerHTML.slice(0,x)+'<span class="term" data-d="'+esc(t.d)+'">'+esc(t.w)+'</span>'+p.innerHTML.slice(x+esc(t.w).length);break;}}});
   M.addEventListener('click',function(e){var t=e.target;
-    if(t.classList.contains('term')){var nx=t.nextElementSibling;if(nx&&nx.classList.contains('tbox'))nx.remove();else t.insertAdjacentHTML('afterend','<span class="tbox">'+esc(t.dataset.d)+'</span>');}
+    if(t.classList.contains('term')){var nx=t.nextElementSibling;if(nx&&nx.classList.contains('tbox'))nx.remove();else t.insertAdjacentHTML('afterend','<span class="tbox">'+esc(t.dataset.d)+' <a href="#" data-ask-term="'+esc(t.textContent)+'">Claudeにもっと聞く</a></span>');}
+    if(t.dataset&&t.dataset.askTerm){e.preventDefault();ask(ctx()+'\n「'+t.dataset.askTerm+'」について、初心者にも分かるように、実例を交えて教えてください。');}
     if(t.tagName==='BUTTON'&&t.parentNode.tagName==='DD'){t.nextElementSibling.hidden=false;t.remove();}});
   var cb=document.getElementById('done');cb.checked=!!store('learn-done-'+L.no);
   cb.addEventListener('change',function(){store('learn-done-'+L.no,cb.checked?'1':'');});
+  // Claudeに聞く：講義の情報を添えて claude.ai を開く（APIキーはページに置かない）
+  function ctx(sec){var t='「毎日の講義」'+B.name+' 第'+L.n+'講「'+L.title+'」を学んでいます。私は映像編集者（YouTubeのゴルフ番組の編集など）で、デザインと映像を基礎から学び直しています。\n';
+    t+='この講の要点：'+L.keys.join('／')+'\n';
+    if(sec)t+='節「'+sec.h+'」の内容：'+String(sec.body).replace(/\n/g,'').slice(0,500)+'\n';
+    return t;}
+  function ask(q){var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);}
+  M.addEventListener('click',function(e){var a=e.target.closest('[data-ask-sec]');if(!a)return;e.preventDefault();
+    var sec=L.sections[+a.dataset.askSec];ask(ctx(sec)+'\nこの節について、プロの視点でもっと深く、具体例を交えて教えてください。私の仕事（YouTube編集・サムネイル）での活かし方も知りたいです。');});
+  var qt=document.getElementById('qtext');
+  M.querySelectorAll('.sug').forEach(function(b){b.addEventListener('click',function(){qt.value=(qt.value?qt.value+'\n':'')+b.textContent;qt.focus();});});
+  document.getElementById('qgo').addEventListener('click',function(){var q=qt.value.trim();if(!q){qt.focus();return;}store('learn-q-'+L.no,'');ask(ctx()+'\n質問：'+q);});
+  qt.value=store('learn-q-'+L.no)||'';qt.addEventListener('input',function(){store('learn-q-'+L.no,qt.value);});
+  var sb=document.createElement('button');sb.className='ask selask';sb.hidden=true;sb.textContent='選んだ部分をClaudeに聞く';document.body.appendChild(sb);
+  var selText='',selSec=null;
+  document.addEventListener('selectionchange',function(){var s=getSelection(),t=s?String(s).trim():'';
+    if(t.length<2||t.length>400||!M.contains(s.anchorNode)){setTimeout(function(){if(!String(getSelection()).trim())sb.hidden=true;},300);return;}
+    selText=t;var bl=s.anchorNode.parentElement&&s.anchorNode.parentElement.closest('section.blk');selSec=bl?L.sections[+bl.id.slice(1)]:null;sb.hidden=false;});
+  sb.addEventListener('mousedown',function(e){e.preventDefault();});
+  sb.addEventListener('click',function(){sb.hidden=true;ask(ctx(selSec)+'\n本文のこの部分について、分かりやすく、具体例を交えて説明してください：「'+selText+'」');});
   if(location.hash){var el=document.querySelector(location.hash);el&&el.scrollIntoView();}
   if(L.audio)player(B,L);
 }
