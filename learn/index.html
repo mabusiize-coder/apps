@@ -186,7 +186,7 @@ function showLesson(C,IDX,L){
   var B=C.books[L.book];document.documentElement.style.setProperty('--bk','var(--'+L.book+')');
   document.title='第'+L.n+'講 '+L.title+'｜'+B.name;
   var h='<div class="cover"><div class="bkline"><span class="chip">'+B.en+'</span>'+esc(B.name)+' ・ '+esc(L.part||'')+'</div>';
-  h+='<div class="no">'+('0'+L.n).slice(-2)+'<small>/ 30</small></div>';
+  h+='<div class="no">'+('0'+L.n).slice(-2)+'<small>/ '+C.lessons.filter(function(x){return x.book===L.book;}).length+'</small></div>';
   if(L.kicker)h+='<div class="kicker">'+esc(L.kicker)+'</div>';
   h+='<h1 class="ttl">'+esc(L.title)+'</h1><div class="lede">'+paras(L.lead)+'</div>';
   if(L.audio)h+='<div class="listen"><div><b>聞いて学ぶ</b><span>約'+Math.round(L.audio.dur/60)+'分。画面を消しても続きます</span><span id="lsn-meta" class="err" hidden></span></div><button class="go" id="go"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>聞く</button></div>';
