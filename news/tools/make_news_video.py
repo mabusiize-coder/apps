@@ -153,11 +153,18 @@ CHUNK_CHARS = 650      # 1回の依頼の上限。長いと後半で声が崩れ
 STYLE = ("朝のニュース番組のアナウンサーとして、明るく落ち着いた声で、テンポよく読み上げてください。"
          "本文は一字一句そのまま読み、付け足しや省略はしないでください。段落の切れ目では少し間をあけてください。\n\n")
 
-def _gemini_once(text, voice=GEMINI_VOICE):
+def _gemini_once(text, voice=GEMINI_VOICE, fresh=False):
     import base64, urllib.request, urllib.error, time
     body = json.dumps({"contents": [{"parts": [{"text": STYLE + text}]}],
                        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}).encode()
+    import hashlib
+    cache = os.environ.get("GEMINI_TTS_CACHE")
+    if cache:   # 同じ文・同じ声の音声は保存しておき、やり直しで回数を使わない
+        os.makedirs(cache, exist_ok=True)
+        cf = os.path.join(cache, hashlib.sha1((voice + STYLE + text).encode()).hexdigest() + ".pcm")
+        if os.path.exists(cf) and not fresh:
+            return np.fromfile(cf, np.int16).astype(np.float32), 24000
     last = None
     for model in GEMINI_MODELS:
         for attempt in range(3):
@@ -168,9 +175,13 @@ def _gemini_once(text, voice=GEMINI_VOICE):
             try:
                 r = json.load(urllib.request.urlopen(req, timeout=300))
                 part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
-                return np.frombuffer(base64.b64decode(part["data"]), np.int16).astype(np.float32), 24000
+                raw = base64.b64decode(part["data"])
+                if cache: open(cf, "wb").write(raw)
+                return np.frombuffer(raw, np.int16).astype(np.float32), 24000
             except urllib.error.HTTPError as e:
-                last = f"{model} {e.code} {e.read()[:300]!r}"
+                msg = e.read()[:600]
+                last = f"{model} {e.code} {msg!r}"
+                if e.code == 429 and b"per day" in msg: break   # 1日の上限なら待たずに次のモデルへ
                 if e.code == 429: time.sleep(25 * (attempt + 1)); continue
                 if e.code >= 500: time.sleep(5); continue
                 break
@@ -218,7 +229,7 @@ def gemini_audio(tracks):
         nchar = sum(len(clean(s)) for _, s in sents)
         x = None
         for attempt in range(2):
-            y, sr = _gemini_once(text, voice_for(tracks[ids[0]]["sec"]))
+            y, sr = _gemini_once(text, voice_for(tracks[ids[0]]["sec"]), fresh=attempt > 0)
             if _looks_ok(y, sr, nchar):
                 x = y; break
             print(f"chunk {ids[0]}-{ids[-1]}: silent/short audio, retry", file=sys.stderr)

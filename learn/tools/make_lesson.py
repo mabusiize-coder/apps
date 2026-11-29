@@ -16,8 +16,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # learn/
 LES = os.path.join(ROOT, "lessons")
 CUR = json.load(open(os.path.join(ROOT, "curriculum.json"), encoding="utf-8"))
 
+# 無料枠は1モデル1日10回。ニュース（7:17）は 2.5 を先に使うので、講義は 3.1 を先に使って枠を分ける
 MODELS = [m for m in os.environ.get("GEMINI_TTS_MODELS",
-          "gemini-2.5-flash-preview-tts,gemini-3.1-flash-tts-preview").split(",") if m]
+          "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m]
 VOICE = {"design": os.environ.get("LEARN_VOICE_DESIGN", "Kore"),     # デザインの本＝女性の声
          "video": os.environ.get("LEARN_VOICE_VIDEO", "Charon")}     # 映像の本＝男性の声
 CHUNK = 650   # 1回に読ませる上限の字数。長いと後半で声が崩れる
@@ -104,7 +105,9 @@ def gemini(text, voice):
                 x = np.frombuffer(base64.b64decode(c["content"]["parts"][0]["inlineData"]["data"]), np.int16)
                 return x.astype(np.float32), 24000
             except urllib.error.HTTPError as e:
-                errs.append(f"{model} {e.code} {e.read()[:200]!r}")
+                msg = e.read()[:600]
+                errs.append(f"{model} {e.code} {msg[:200]!r}")
+                if e.code == 429 and b"per day" in msg: break   # 1日の上限なら待たずに次のモデルへ
                 if e.code == 429: time.sleep(25 * (attempt + 1)); continue
                 if e.code >= 500: time.sleep(5); continue
                 break
