@@ -150,12 +150,11 @@ VOICES = {"": GEMINI_VOICE, "politics": "Charon", "football": "Leda", "art": "Ia
 VOICES.update(dict(kv.split("=", 1) for kv in os.environ.get("GEMINI_TTS_VOICES", "").split(",") if "=" in kv))
 def voice_for(sec): return VOICES.get(sec or "", GEMINI_VOICE)
 CHUNK_CHARS = 650      # 1回の依頼の上限。長いと後半で声が崩れるので短く（約1.5分）
-STYLE = ("朝のニュース番組のアナウンサーとして、明るく落ち着いた声で、テンポよく読み上げてください。"
-         "本文は一字一句そのまま読み、付け足しや省略はしないでください。段落の切れ目では少し間をあけてください。\n\n")
+# 読み方の指示は送らない（指示文を本文と一緒に送ると、Gemini がそれまで読み上げてしまうことがある）
 
 def _gemini_once(text, voice=GEMINI_VOICE):
     import base64, urllib.request, urllib.error, time
-    body = json.dumps({"contents": [{"parts": [{"text": STYLE + text}]}],
+    body = json.dumps({"contents": [{"parts": [{"text": text}]}],
                        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}).encode()
     last = None

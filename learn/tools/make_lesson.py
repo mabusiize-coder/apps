@@ -21,8 +21,7 @@ MODELS = [m for m in os.environ.get("GEMINI_TTS_MODELS",
 VOICE = {"design": os.environ.get("LEARN_VOICE_DESIGN", "Kore"),     # デザインの本＝女性の声
          "video": os.environ.get("LEARN_VOICE_VIDEO", "Charon")}     # 映像の本＝男性の声
 CHUNK = 650   # 1回に読ませる上限の字数。長いと後半で声が崩れる
-STYLE = ("講義をする先生として、落ち着いたやわらかい声で、聞き取りやすく、少しゆっくり読み上げてください。"
-         "本文は一字一句そのまま読み、付け足しや省略はしないでください。段落の切れ目では少し間をあけてください。\n\n")
+# 読み方の指示は送らない（指示文を本文と一緒に送ると、Gemini がそれまで読み上げてしまうことがある）
 
 BAD_SVG = re.compile(r"<script|<foreignObject|<image|<iframe|<a[\s>]|href|\son\w+\s*=|url\(|javascript:|<style", re.I)
 
@@ -87,7 +86,7 @@ def script(d):
 
 
 def gemini(text, voice):
-    body = json.dumps({"contents": [{"parts": [{"text": STYLE + text}]}],
+    body = json.dumps({"contents": [{"parts": [{"text": text}]}],
                        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}).encode()
     errs = []
