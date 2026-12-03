@@ -1,0 +1,139 @@
+{
+ "no": 7,
+ "book": "design",
+ "n": 4,
+ "part": "第1部 デザインの考え方",
+ "date": "2026-12-04",
+ "title": "制約が良いデザインを生む",
+ "kicker": "決めごとは、自由を奪わない",
+ "lead": "白い画面を前にして、何から手をつけていいか分からない。書体も色も、選び放題なのに、なぜか手が止まる。今日はその理由と、抜け出し方を話す。答えは少し意外かもしれない。自由を減らすことだ。作り始める前に、使う数と比率とルールを決めてしまう。前回は、うまいデザインから数字を拾う方法を話した。今日は、その数字を自分の決めごとに変えていく。決めごとがあると、迷いが減って、速く、しかも揃って見えるようになる。",
+ "review": [
+  {
+   "q": "模写で数字を拾うとき、とくに大事だと話したのは何だったか。",
+   "a": "主役の文字が、脇役の文字の何倍の大きさかという倍率。うまいものほど、この差が思い切って大きい。"
+  },
+  {
+   "q": "うまくいかないとき、目を細めて見るのは何のためだったか。",
+   "a": "細かいところがぼやけて、大きさと明るさの差だけが残るから。1位が最初に目に入るかを確かめられる。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "自由すぎると、手が止まる",
+   "body": "アメリカの家具デザイナー、チャールズ・イームズは、デザインについての有名な問答の中で、デザインは制約に大きく左右されると答えている。制約とは、決まりごとや、できないことのことだ。普通は、邪魔なものだと思われている。\n絵本作家のドクター・スースには、よく知られた話がある。編集者のベネット・サーフと、たった五十種類の単語だけで本を一冊書けるかと賭けをした。そうして一九六〇年に生まれたのが、『緑のたまごとハム』だ。この本は、今もアメリカで最も売れた絵本の一つに数えられている。\n制約があると、考える場所がはっきりする。何でも使えるときは、何を選んでも正解に見えて、決められない。冷蔵庫の残り物で作る料理が、意外とおいしいのに似ている。材料が限られているから、工夫に頭を使える。\nデザインでも同じだ。素人は、何でも使える状態で作り始める。プロは、まず自分で枠をはめる。その枠の中で、いちばん良い答えを探す。\n俳句が五七五の十七音しかないのに、何百年も新しい句が生まれ続けているのも、同じ理由だと思う。枠が決まっているから、言葉を選ぶことだけに集中できる。",
+   "fig": {
+    "cap": "選べる数が多いほど迷う。先に絞ると、早く決まり、自然に揃う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"150\" y=\"52\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">選べる数が無限</text><text x=\"450\" y=\"52\" font-size=\"20\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"700\">選べる数は3つ</text><circle cx=\"110\" cy=\"231\" r=\"9\" fill=\"#C9C2B6\"/><rect x=\"136\" y=\"226\" width=\"16\" height=\"16\" fill=\"#555\"/><polygon points=\"205,72 216,94 194,94\" fill=\"#555\"/><circle cx=\"191\" cy=\"139\" r=\"14\" fill=\"#1F4FD8\"/><rect x=\"175\" y=\"207\" width=\"26\" height=\"26\" fill=\"#555\"/><polygon points=\"213,109 222,127 204,127\" fill=\"#1F4FD8\"/><circle cx=\"183\" cy=\"179\" r=\"7\" fill=\"#141414\"/><rect x=\"214\" y=\"89\" width=\"15\" height=\"15\" fill=\"#1F4FD8\"/><polygon points=\"127,73 141,101 113,101\" fill=\"#F4C744\"/><circle cx=\"202\" cy=\"179\" r=\"13\" fill=\"#141414\"/><rect x=\"142\" y=\"218\" width=\"18\" height=\"18\" fill=\"#555\"/><polygon points=\"143,95 152,113 134,113\" fill=\"#E8452C\"/><circle cx=\"176\" cy=\"135\" r=\"13\" fill=\"#F4C744\"/><rect x=\"236\" y=\"227\" width=\"27\" height=\"27\" fill=\"#F4C744\"/><polygon points=\"179,166 191,190 167,190\" fill=\"#C9C2B6\"/><circle cx=\"186\" cy=\"229\" r=\"10\" fill=\"#555\"/><rect x=\"127\" y=\"78\" width=\"19\" height=\"19\" fill=\"#F4C744\"/><polygon points=\"228,155 236,171 220,171\" fill=\"#C9C2B6\"/><circle cx=\"232\" cy=\"247\" r=\"11\" fill=\"#1F4FD8\"/><rect x=\"108\" y=\"97\" width=\"29\" height=\"29\" fill=\"#E8452C\"/><polygon points=\"213,191 225,215 201,215\" fill=\"#E8452C\"/><circle cx=\"67\" cy=\"185\" r=\"7\" fill=\"#1F4FD8\"/><text x=\"150\" y=\"300\" font-size=\"18\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"400\">迷って、止まる</text><line x1=\"300\" y1=\"70\" x2=\"300\" y2=\"300\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"370\" y=\"140\" width=\"50\" height=\"50\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"435\" y=\"140\" width=\"50\" height=\"50\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"500\" y=\"140\" width=\"50\" height=\"50\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"450\" y=\"300\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"400\">すぐ決まり、揃う</text></svg>"
+   }
+  },
+  {
+   "h": "作る前に、五つを決める",
+   "body": "では、何を決めればいいのか。最初は五つで十分だと思う。\n一つめは書体。二つまでにする。見出し用と本文用だ。二つめは文字の大きさ。大、中、小の三段階くらい。三つめは色。黒や白などの基本の色に、強調の色を一つだけ。四つめは余白。使う幅を、たとえば八の倍数のように、決めた刻みの中からだけ選ぶ。五つめは揃える線。左端なのか、中心なのか、どこに揃えるかを先に決める。\n第2講で、安っぽさの正体は、ずれと数の多さと中途半端な差だと話した。この五つの決めごとは、その三つを作る前に防ぐためのものだ。あとから点検して直すより、最初から起きないようにするほうがずっと楽だ。\n数字は、前回の模写で拾ったものを使えばいい。うまいお手本の余白や倍率を、そのまま自分の決めごとの最初の値にする。決めごとは、ゼロから考えなくていい。\n一つだけ注意がある。決めるのは、作り始める前だ。途中で決めようとすると、もう作ったものに引っぱられて、決めごとが言い訳になってしまう。最初の五分で決めて、紙かメモに書き出しておく。頭の中に置いておくだけだと、忙しくなったときに必ず忘れる。",
+   "fig": {
+    "cap": "書体・文字の大きさ・色・余白・揃える線。作る前に5つを決めておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"90\" y=\"30\" width=\"420\" height=\"280\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"90\" y=\"30\" width=\"420\" height=\"50\" fill=\"#E8452C\"/><text x=\"300\" y=\"63\" font-size=\"22\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">作る前の決めごと</text><text x=\"120\" y=\"111\" font-size=\"18\" fill=\"#555\" text-anchor=\"start\" font-weight=\"400\">書体</text><text x=\"480\" y=\"111\" font-size=\"19\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">2つまで</text><line x1=\"110\" y1=\"126\" x2=\"490\" y2=\"126\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"120\" y=\"157\" font-size=\"18\" fill=\"#555\" text-anchor=\"start\" font-weight=\"400\">文字の大きさ</text><text x=\"480\" y=\"157\" font-size=\"19\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">3段階</text><line x1=\"110\" y1=\"172\" x2=\"490\" y2=\"172\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"120\" y=\"203\" font-size=\"18\" fill=\"#555\" text-anchor=\"start\" font-weight=\"400\">色</text><text x=\"480\" y=\"203\" font-size=\"19\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">基本色＋強調1色</text><line x1=\"110\" y1=\"218\" x2=\"490\" y2=\"218\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"120\" y=\"249\" font-size=\"18\" fill=\"#555\" text-anchor=\"start\" font-weight=\"400\">余白</text><text x=\"480\" y=\"249\" font-size=\"19\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">決めた刻みだけ</text><line x1=\"110\" y1=\"264\" x2=\"490\" y2=\"264\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"120\" y=\"295\" font-size=\"18\" fill=\"#555\" text-anchor=\"start\" font-weight=\"400\">揃える線</text><text x=\"480\" y=\"295\" font-size=\"19\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">左端と中心</text></svg>"
+   }
+  },
+  {
+   "h": "デザインシステムという考え方",
+   "body": "決めごとをもっと大きく育てたものが、デザインシステムだ。会社やサービスが、色、書体、余白、ボタンの形などを一つの決まりとしてまとめたもの。たとえばグーグルは、マテリアルデザインという名前で、その決まりを公開している。余白や大きさを八の倍数で決めるのも、その一つだ。\nなぜ、大きな会社はわざわざ決まりを作るのか。何十人、何百人で作っても、同じサービスに見えるようにするためだ。一人ひとりが自由に作ると、画面ごとに少しずつ違うものになる。それは、さっき話した小さな違和感の合計になる。\nアメリカのブラッド・フロストは、この組み立て方を、原子と分子にたとえた。色や書体のような小さな部品が原子。それを組み合わせたボタンや入力欄が分子。さらにまとめたカードが、もっと大きな部品になり、最後に画面になる。レゴブロックに近い。形の決まったブロックを組むから、何を作っても、どこか同じ世界のものに見える。\n一人で作るときも、この考え方は使える。自分専用の小さなデザインシステムを持つ、ということだ。Figmaなら、よく使う色と文字の設定を登録しておけば、毎回同じものを一回で呼び出せる。",
+   "fig": {
+    "cap": "色と書体からボタン、カード、画面へ。決まった部品を組むから全体が揃う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">小さな部品から、画面を組み立てる</text><rect x=\"30\" y=\"100\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"90\" y=\"275\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">色・書体</text><polygon points=\"158,158 172,165 158,172\" fill=\"#141414\"/><rect x=\"170\" y=\"100\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"230\" y=\"275\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">ボタン</text><polygon points=\"298,158 312,165 298,172\" fill=\"#141414\"/><rect x=\"310\" y=\"100\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"370\" y=\"275\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">カード</text><polygon points=\"438,158 452,165 438,172\" fill=\"#141414\"/><rect x=\"450\" y=\"100\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"510\" y=\"275\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">画面</text><circle cx=\"70\" cy=\"140\" r=\"16\" fill=\"#E8452C\"/><circle cx=\"110\" cy=\"140\" r=\"16\" fill=\"#141414\"/><text x=\"90\" y=\"205\" font-size=\"30\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">Aa</text><rect x=\"190\" y=\"148\" width=\"80\" height=\"34\" rx=\"17\" fill=\"#E8452C\"/><text x=\"230\" y=\"171\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">押す</text><rect x=\"325\" y=\"105\" width=\"90\" height=\"120\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"335\" y=\"115\" width=\"70\" height=\"44\" fill=\"#C9C2B6\"/><line x1=\"335\" y1=\"172\" x2=\"400\" y2=\"172\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"335\" y=\"192\" width=\"50\" height=\"22\" rx=\"11\" fill=\"#E8452C\"/><rect x=\"462\" y=\"100\" width=\"44\" height=\"62\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"468\" y=\"106\" width=\"32\" height=\"22\" fill=\"#C9C2B6\"/><rect x=\"468\" y=\"144\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#E8452C\"/><rect x=\"512\" y=\"100\" width=\"44\" height=\"62\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"518\" y=\"106\" width=\"32\" height=\"22\" fill=\"#C9C2B6\"/><rect x=\"518\" y=\"144\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#E8452C\"/><rect x=\"462\" y=\"170\" width=\"44\" height=\"62\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"468\" y=\"176\" width=\"32\" height=\"22\" fill=\"#C9C2B6\"/><rect x=\"468\" y=\"214\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#E8452C\"/><rect x=\"512\" y=\"170\" width=\"44\" height=\"62\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"518\" y=\"176\" width=\"32\" height=\"22\" fill=\"#C9C2B6\"/><rect x=\"518\" y=\"214\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#E8452C\"/></svg>"
+   }
+  },
+  {
+   "h": "迷いが減ると、速く揃う",
+   "body": "イタリア出身のデザイナー、マッシモ・ヴィネリは、書体はほんの数種類あれば十分だと言い続けた人だ。ニューヨークの地下鉄の案内表示や、たくさんの企業のロゴを、限られた書体で作っている。選ぶ時間を、中身を考える時間に回したのだと思う。\n決めごとの効き目は、三つある。一つめは速さ。毎回、書体や色を選び直さなくていい。二つめは揃うこと。何枚作っても、同じ人が作ったように見える。三つめは、人に頼みやすいことだ。\nYouTubeのサムネイルで考えると分かりやすい。文字の位置、帯の色、書体、人物の置き方を決めておく。すると、一覧に並んだときに、ひと目でこのチャンネルだと分かるようになる。看板のような役目を果たす。\nなみきゴルフのように外注の編集者が関わる場合、この決めごとは指示書になる。いい感じに揃えてください、と頼むより、帯は赤で下に、文字は白の太いゴシックで二行まで、と書いた一枚を渡すほうが、一回で近いものが返ってくる。直しのやりとりも減る。",
+   "fig": {
+    "cap": "決めごとがあると、何枚並べても同じチャンネルのサムネイルに見える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"30\" y=\"50\" font-size=\"18\" fill=\"#555\" text-anchor=\"start\" font-weight=\"700\">決めごとなし</text><text x=\"30\" y=\"195\" font-size=\"18\" fill=\"#E8452C\" text-anchor=\"start\" font-weight=\"700\">決めごとあり</text><rect x=\"30\" y=\"62\" width=\"160\" height=\"90\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"120\" y=\"68\" width=\"60\" height=\"22\" fill=\"#1F4FD8\"/><rect x=\"40\" y=\"125\" width=\"90\" height=\"16\" fill=\"#F4C744\"/><rect x=\"220\" y=\"62\" width=\"160\" height=\"90\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"260\" y=\"95\" width=\"80\" height=\"30\" fill=\"#E8452C\"/><rect x=\"410\" y=\"62\" width=\"160\" height=\"90\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"420\" y=\"70\" width=\"50\" height=\"14\" fill=\"#FFFFFF\"/><rect x=\"490\" y=\"120\" width=\"70\" height=\"26\" fill=\"#1F4FD8\"/><rect x=\"30\" y=\"207\" width=\"160\" height=\"90\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"30\" y=\"257\" width=\"160\" height=\"40\" fill=\"#E8452C\"/><rect x=\"42\" y=\"268\" width=\"100\" height=\"18\" fill=\"#FFFFFF\"/><circle cx=\"160\" cy=\"235\" r=\"16\" fill=\"#141414\"/><rect x=\"220\" y=\"207\" width=\"160\" height=\"90\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"220\" y=\"257\" width=\"160\" height=\"40\" fill=\"#E8452C\"/><rect x=\"232\" y=\"268\" width=\"100\" height=\"18\" fill=\"#FFFFFF\"/><circle cx=\"350\" cy=\"235\" r=\"16\" fill=\"#141414\"/><rect x=\"410\" y=\"207\" width=\"160\" height=\"90\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"410\" y=\"257\" width=\"160\" height=\"40\" fill=\"#E8452C\"/><rect x=\"422\" y=\"268\" width=\"100\" height=\"18\" fill=\"#FFFFFF\"/><circle cx=\"540\" cy=\"235\" r=\"16\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "決めごとは、育てて、破る",
+   "body": "一つ気をつけたいことがある。決めごとは、檻ではない。\n作っているうちに、どうしても合わない場面が出てくる。そのときは、決めごとのほうを直していい。三段階では足りなければ、四段階にする。直したら、表に書き足しておく。こうして、決めごとは少しずつ自分の仕事に合った形に育っていく。\nもう一つ、わざと破るという使い方もある。第2講で、揃えるか、大きく崩すかの二択だと話した。決めごとがあるからこそ、破ったところが目立つ。いつも赤一色の強調なのに、特別な回だけ金色にする。すると、それだけで今回は何か違うと伝わる。ただし、破るのは一か所だけにしておく。全部を破ったら、それはただのばらばらだ。\n決めごとは、スマホのメモ一枚で始められる。書体、大きさ、色、余白、揃える線。この五行を書いて、次の仕事でまず開く。それだけで、作り始めの迷いがかなり減るはずだ。最初から完璧な表を作ろうとしないこと。使いながら直していくくらいが、ちょうどいいと思う。",
+   "fig": {
+    "cap": "合わなければ直して育てる。破るときは一か所だけ、理由を持って破る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"60\" y=\"40\" width=\"280\" height=\"260\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"200\" y=\"78\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">決めごと表</text><text x=\"90\" y=\"125\" font-size=\"18\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"400\">書体は2つ</text><text x=\"90\" y=\"170\" font-size=\"18\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"400\">文字は3段階</text><text x=\"90\" y=\"215\" font-size=\"18\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"400\">強調は赤だけ</text><text x=\"90\" y=\"260\" font-size=\"18\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"400\">左端は1本の線</text><line x1=\"85\" y1=\"209\" x2=\"230\" y2=\"209\" stroke=\"#E8452C\" stroke-width=\"3\"/><rect x=\"380\" y=\"150\" width=\"180\" height=\"60\" fill=\"#E8452C\"/><text x=\"470\" y=\"187\" font-size=\"20\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">あえて破る</text><line x1=\"250\" y1=\"209\" x2=\"372\" y2=\"180\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"470\" y=\"245\" font-size=\"17\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"400\">理由を書いて更新</text><text x=\"470\" y=\"120\" font-size=\"17\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"400\">例外は1か所</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "制約は邪魔ではなく、考える場所をはっきりさせる。プロは作る前に自分で枠をはめる",
+  "書体・文字の大きさ・色・余白・揃える線の5つを先に決めると、速く、揃い、人に頼みやすくなる",
+  "決めごとは使いながら直して育てる。破るときは一か所だけ、わざと破る"
+ ],
+ "practice": {
+  "title": "サムネイルの決めごと表",
+  "body": "自分のチャンネルか、担当している動画のサムネイルを最近のものから6枚並べてください。使われている書体、文字の大きさの段階、色、文字の位置を書き出し、ばらついている所に印をつけます。次に、書体・文字の大きさ・色・余白・揃える線の5行で決めごと表を作ります。最後に、その表だけを見て1枚作り直し、元の6枚と並べて、揃って見えるかを確かめましょう。15分ほどです。"
+ },
+ "books": [
+  {
+   "title": "Atomic Design 堅牢で使いやすいUIを効率良く設計・実装する",
+   "who": "五藤佑典",
+   "why": "小さな部品から画面を組み立てるデザインシステムの考え方を、実例とともに日本語で学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "制約",
+   "d": "使える数や形、時間などにかかる決まりや限り。デザインでは、自分で先に決める決めごともこれにあたる。"
+  },
+  {
+   "w": "デザインシステム",
+   "d": "色、書体、余白、ボタンなどの部品と、その使い方の決まりをまとめたもの。大勢で作っても見た目と使い心地が揃う。"
+  },
+  {
+   "w": "マテリアルデザイン",
+   "d": "グーグルが公開しているデザインの決まりの集まり。アンドロイドのアプリなどで広く使われ、余白は8の倍数を基本にする。"
+  },
+  {
+   "w": "マッシモ・ヴィネリ",
+   "d": "イタリア出身でニューヨークで活躍したデザイナー。少ない書体で多くの仕事をこなし、ニューヨーク地下鉄の案内表示にも関わった。"
+  }
+ ],
+ "audio": {
+  "src": "007.mp3",
+  "dur": 519.3,
+  "engine": "gemini:Kore",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 40.44,
+    "title": "おさらい"
+   },
+   {
+    "t": 68.44,
+    "title": "自由すぎると、手が止まる"
+   },
+   {
+    "t": 150.8,
+    "title": "作る前に、五つを決める"
+   },
+   {
+    "t": 230.56,
+    "title": "デザインシステムという考え方"
+   },
+   {
+    "t": 310.72,
+    "title": "迷いが減ると、速く揃う"
+   },
+   {
+    "t": 374.41,
+    "title": "決めごとは、育てて、破る"
+   },
+   {
+    "t": 448.77,
+    "title": "今日の要点"
+   },
+   {
+    "t": 475.09,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
