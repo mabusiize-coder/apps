@@ -1,0 +1,151 @@
+{
+ "no": 9,
+ "book": "design",
+ "n": 5,
+ "part": "第2部 配置と余白",
+ "date": "2026-12-06",
+ "title": "4つの原則：近接・整列・反復・対比",
+ "kicker": "名前を知ると、見えてくる",
+ "lead": "今日から第2部、配置と余白に入る。最初に覚えたいのは、4つの原則だ。近接、整列、反復、対比。どんなレイアウトも、ほとんどがこの4つの組み合わせでできている。第1部では、伝わる順番を決めること、数を絞ること、決めごとを作ることを話してきた。今日の4つは、それを画面の上で実際に形にするための道具だ。一つずつ、何をするものか、どう使うかを見ていく。",
+ "review": [
+  {
+   "q": "作り始める前に決めておく五つの決めごとは何だったか。",
+   "a": "書体、文字の大きさ、色、余白、揃える線。この五つを先に決めると、速く、揃い、人に頼みやすくなる。"
+  },
+  {
+   "q": "見出しを本文より少しだけ大きくするのが、良くないのはなぜか。",
+   "a": "見る人には、違うのか同じなのか分からないから。分からない差は、違和感になって安っぽく見える。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "名前を知ると、見えてくる",
+   "body": "今日の話は、ロビン・ウィリアムズの『ノンデザイナーズ・デザインブック』がもとになっている。デザイナーではない人のために書かれた、世界中で読まれてきた入門書だ。\nこの本は、ちょっと変わった話から始まる。著者は昔、ジョシュアツリーという木の図鑑をもらった。名前と姿を覚えたあと外に出ると、近所のあちこちにその木が生えていた。前からずっとそこにあったのに、名前を知るまで見えていなかったのだ。\nデザインの原則も同じだと、著者は言う。近接、整列、反復、対比。この4つの名前を知ると、うまいデザインのどこが効いているのかが、急に見えるようになる。\nそれぞれを一言でいうと、近接はまとめること。整列はそろえること。反復はくり返すこと。対比は差をつけること。どれも当たり前に聞こえる。でも、当たり前のことを全部できている作品は、意外なほど少ない。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"30\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"172\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"314\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"456\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"46\" y=\"76\" width=\"82\" height=\"10\" fill=\"#E8452C\"/><rect x=\"46\" y=\"90\" width=\"82\" height=\"8\" fill=\"#555\"/><rect x=\"46\" y=\"104\" width=\"82\" height=\"8\" fill=\"#555\"/><rect x=\"46\" y=\"152\" width=\"82\" height=\"10\" fill=\"#E8452C\"/><rect x=\"46\" y=\"166\" width=\"82\" height=\"8\" fill=\"#555\"/><rect x=\"46\" y=\"180\" width=\"82\" height=\"8\" fill=\"#555\"/><line x1=\"190\" y1=\"66\" x2=\"190\" y2=\"220\" stroke=\"#E8452C\" stroke-width=\"3\"/><rect x=\"190\" y=\"76\" width=\"72\" height=\"12\" fill=\"#141414\"/><rect x=\"190\" y=\"98\" width=\"86\" height=\"8\" fill=\"#555\"/><rect x=\"190\" y=\"112\" width=\"60\" height=\"8\" fill=\"#555\"/><rect x=\"190\" y=\"134\" width=\"86\" height=\"46\" fill=\"#C9C2B6\"/><rect x=\"190\" y=\"190\" width=\"50\" height=\"8\" fill=\"#555\"/><rect x=\"330\" y=\"66\" width=\"82\" height=\"44\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"338\" y=\"74\" width=\"8\" height=\"28\" fill=\"#E8452C\"/><rect x=\"352\" y=\"76\" width=\"52\" height=\"8\" fill=\"#555\"/><rect x=\"352\" y=\"90\" width=\"36\" height=\"6\" fill=\"#555\"/><rect x=\"330\" y=\"122\" width=\"82\" height=\"44\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"338\" y=\"130\" width=\"8\" height=\"28\" fill=\"#E8452C\"/><rect x=\"352\" y=\"132\" width=\"52\" height=\"8\" fill=\"#555\"/><rect x=\"352\" y=\"146\" width=\"36\" height=\"6\" fill=\"#555\"/><rect x=\"330\" y=\"178\" width=\"82\" height=\"44\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"338\" y=\"186\" width=\"8\" height=\"28\" fill=\"#E8452C\"/><rect x=\"352\" y=\"188\" width=\"52\" height=\"8\" fill=\"#555\"/><rect x=\"352\" y=\"202\" width=\"36\" height=\"6\" fill=\"#555\"/><rect x=\"472\" y=\"74\" width=\"82\" height=\"60\" fill=\"#E8452C\"/><rect x=\"472\" y=\"160\" width=\"62\" height=\"6\" fill=\"#555\"/><rect x=\"472\" y=\"174\" width=\"50\" height=\"6\" fill=\"#555\"/><rect x=\"472\" y=\"188\" width=\"58\" height=\"6\" fill=\"#555\"/><text x=\"87\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">近接</text><text x=\"87\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">まとめる</text><text x=\"229\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">整列</text><text x=\"229\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">そろえる</text><text x=\"371\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">反復</text><text x=\"371\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">くり返す</text><text x=\"513\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">対比</text><text x=\"513\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">差をつける</text></svg>",
+    "cap": "4つの原則は、まとめる・そろえる・くり返す・差をつける、の4つの動き"
+   }
+  },
+  {
+   "h": "近接：近いものは仲間に見える",
+   "body": "一つめは近接だ。人の目は、近くにあるものを仲間だと思う。逆に、離れているものは別のものだと思う。これは、こちらがお願いしなくても勝手に起きる。\nだから、関係のあるものは近づけ、関係のないものは離す。見出しと、その説明文は近くに。次の話題とのあいだは、はっきり広く。\n素人の作品でよくあるのは、すべてを同じ間隔で並べてしまうことだ。見出しも本文も写真も、どれも同じだけ離れている。すると、どれとどれが組なのかが分からない。パーティーで、全員が等間隔に立っている会場を想像してほしい。誰と誰が知り合いなのか、さっぱり分からない。\n使い方のこつは、グループの中の間隔と、グループどうしの間隔をはっきり変えることだ。テロップで言えば、名前と肩書きはぴったり寄せて一つの塊にする。その塊と、画面のほかの文字とは、しっかり離す。それだけで、説明しなくても読む順番が伝わる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"160\" y=\"48\" font-size=\"18\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"700\">間隔がぜんぶ同じ</text><text x=\"440\" y=\"48\" font-size=\"18\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"700\">まとまりで間をとる</text><rect x=\"60\" y=\"76\" width=\"200\" height=\"16\" fill=\"#141414\"/><rect x=\"60\" y=\"110\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"144\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"178\" width=\"200\" height=\"16\" fill=\"#141414\"/><rect x=\"60\" y=\"212\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"246\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"340\" y=\"76\" width=\"200\" height=\"16\" fill=\"#141414\"/><rect x=\"340\" y=\"100\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"340\" y=\"118\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"340\" y=\"180\" width=\"200\" height=\"16\" fill=\"#141414\"/><rect x=\"340\" y=\"204\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"340\" y=\"222\" width=\"200\" height=\"10\" fill=\"#555\"/><rect x=\"326\" y=\"66\" width=\"228\" height=\"72\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"2\"/><rect x=\"326\" y=\"170\" width=\"228\" height=\"72\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"2\"/><line x1=\"300\" y1=\"66\" x2=\"300\" y2=\"276\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"160\" y=\"308\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">どれが仲間か分からない</text><text x=\"440\" y=\"308\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">3つずつの2組に見える</text></svg>",
+    "cap": "同じ間隔で並べると仲間が分からない。グループの間をはっきり広げる"
+   }
+  },
+  {
+   "h": "整列：見えない線でつなぐ",
+   "body": "二つめは整列だ。ウィリアムズは、ページの上のものは何ひとつ、適当に置いてはいけないと書いている。どの要素も、ほかの何かと見えない線でつながっているべきだ、と。\n第2講で、素人っぽさでいちばん多いのは左端のずれだと話した。整列は、その裏返しだ。見出しも本文も写真も、同じ一本の線に端を乗せる。それだけで、画面に秩序が生まれる。\nでは、どこに揃えればいいのか。初めのうちは、左揃えをおすすめしたい。中央揃えは、落ち着いて見えるぶん、ぼんやりしやすい。この本も、中央揃えは悪くないが、意識して選ぶものだと言っている。そして、一つの画面では揃え方を一種類にする。左と中央と右が混ざると、見えない線がばらばらに走ってしまう。\n離れたものどうしでも、端が同じ線の上にあれば、仲間に見える。近接が近さでつなぐなら、整列は線でつなぐ方法だと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"150\" y=\"48\" font-size=\"18\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"700\">目で置いた</text><text x=\"450\" y=\"48\" font-size=\"18\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"700\">1本の線に揃えた</text><rect x=\"70\" y=\"72\" width=\"150\" height=\"20\" fill=\"#141414\"/><rect x=\"88\" y=\"108\" width=\"170\" height=\"10\" fill=\"#555\"/><rect x=\"56\" y=\"134\" width=\"180\" height=\"70\" fill=\"#C9C2B6\"/><rect x=\"96\" y=\"220\" width=\"120\" height=\"10\" fill=\"#555\"/><line x1=\"350\" y1=\"62\" x2=\"350\" y2=\"248\" stroke=\"#E8452C\" stroke-width=\"3\"/><rect x=\"350\" y=\"72\" width=\"150\" height=\"20\" fill=\"#141414\"/><rect x=\"350\" y=\"108\" width=\"170\" height=\"10\" fill=\"#555\"/><rect x=\"350\" y=\"134\" width=\"180\" height=\"70\" fill=\"#C9C2B6\"/><rect x=\"350\" y=\"220\" width=\"120\" height=\"10\" fill=\"#555\"/><line x1=\"300\" y1=\"62\" x2=\"300\" y2=\"276\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"150\" y=\"300\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">なんとなく散らかる</text><text x=\"450\" y=\"300\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">見えない線が通る</text></svg>",
+    "cap": "目で置くと少しずつずれる。左端を1本の線に乗せると、急に整って見える"
+   }
+  },
+  {
+   "h": "反復：くり返すと、ひとつになる",
+   "body": "三つめは反復だ。同じ色、同じ書体、同じ形、同じ間隔を、くり返し使う。すると、ばらばらの要素がひとつの作品としてまとまって見える。\nWebの画面で言えば、記事のカードがいい例だ。写真の大きさ、見出しの位置、日付の色が、どのカードも同じ。だから読む人は、二枚目からは迷わずに読める。最初の一枚で、読み方を覚えてしまうからだ。くり返しは、読む人への小さな親切だと思う。\n反復は、一枚の中だけの話ではない。シリーズにも効く。YouTubeのサムネイルで、文字の帯の色と位置、人物の置き方を毎回そろえる。一覧に並んだとき、それだけで同じチャンネルだと分かる。前回話した決めごとは、この反復を確実に起こすための仕組みでもある。\n一つ気をつけたいのは、くり返しすぎて単調になることだ。全部が同じなら、目は止まらない。そこで四つめの原則が出てくる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"60\" y=\"52\" font-size=\"17\" fill=\"#555\" text-anchor=\"start\" font-weight=\"700\">毎回ちがう</text><text x=\"60\" y=\"190\" font-size=\"17\" fill=\"#E8452C\" text-anchor=\"start\" font-weight=\"700\">型をくり返す</text><rect x=\"60\" y=\"64\" width=\"150\" height=\"88\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"60\" y=\"64\" width=\"150\" height=\"22\" fill=\"#1F4FD8\"/><circle cx=\"95\" cy=\"122\" r=\"20\" fill=\"#C9C2B6\"/><rect x=\"125\" y=\"112\" width=\"70\" height=\"10\" fill=\"#141414\"/><rect x=\"225\" y=\"64\" width=\"150\" height=\"88\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"240\" y=\"98\" width=\"120\" height=\"22\" fill=\"#F4C744\"/><rect x=\"250\" y=\"130\" width=\"60\" height=\"8\" fill=\"#555\"/><rect x=\"390\" y=\"64\" width=\"150\" height=\"88\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"400\" y=\"74\" width=\"50\" height=\"10\" fill=\"#141414\"/><rect x=\"470\" y=\"92\" width=\"60\" height=\"14\" fill=\"#E8452C\"/><circle cx=\"430\" cy=\"128\" r=\"14\" fill=\"#C9C2B6\"/><rect x=\"462\" y=\"128\" width=\"40\" height=\"8\" fill=\"#555\"/><rect x=\"60\" y=\"202\" width=\"150\" height=\"88\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"70\" y=\"214\" width=\"64\" height=\"10\" fill=\"#141414\"/><circle cx=\"178\" cy=\"242\" r=\"24\" fill=\"#C9C2B6\"/><rect x=\"70\" y=\"256\" width=\"96\" height=\"24\" fill=\"#E8452C\"/><rect x=\"225\" y=\"202\" width=\"150\" height=\"88\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"235\" y=\"214\" width=\"64\" height=\"10\" fill=\"#141414\"/><circle cx=\"343\" cy=\"242\" r=\"24\" fill=\"#C9C2B6\"/><rect x=\"235\" y=\"256\" width=\"96\" height=\"24\" fill=\"#E8452C\"/><rect x=\"390\" y=\"202\" width=\"150\" height=\"88\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"400\" y=\"214\" width=\"64\" height=\"10\" fill=\"#141414\"/><circle cx=\"508\" cy=\"242\" r=\"24\" fill=\"#C9C2B6\"/><rect x=\"400\" y=\"256\" width=\"96\" height=\"24\" fill=\"#E8452C\"/></svg>",
+    "cap": "毎回ちがう作りは、一覧でばらばら。同じ型をくり返すと、ひと目で仲間になる"
+   }
+  },
+  {
+   "h": "対比：違うなら、はっきり違える",
+   "body": "四つめは対比だ。大きさ、太さ、色、形などで、はっきりした差をつける。差があるところに、人の目は引き寄せられる。\nウィリアムズは、同じでないなら、まったく違うものにせよと書いている。第2講で、中途半端な差は違和感になると話した。あれがまさに、この原則の教えだ。見出しを本文より少しだけ大きくしても、対比にはならない。見る人には、違うのか同じなのか分からないからだ。\nでは、どのくらい違えればいいのか。目安は、目を細めて見ても差が残ることだと思う。主役の文字が、脇の文字の倍以上あるのは、うまいサムネイルではよくあることだ。大きさで差をつけたら、色や太さでも差を重ねていい。差はたいてい、足し算で強くなる。\n対比は、反復とセットで考えるといい。ほとんどをくり返しで静かにまとめ、一か所だけ強く違える。静かな場所があるから、強い場所が目立つ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"150\" y=\"48\" font-size=\"18\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"700\">少しだけ違う</text><text x=\"450\" y=\"48\" font-size=\"18\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"700\">はっきり違う</text><rect x=\"60\" y=\"84\" width=\"170\" height=\"16\" fill=\"#555\"/><rect x=\"60\" y=\"120\" width=\"180\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"138\" width=\"160\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"156\" width=\"176\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"174\" width=\"150\" height=\"10\" fill=\"#555\"/><rect x=\"60\" y=\"192\" width=\"170\" height=\"10\" fill=\"#555\"/><rect x=\"350\" y=\"74\" width=\"200\" height=\"50\" fill=\"#E8452C\"/><rect x=\"350\" y=\"148\" width=\"180\" height=\"6\" fill=\"#555\"/><rect x=\"350\" y=\"162\" width=\"160\" height=\"6\" fill=\"#555\"/><rect x=\"350\" y=\"176\" width=\"176\" height=\"6\" fill=\"#555\"/><rect x=\"350\" y=\"190\" width=\"150\" height=\"6\" fill=\"#555\"/><rect x=\"350\" y=\"204\" width=\"170\" height=\"6\" fill=\"#555\"/><line x1=\"300\" y1=\"62\" x2=\"300\" y2=\"276\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"150\" y=\"300\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">主役が分からない</text><text x=\"450\" y=\"300\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">主役がすぐ分かる</text></svg>",
+    "cap": "少しだけの差は違和感になる。主役は、思い切って大きく強くする"
+   }
+  },
+  {
+   "h": "4つは、この順番で使う",
+   "body": "最後に、実際の作り方の話をしておきたい。4つの原則は、思いついた順に使うより、決まった順で当てていくほうが速い。\nまず近接。要素をグループに分け、グループの中は寄せ、グループの間は離す。次に整列。グループの端を、なるべく少ない線に乗せる。三つめに反復。見出しの書体や色、間隔を、同じものでそろえる。ここまでで、画面はかなり静かに整う。\nそして最後に対比。いちばん伝えたいものを、ひとつだけ思い切り強くする。第1講の言葉でいえば、1位を決める作業だ。整った画面の上で差をつけるから、主役がはっきり立つ。散らかった画面で主役を大きくしても、ほかのごちゃごちゃに埋もれてしまう。\nうまくいかないときは、この4つを順番に点検する。仲間は近くにいるか。線は通っているか。くり返しはそろっているか。主役は、はっきり違うか。この四つの問いは、サムネイルにも、テロップにも、Webにも、そのまま使える。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"56\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">作るときの順番</text><rect x=\"40\" y=\"100\" width=\"100\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"132\" r=\"16\" fill=\"#141414\"/><text x=\"90\" y=\"138\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">1</text><text x=\"90\" y=\"186\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">近接</text><text x=\"90\" y=\"244\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">仲間を集める</text><polyline points=\"146,155 172,155\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"168,148 176,155 168,162\" fill=\"#141414\"/><rect x=\"180\" y=\"100\" width=\"100\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"132\" r=\"16\" fill=\"#141414\"/><text x=\"230\" y=\"138\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">2</text><text x=\"230\" y=\"186\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">整列</text><text x=\"230\" y=\"244\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">線をそろえる</text><polyline points=\"286,155 312,155\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"308,148 316,155 308,162\" fill=\"#141414\"/><rect x=\"320\" y=\"100\" width=\"100\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"370\" cy=\"132\" r=\"16\" fill=\"#141414\"/><text x=\"370\" y=\"138\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">3</text><text x=\"370\" y=\"186\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">反復</text><text x=\"370\" y=\"244\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">型をくり返す</text><polyline points=\"426,155 452,155\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"448,148 456,155 448,162\" fill=\"#141414\"/><rect x=\"460\" y=\"100\" width=\"100\" height=\"110\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"510\" cy=\"132\" r=\"16\" fill=\"#FFFFFF\"/><text x=\"510\" y=\"138\" font-size=\"16\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"700\">4</text><text x=\"510\" y=\"186\" font-size=\"22\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">対比</text><text x=\"510\" y=\"244\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">主役を立てる</text><text x=\"300\" y=\"290\" font-size=\"16\" fill=\"#555\" text-anchor=\"middle\">最後の対比は、整ったあとでいちばん効く</text></svg>",
+    "cap": "近接・整列・反復で整えてから、最後に対比で主役を立てる"
+   }
+  }
+ ],
+ "keys": [
+  "近接でまとめ、整列で線をそろえる。関係のあるものは近く、ないものは離す",
+  "反復で色・書体・形をくり返すと、一枚もシリーズもひとつにまとまって見える",
+  "対比は中途半端にしない。整えたあと最後に、主役ひとつだけを思い切り違える"
+ ],
+ "practice": {
+  "title": "4つの問いで直す",
+  "body": "自分のサムネイルかテロップ画面を一枚選び、Figmaに読み込む。まず仲間どうしを四角で囲み、間隔がグループの中と外で違うかを見る。次に要素の左端に縦線を引き、何本の線があるかを数える。くり返している色や書体に印をつけ、最後に主役がひと目で分かるかを確かめる。いちばん弱かった原則を一つ選んで直し、直す前と並べて比べる。"
+ },
+ "books": [
+  {
+   "title": "ノンデザイナーズ・デザインブック 第4版",
+   "who": "ロビン・ウィリアムズ",
+   "why": "近接・整列・反復・対比の4原則を、直す前と後の作例で一つずつ体に入れられる定番の入門書"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ジョシュアツリー",
+   "d": "アメリカ南西部の砂漠に生える、枝が腕のように伸びた木。ウィリアムズはこの木の話で、名前を知ると見えるようになることを説明した。"
+  },
+  {
+   "w": "近接",
+   "d": "関係のある要素を近くに置き、関係のないものを離す原則。人の目が近いものを仲間と見るはたらきを使う。"
+  },
+  {
+   "w": "左揃え",
+   "d": "行や要素の左端を一本の線にそろえる組み方。端がはっきりするので、整って見えやすく、文章も読みやすい。"
+  },
+  {
+   "w": "対比",
+   "d": "大きさ・太さ・色・形などで、要素どうしにはっきりした差をつける原則。差のある場所に視線が集まる。英語ではコントラスト。"
+  }
+ ],
+ "audio": {
+  "src": "009.mp3",
+  "dur": 518.9,
+  "engine": "gemini:Kore",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 43.52,
+    "title": "おさらい"
+   },
+   {
+    "t": 72.0,
+    "title": "名前を知ると、見えてくる"
+   },
+   {
+    "t": 136.92,
+    "title": "近接：近いものは仲間に見える"
+   },
+   {
+    "t": 195.72,
+    "title": "整列：見えない線でつなぐ"
+   },
+   {
+    "t": 264.36,
+    "title": "反復：くり返すと、ひとつになる"
+   },
+   {
+    "t": 328.85,
+    "title": "対比：違うなら、はっきり違える"
+   },
+   {
+    "t": 391.09,
+    "title": "4つは、この順番で使う"
+   },
+   {
+    "t": 456.93,
+    "title": "今日の要点"
+   },
+   {
+    "t": 482.33,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
