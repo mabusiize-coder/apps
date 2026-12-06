@@ -1,0 +1,136 @@
+{
+ "no": 10,
+ "book": "video",
+ "n": 5,
+ "part": "第2部 ディレクション",
+ "date": "2026-12-07",
+ "title": "企画を立てる",
+ "kicker": "ネタを「見たい」に変える",
+ "lead": "いい動画は、撮影の日ではなく、その前の机の上で半分くらい決まっていると思う。前回は、ディレクターは狙いを決める人だ、という話をした。今日は、その狙いを最初に形にする作業、企画を立てる話をしたい。ゴルフで100切り、のようなネタは、それだけではまだ見てもらえない。誰が何を見たいのかを決める。切り口を作る。タイトルを先に書く。最後に、企画書を1枚にまとめる。その順番で、一つずつ進めていく。企画は才能ではなく、手順で作れるものだと思う。",
+ "review": [
+  {
+   "q": "撮影の狙いが使えるものかどうかは、どうやって確かめるのだったか。",
+   "a": "二つの場面のどちらを残すか迷ったとき、その一言で答えが出るかを試す。出なければ書き直す。"
+  },
+  {
+   "q": "見る人の注意をつなぎ直すために変化を入れるとき、気をつけることは何だったか。",
+   "a": "意味のない変化は、ただのうるささになる。話の区切りや、気持ちの切り替わりに合わせて置く。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "ネタと企画は、違うもの",
+   "body": "ゴルフで100切りに挑戦する。これはネタだ。まだ企画ではない、と思う。ネタは素材の名前にすぎない。同じネタで撮った動画は、世の中にいくらでもある。\n企画とは、そのネタを、見る人が見たいと思う形に変えたものだ。料理にたとえると分かりやすい。じゃがいもはネタで、肉じゃがやフライドポテトが企画にあたる。同じじゃがいもでも、何を作るかで、食べたい人が変わる。\n広告の世界で長く読まれてきた、ジェームス・W・ヤングの小さな本がある。そこには、アイデアとは既存の要素の新しい組み合わせだ、という考えが書かれている。まったく新しいネタを探す必要はない。ありふれたネタに、何を組み合わせるか。企画を立てる仕事の大半は、そこにあると思う。\n前回、ディレクターは狙いを決める人だと話した。企画は、その狙いが最初に形になる場所だ。ここがぼんやりしていると、現場でも編集でも、判断のよりどころが見つからない。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"120\" width=\"150\" height=\"100\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"115\" y=\"160\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"bold\">ネタ</text><text x=\"115\" y=\"192\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">100切り</text><line x1=\"200\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"260,170 248,163 248,177\" fill=\"#141414\"/><rect x=\"270\" y=\"50\" width=\"290\" height=\"240\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"415\" y=\"84\" font-size=\"22\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">企画</text><rect x=\"290\" y=\"106\" width=\"80\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"330\" y=\"134\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">誰が</text><text x=\"386\" y=\"134\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">週末ゴルファーが</text><rect x=\"290\" y=\"164\" width=\"80\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"330\" y=\"192\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">何を</text><text x=\"386\" y=\"192\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">崩れて立て直す姿</text><rect x=\"290\" y=\"222\" width=\"80\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"330\" y=\"250\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">切り口</text><text x=\"386\" y=\"250\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">クラブ3本だけ</text><text x=\"115\" y=\"260\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">素材の名前</text></svg>",
+    "cap": "ネタは素材の名前。誰が何を見たいかと切り口が加わって、はじめて企画になる"
+   }
+  },
+  {
+   "h": "誰が、何を見たいのか",
+   "body": "企画を考えるとき、最初に決めるのは中身ではなく、見る人だ。誰が見るのか。その人は、何を見たいのか。\nここで、ゴルフが好きな人、と答えると広すぎる。もう少しだけ絞る。たとえば、100が切れずに悩んでいる週末ゴルファー。こう決めると、その人が見たいものが想像できる。上手な人の完璧なスイングより、自分と同じように崩れた人がどう立て直すか。そのほうが、ずっと身近に感じるかもしれない。\nでは、見たいものはどうやって知ればいいのか。手がかりは、もう手元にある。自分のチャンネルで伸びた動画と、伸びなかった動画。コメント欄で何度も出てくる言葉。同じジャンルで、最近よく見られている動画。思いつく前に、こうした事実を少し眺めておく。\n大事なのは、作り手が撮りたいものと、見る人が見たいものを混ぜないことだ。撮りたいものがあるのは、いいことだ。ただ、それを見たいものに訳す一手間がいる。素人は、自分の撮りたいものから企画を始める。プロは、見る人が見たいものから始めて、そこに自分の撮りたいものを重ねていく。"
+  },
+  {
+   "h": "切り口は、掛け算で作る",
+   "body": "見る人が決まったら、次は切り口だ。切り口とは、ネタをどの角度から見せるか、ということだ。同じ100切りでも、角度を変えると、まるで別の動画になる。\n切り口を作るには、ネタに一つだけ何かを掛けてみるといい。たとえば、制約を掛ける。クラブ3本だけで100切り。対決を掛ける。プロとアマが同じハンデで勝負する。比べるを掛ける。1万円のクラブと10万円のクラブで、どれだけ差が出るか。期限を掛ける。1か月で100切りできるか。\n掛けるものは、一つで十分だ。二つも三つも掛けると、説明が長くなる。構成の講で、冒頭の約束は一言で言えるように、と話した。切り口が一言で言えないなら、たいてい掛けすぎている。\nいい切り口かどうかは、見る人の頭に問いが生まれるかで分かる。クラブ3本で、本当に回れるのか。そう思わせたら、もう半分は勝っている。問いが生まれない切り口は、どんなに珍しくても、最後まで見てもらうのは難しいと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"225\" y=\"140\" width=\"150\" height=\"60\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"300\" y=\"177\" font-size=\"20\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">100切り</text><rect x=\"30\" y=\"40\" width=\"180\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"66\" font-size=\"17\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">制約</text><text x=\"120\" y=\"90\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">クラブ3本で</text><line x1=\"120\" y1=\"104\" x2=\"300\" y2=\"140\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><rect x=\"390\" y=\"40\" width=\"180\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"480\" y=\"66\" font-size=\"17\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">対決</text><text x=\"480\" y=\"90\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">プロと同ハンデ</text><line x1=\"480\" y1=\"104\" x2=\"300\" y2=\"140\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><rect x=\"30\" y=\"240\" width=\"180\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"266\" font-size=\"17\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">比べる</text><text x=\"120\" y=\"290\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">1万円と10万円</text><line x1=\"120\" y1=\"240\" x2=\"300\" y2=\"200\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><rect x=\"390\" y=\"240\" width=\"180\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"480\" y=\"266\" font-size=\"17\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">期限</text><text x=\"480\" y=\"290\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">1か月で達成?</text><line x1=\"480\" y1=\"240\" x2=\"300\" y2=\"200\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"300\" y=\"120\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">かける</text><text x=\"300\" y=\"228\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">一つだけ</text></svg>",
+    "cap": "同じネタでも、掛けるものを一つ変えるだけで、まるで別の動画になる"
+   }
+  },
+  {
+   "h": "タイトルを、先に書いてみる",
+   "body": "切り口が決まったら、撮る前に、仮のタイトルを書いてみる。順番が逆に思えるかもしれない。でも、これがいちばん手軽な企画の試験になる。\nやり方は簡単だ。スマホのおすすめの一覧に、自分の動画が並んでいるところを想像する。そこで指を止めてもらえる一行が書けるか。一覧では、長いタイトルは後ろが切れてしまうことが多い。だから、大事な言葉は前に寄せる。その短さで、ネタと切り口と、見る人にとっての楽しみが伝わるか。書けなければ、企画のほうがまだ固まっていない。\n同じように、サムネイルも頭の中で描いてみる。一枚の絵で、何を一番大きく見せるか。デザインの本の第1講で、伝える順番の一位は一つだけ、と話した。あの考え方が、ここでそのまま使える。一番に見せたいものが決まらないなら、やはり企画が散らばっている。\n仮のタイトルには、もう一つ役目がある。撮影で何を押さえるかが決まるのだ。クラブ3本で100切り、と書いたなら、3本を選ぶ場面と、最後のスコアが出る瞬間は、絶対に撮り逃せない。タイトルは、撮れ高の地図にもなる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"110\" width=\"140\" height=\"90\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"110\" y=\"150\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">仮タイトル</text><text x=\"110\" y=\"178\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"normal\">サムネ案</text><line x1=\"185\" y1=\"155\" x2=\"215\" y2=\"155\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"225,155 213,148 213,162\" fill=\"#141414\"/><rect x=\"230\" y=\"110\" width=\"140\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"150\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"bold\">撮影</text><text x=\"300\" y=\"178\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">撮れ高を押さえる</text><line x1=\"375\" y1=\"155\" x2=\"405\" y2=\"155\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"415,155 403,148 403,162\" fill=\"#141414\"/><rect x=\"420\" y=\"110\" width=\"140\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"490\" y=\"150\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"bold\">編集</text><text x=\"490\" y=\"178\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">約束を回収</text><rect x=\"40\" y=\"236\" width=\"140\" height=\"60\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"110\" y=\"262\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">一行で指が</text><text x=\"110\" y=\"284\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">止まるか?</text><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"236\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"64\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"bold\">撮る前に、まず一行を書く</text><polygon points=\"196,266 210,258 210,274\" fill=\"#E8452C\"/><text x=\"218\" y=\"271\" font-size=\"16\" fill=\"#E8452C\" text-anchor=\"start\" font-weight=\"bold\">書けなければ企画に戻る</text></svg>",
+    "cap": "撮る前に仮のタイトルを書く。一行で書けなければ、企画がまだ固まっていない"
+   }
+  },
+  {
+   "h": "企画書は、1枚にする",
+   "body": "最後に、ここまでを1枚の紙にまとめる。企画書だ。分厚い企画書は、書いた本人しか読まない。1枚なら、出演者も、カメラマンも、外注の編集者も、数分で読める。\n書く項目は、六つで足りると思う。仮のタイトル。誰に向けた動画か。狙いの一言。冒頭の約束。見どころになりそうな場面を三つ。そして、ルールと当日に必要なもの。前回の狙いと、構成の講で話した約束が、ここで一枚の上に並ぶ。\n一つの項目は、一行か二行で済ませる。長く書きたくなったら、それは迷っているしるしだ。迷っているところこそ、撮影の前に決めておく。現場で決めようとすると、時間も、出演者の集中も、どんどん減っていく。\nなみきゴルフのような企画動画なら、この1枚をそのまま共有すればいい。出演者には、狙いとルールが伝わる。外注の編集者には、どこが山場かが伝わる。くわしい構成台本や段取りの表は、次の映像の講で扱う。今日は、1枚に収まらない企画は、まだ削れる企画だ、とだけ覚えておいてほしい。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"170\" y=\"26\" width=\"260\" height=\"290\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"170\" y=\"26\" width=\"260\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"300\" y=\"53\" font-size=\"17\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">企画書（1枚）</text><circle cx=\"196\" cy=\"96\" r=\"11\" fill=\"#1F4FD8\"/><text x=\"196\" y=\"101\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"218\" y=\"102\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">仮のタイトル</text><line x1=\"218\" y1=\"112\" x2=\"410\" y2=\"112\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"134\" r=\"11\" fill=\"#1F4FD8\"/><text x=\"196\" y=\"139\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"218\" y=\"140\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">誰に向けた動画か</text><line x1=\"218\" y1=\"150\" x2=\"410\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"172\" r=\"11\" fill=\"#1F4FD8\"/><text x=\"196\" y=\"177\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"218\" y=\"178\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">狙いの一言</text><line x1=\"218\" y1=\"188\" x2=\"410\" y2=\"188\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"210\" r=\"11\" fill=\"#1F4FD8\"/><text x=\"196\" y=\"215\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"218\" y=\"216\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">冒頭の約束</text><line x1=\"218\" y1=\"226\" x2=\"410\" y2=\"226\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"248\" r=\"11\" fill=\"#1F4FD8\"/><text x=\"196\" y=\"253\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"218\" y=\"254\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">見どころ3つ</text><line x1=\"218\" y1=\"264\" x2=\"410\" y2=\"264\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"286\" r=\"11\" fill=\"#1F4FD8\"/><text x=\"196\" y=\"291\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">6</text><text x=\"218\" y=\"292\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">ルールと必要なもの</text><line x1=\"218\" y1=\"302\" x2=\"410\" y2=\"302\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"95\" y=\"140\" font-size=\"16\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">出演者</text><text x=\"95\" y=\"180\" font-size=\"16\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">カメラマン</text><text x=\"95\" y=\"220\" font-size=\"16\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">編集者</text><text x=\"95\" y=\"270\" font-size=\"15\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">全員が読む</text><text x=\"505\" y=\"180\" font-size=\"16\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"bold\">各1〜2行</text><text x=\"505\" y=\"206\" font-size=\"16\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"bold\">で書く</text></svg>",
+    "cap": "企画書は六つの項目で1枚に。全員が数分で読めて、同じ方向を向ける"
+   }
+  }
+ ],
+ "keys": [
+  "ネタは素材の名前。誰が何を見たいかを先に決め、そこへネタを合わせると企画になる",
+  "切り口はネタに一つだけ掛ける。見る人の頭に問いが生まれるかで良し悪しを見る",
+  "撮る前に仮のタイトルとサムネを考え、企画書は六つの項目で1枚にまとめる"
+ ],
+ "practice": {
+  "title": "一つのネタに四つ掛ける",
+  "body": "次に撮りたいネタを一つ選び、紙の一番上に書いてください。その下に、制約、対決、比べる、期限の四つを一つずつ掛けた切り口を、一行ずつ書きます。四つのうち、見る人の頭に一番強い問いが生まれるものを選び、仮のタイトルを三案書きましょう。最後に、選んだ案で企画書の六つの項目を埋めます。1枚に収まるか、どの項目も二行以内で書けたかを確かめてください。15分ほどです。"
+ },
+ "books": [
+  {
+   "title": "アイデアのつくり方",
+   "who": "ジェームス・W・ヤング（今井茂雄 訳）",
+   "why": "アイデアは既存の要素の新しい組み合わせ、という原理と生み出す手順を説いた、1時間で読める名著"
+  },
+  {
+   "title": "考具",
+   "who": "加藤昌治",
+   "why": "広告会社の現役が、アイデアを出す道具と、それを企画にまとめるまでを実践的に教える本"
+  }
+ ],
+ "terms": [
+  {
+   "w": "切り口",
+   "d": "同じネタを、どの角度から見せるか。制約、対決、比べる、期限などをネタに一つ掛けると作りやすい。企画の個性はほぼここで決まる。"
+  },
+  {
+   "w": "ジェームス・W・ヤング",
+   "d": "アメリカの広告人。広告会社J・ウォルター・トンプソンで活躍し、短い名著『アイデアのつくり方』を残した。"
+  },
+  {
+   "w": "撮れ高",
+   "d": "撮影で、使える場面がどれだけ撮れたかを表す業界の言葉。撮れ高が足りないと、編集でいくら工夫しても面白くならない。"
+  }
+ ],
+ "audio": {
+  "src": "010.mp3",
+  "dur": 475.9,
+  "engine": "gemini:Charon",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 47.6,
+    "title": "おさらい"
+   },
+   {
+    "t": 72.48,
+    "title": "ネタと企画は、違うもの"
+   },
+   {
+    "t": 127.56,
+    "title": "誰が、何を見たいのか"
+   },
+   {
+    "t": 205.64,
+    "title": "切り口は、掛け算で作る"
+   },
+   {
+    "t": 270.32,
+    "title": "タイトルを、先に書いてみる"
+   },
+   {
+    "t": 341.41,
+    "title": "企画書は、1枚にする"
+   },
+   {
+    "t": 412.33,
+    "title": "今日の要点"
+   },
+   {
+    "t": 436.09,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
