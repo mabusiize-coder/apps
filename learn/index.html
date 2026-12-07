@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
 <style>
 :root{color-scheme:light;--paper:#fff;--ink:#141414;--sub:#555;--faint:#999;--rule:#DCDCDC;--cream:#F4EFE6;
-  --design:#E8452C;--video:#1F4FD8;--bk:var(--design);
+  --design:#E8452C;--video:#1F4FD8;--review:#141414;--bk:var(--design);
   --f-en:"Archivo","Helvetica Neue",Arial,sans-serif;--f-jp:"Noto Sans JP","Hiragino Sans",system-ui,sans-serif;
   --gut:max(22px,env(safe-area-inset-left,0px))}
 *{box-sizing:border-box}
@@ -27,7 +27,9 @@ p{overflow-wrap:anywhere;margin:0 0 1em}
 .en{font-family:var(--f-en)}
 .runhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:14px 0 8px;font:800 12px/1 var(--f-en);letter-spacing:.08em}
 .runhead a{text-decoration:none}
-.tabs{display:flex;gap:6px}
+.tabs{display:flex;gap:6px;flex:none}
+.runhead{gap:10px}
+.tabs a{white-space:nowrap}
 .tabs a{border:1.5px solid var(--ink);padding:5px 10px 4px;font:700 12px/1 var(--f-jp);letter-spacing:.06em}
 .tabs a.on{background:var(--ink);color:#fff}
 
@@ -129,7 +131,7 @@ body.listening .selask{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 </head>
 <body>
 <header class="in"><div class="runhead"><a href="./" class="en">DAILY LESSONS — DESIGN &amp; FILM</a>
-  <nav class="tabs"><a href="./" id="t-today">今日</a><a href="?map" id="t-map">目次</a></nav></div></header>
+  <nav class="tabs"><a href="./" id="t-today">今日</a><a href="?r" id="t-rev">復習</a><a href="?map" id="t-map">目次</a></nav></div></header>
 <main id="main" class="in"><p style="padding:40px 0;color:#999">読み込み中…</p></main>
 <div class="player" id="player" hidden>
   <div class="top">
@@ -155,15 +157,19 @@ var BAD=/<script|<foreignObject|<image|<iframe|<a[\s>]|href|\son\w+\s*=|url\(|ja
 function svg(s){if(!s||BAD.test(s))return '';return s.trim().indexOf('<svg')===0?s:'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">'+s+'</svg>';}
 function paras(t){return String(t||'').split(/\n+/).filter(Boolean).map(function(p){return '<p>'+esc(p)+'</p>';}).join('');}
 
-Promise.all([j('curriculum.json'),j('lessons/index.json').catch(function(){return[];})]).then(function(r){
-  var C=r[0], IDX=r[1];
-  if(Q.has('map')||!IDX.length){document.getElementById('t-map').className='on';return showMap(C,IDX);}
+Promise.all([j('curriculum.json'),j('lessons/index.json').catch(function(){return[];}),j('reviews/index.json').catch(function(){return[];})]).then(function(r){
+  var C=r[0], IDX=r[1], REV=r[2];
+  C.books.review={name:'総復習',en:'REVIEW',sub:''};
+  if(Q.has('r')&&REV.length){document.getElementById('t-rev').className='on';
+    var rn=+Q.get('r')||REV[REV.length-1].r;
+    return j('reviews/'+('0'+rn).slice(-2)+'.json').then(function(L){L.book='review';showLesson(C,IDX,L);});}
+  if(Q.has('map')||Q.has('r')||!IDX.length){document.getElementById('t-map').className='on';return showMap(C,IDX,REV);}
   document.getElementById('t-today').className=Q.get('n')?'':'on';
   var n=+Q.get('n')||IDX[IDX.length-1].no;
   return j('lessons/'+('00'+n).slice(-3)+'.json').then(function(L){showLesson(C,IDX,L);});
 }).catch(function(e){M.innerHTML='<p class="err" style="padding:40px 0">読み込めませんでした（'+esc(e.message)+'）。少し待って再読み込みしてください。</p>';});
 
-function showMap(C,IDX){
+function showMap(C,IDX,REV){
   var done={};IDX.forEach(function(x){done[x.no]=x;});
   var last=IDX.length?IDX[IDX.length-1].no:0, h='<div class="map">';
   h+='<h1 class="ttl" style="margin-top:20px">2冊の本を、1日1講ずつ</h1><p class="lede">デザインの本と映像の本を、1日おきに交互に進みます。毎朝5時台に新しい講が届きます。1講は約8〜11分。画面を消しても聞けます。</p><div class="prog">';
@@ -171,6 +177,8 @@ function showMap(C,IDX){
     d=IDX.filter(function(x){return x.book===b;}).length;
     h+='<div><b>'+esc(B.name)+'</b><span class="n en" style="color:var(--'+b+')">'+d+'</span><span class="en"> / '+tot+'</span><div class="bar"><i style="width:'+(d/tot*100)+'%;background:var(--'+b+')"></i></div></div>';});
   h+='</div>';
+  if(REV&&REV.length){h+='<div class="book"><h2><span class="chip" style="background:var(--review)">REVIEW</span>総復習</h2><div style="font-size:13px;color:var(--sub)">これまでの講を、要点だけまとめて聞き直す回</div><div class="ls">';
+    REV.forEach(function(x){h+='<a href="?r='+x.r+'"><i class="en">'+x.r+'</i><span>'+esc(x.title)+'</span><em>'+mmss(x.dur)+'</em></a>';});h+='</div></div>';}
   ['design','video'].forEach(function(b){var B=C.books[b],part='';
     h+='<div class="book"><h2><span class="chip" style="background:var(--'+b+')">'+B.en+'</span>'+esc(B.name)+'</h2><div style="font-size:13px;color:var(--sub)">'+esc(B.sub)+'</div><div class="ls">';
     C.lessons.filter(function(x){return x.book===b;}).forEach(function(x){
@@ -183,10 +191,12 @@ function showMap(C,IDX){
 }
 
 function showLesson(C,IDX,L){
-  var B=C.books[L.book];document.documentElement.style.setProperty('--bk','var(--'+L.book+')');
-  document.title='第'+L.n+'講 '+L.title+'｜'+B.name;
-  var h='<div class="cover"><div class="bkline"><span class="chip">'+B.en+'</span>'+esc(B.name)+' ・ '+esc(L.part||'')+'</div>';
-  h+='<div class="no">'+('0'+L.n).slice(-2)+'<small>/ '+C.lessons.filter(function(x){return x.book===L.book;}).length+'</small></div>';
+  var B=C.books[L.book],RV=!!L.range,K=RV?'r'+L.r:L.no,BASE=RV?'reviews/':'lessons/';
+  document.documentElement.style.setProperty('--bk','var(--'+L.book+')');
+  document.title=(RV?'':'第'+L.n+'講 ')+L.title+'｜'+B.name;
+  var h='<div class="cover"><div class="bkline"><span class="chip">'+B.en+'</span>'+esc(B.name)+(L.part?' ・ '+esc(L.part):'')+'</div>';
+  if(RV)h+='<div class="no">'+('0'+L.range[0]).slice(-2)+'–'+('0'+L.range[1]).slice(-2)+'<small>回</small></div>';
+  else h+='<div class="no">'+('0'+L.n).slice(-2)+'<small>/ '+C.lessons.filter(function(x){return x.book===L.book;}).length+'</small></div>';
   if(L.kicker)h+='<div class="kicker">'+esc(L.kicker)+'</div>';
   h+='<h1 class="ttl">'+esc(L.title)+'</h1><div class="lede">'+paras(L.lead)+'</div>';
   if(L.audio)h+='<div class="listen"><div><b>聞いて学ぶ</b><span>約'+Math.round(L.audio.dur/60)+'分。画面を消しても続きます</span><span id="lsn-meta" class="err" hidden></span></div><button class="go" id="go"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>聞く</button></div>';
@@ -196,11 +206,12 @@ function showLesson(C,IDX,L){
   if(L.review&&L.review.length){h+='<div class="review" data-ch="おさらい"><h3 class="en">REVIEW — おさらい</h3><dl>';
     L.review.forEach(function(r){h+='<dt>'+esc(r.q)+'</dt><dd><button type="button">答えを見る</button><span hidden>'+esc(r.a)+'</span></dd>';});h+='</dl></div>';}
   L.sections.forEach(function(s,i){
-    h+='<section class="blk" id="s'+i+'" data-ch="'+esc(s.h)+'"><div class="bh en">'+('0'+(i+1)).slice(-2)+'</div><h2>'+esc(s.h)+'</h2>';
+    var sbk=C.books[s.book];
+    h+='<section class="blk" id="s'+i+'" data-ch="'+esc(s.h)+'"'+(sbk?' style="--bk:var(--'+s.book+')"':'')+'><div class="bh en">'+(sbk&&s.n?sbk.en+' '+('0'+s.n).slice(-2)+'　<span style="font-family:var(--f-jp)">'+esc(sbk.name)+' 第'+s.n+'講「'+esc(s.title)+'」</span>':('0'+(i+1)).slice(-2))+'</div><h2>'+esc(s.h)+'</h2>';
     var f=s.fig&&svg(s.fig.svg), body=paras(s.body), ps=body.split('</p>');
     // 図は最初の段落のあとに置く
     if(f){ps.splice(1,0,'<figure><div class="fg">'+f+'</div>'+(s.fig.cap?'<figcaption>'+esc(s.fig.cap)+'</figcaption>':'')+'</figure>');body=ps.join('</p>');}
-    h+=body+'<a class="ask" href="#" data-ask-sec="'+i+'">この節についてClaudeに聞く</a></section>';});
+    h+=body+(s.from?'<p><a href="?n='+s.from+'" style="font-weight:700;font-size:14px">この講を全部聞き直す →</a></p>':'')+'<a class="ask" href="#" data-ask-sec="'+i+'">この節についてClaudeに聞く</a></section>';});
   h+='<div class="keys" data-ch="今日の要点"><h3 class="en">KEY POINTS — 今日の要点</h3><ol>'+L.keys.map(function(k){return '<li>'+esc(k)+'</li>';}).join('')+'</ol></div>';
   var P=L.practice||{};
   h+='<div class="prac" data-ch="今日の課題"><h3 class="en">PRACTICE — 今日の課題</h3><h4>'+esc(P.title)+'</h4>'+paras(P.body)+'<label><input type="checkbox" id="done">やった</label></div>';
@@ -211,7 +222,8 @@ function showLesson(C,IDX,L){
   if(L.books&&L.books.length){h+='<div class="books"><h3 class="en">BOOKS — もっと深く</h3>';L.books.forEach(function(b){h+='<div><b>『'+esc(b.title)+'』</b> '+esc(b.who)+'<span>'+esc(b.why)+'</span></div>';});h+='</div>';}
   // 前後の講
   var i=IDX.findIndex(function(x){return x.no===L.no;}),pv=IDX[i-1],nx=IDX[i+1],nextPlan=C.lessons[L.no];
-  h+='<div class="foot" style="display:flex;justify-content:space-between;gap:12px">'+(pv?'<a href="?n='+pv.no+'">← '+esc(C.books[pv.book].name)+' 第'+pv.n+'講</a>':'<span></span>')+
+  if(RV)h+='<div class="foot" style="display:flex;justify-content:space-between;gap:12px"><a href="?map">← 目次</a><a href="./">今日の講へ →</a></div>';
+  else h+='<div class="foot" style="display:flex;justify-content:space-between;gap:12px">'+(pv?'<a href="?n='+pv.no+'">← '+esc(C.books[pv.book].name)+' 第'+pv.n+'講</a>':'<span></span>')+
      (nx?'<a href="?n='+nx.no+'">'+esc(C.books[nx.book].name)+' 第'+nx.n+'講 →</a>':(nextPlan?'<span>次回：'+esc(C.books[nextPlan.book].name)+'「'+esc(nextPlan.title)+'」</span>':''))+'</div>';
   M.innerHTML=h;
   // 用語：本文の最初の出現をタップで解説
@@ -222,10 +234,10 @@ function showLesson(C,IDX,L){
     if(t.classList.contains('term')){var nx=t.nextElementSibling;if(nx&&nx.classList.contains('tbox'))nx.remove();else t.insertAdjacentHTML('afterend','<span class="tbox">'+esc(t.dataset.d)+' <a href="#" data-ask-term="'+esc(t.textContent)+'">Claudeにもっと聞く</a></span>');}
     if(t.dataset&&t.dataset.askTerm){e.preventDefault();ask(ctx()+'\n「'+t.dataset.askTerm+'」について、初心者にも分かるように、実例を交えて教えてください。');}
     if(t.tagName==='BUTTON'&&t.parentNode.tagName==='DD'){t.nextElementSibling.hidden=false;t.remove();}});
-  var cb=document.getElementById('done');cb.checked=!!store('learn-done-'+L.no);
-  cb.addEventListener('change',function(){store('learn-done-'+L.no,cb.checked?'1':'');});
+  var cb=document.getElementById('done');cb.checked=!!store('learn-done-'+K);
+  cb.addEventListener('change',function(){store('learn-done-'+K,cb.checked?'1':'');});
   // Claudeに聞く：講義の情報を添えて claude.ai を開く（APIキーはページに置かない）
-  function ctx(sec){var t='「毎日の講義」'+B.name+' 第'+L.n+'講「'+L.title+'」を学んでいます。私は映像編集者（YouTubeのゴルフ番組の編集など）で、デザインと映像を基礎から学び直しています。\n';
+  function ctx(sec){var t='「毎日の講義」'+(RV?'':B.name+' 第'+L.n+'講')+'「'+L.title+'」を学んでいます。私は映像編集者（YouTubeのゴルフ番組の編集など）で、デザインと映像を基礎から学び直しています。\n';
     t+='この講の要点：'+L.keys.join('／')+'\n';
     if(sec)t+='節「'+sec.h+'」の内容：'+String(sec.body).replace(/\n/g,'').slice(0,500)+'\n';
     return t;}
@@ -234,8 +246,8 @@ function showLesson(C,IDX,L){
     var sec=L.sections[+a.dataset.askSec];ask(ctx(sec)+'\nこの節について、プロの視点でもっと深く、具体例を交えて教えてください。私の仕事（YouTube編集・サムネイル）での活かし方も知りたいです。');});
   var qt=document.getElementById('qtext');
   M.querySelectorAll('.sug').forEach(function(b){b.addEventListener('click',function(){qt.value=(qt.value?qt.value+'\n':'')+b.textContent;qt.focus();});});
-  document.getElementById('qgo').addEventListener('click',function(){var q=qt.value.trim();if(!q){qt.focus();return;}store('learn-q-'+L.no,'');ask(ctx()+'\n質問：'+q);});
-  qt.value=store('learn-q-'+L.no)||'';qt.addEventListener('input',function(){store('learn-q-'+L.no,qt.value);});
+  document.getElementById('qgo').addEventListener('click',function(){var q=qt.value.trim();if(!q){qt.focus();return;}store('learn-q-'+K,'');ask(ctx()+'\n質問：'+q);});
+  qt.value=store('learn-q-'+K)||'';qt.addEventListener('input',function(){store('learn-q-'+K,qt.value);});
   var sb=document.createElement('button');sb.className='ask selask';sb.hidden=true;sb.textContent='選んだ部分をClaudeに聞く';document.body.appendChild(sb);
   var selText='',selSec=null;
   document.addEventListener('selectionchange',function(){var s=getSelection(),t=s?String(s).trim():'';
@@ -244,25 +256,25 @@ function showLesson(C,IDX,L){
   sb.addEventListener('mousedown',function(e){e.preventDefault();});
   sb.addEventListener('click',function(){sb.hidden=true;ask(ctx(selSec)+'\n本文のこの部分について、分かりやすく、具体例を交えて説明してください：「'+selText+'」');});
   if(location.hash){var el=document.querySelector(location.hash);el&&el.scrollIntoView();}
-  if(L.audio)player(B,L);
+  if(L.audio)player(B,L,K,BASE);
 }
 
-function player(B,L){
-  var CH=L.audio.chapters,au=new Audio();au.preload='metadata';au.src='lessons/'+L.audio.src+V;
+function player(B,L,K,BASE){
+  var CH=L.audio.chapters,au=new Audio(),RV=!!L.range;au.preload='metadata';au.src=BASE+L.audio.src+V;
   var pl=document.getElementById('player'),pp=document.getElementById('pl-pp'),bar=document.querySelector('#pl-bar i'),meta=document.getElementById('lsn-meta');
   var PLAY='<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>',PAUSE='<svg viewBox="0 0 16 16"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z" fill="currentColor"/></svg>';
-  var RATES=[1,1.2,1.4,1.6,0.9],ri=Math.max(0,RATES.indexOf(+store('learn-rate'))),PK='learn-pos-'+L.no,ci=-1,lastEl=null;
+  var RATES=[1,1.2,1.4,1.6,0.9],ri=Math.max(0,RATES.indexOf(+store('learn-rate'))),PK='learn-pos-'+K,ci=-1,lastEl=null;
   var blocks={};document.querySelectorAll('[data-ch]').forEach(function(e){blocks[e.dataset.ch]=e;});
   pp.innerHTML=PLAY;document.getElementById('pl-dur').textContent=mmss(L.audio.dur);
   function idx(t){var i=0;CH.forEach(function(c,k){if(c.t<=t+0.05)i=k;});return i;}
   function show(scroll){var n=idx(au.currentTime);bar.style.width=(au.currentTime/(au.duration||L.audio.dur)*100)+'%';
     document.getElementById('pl-cur').textContent=mmss(au.currentTime);
     if(n===ci&&!scroll)return;ci=n;var c=CH[n];
-    document.getElementById('pl-sec').textContent=B.en+' '+L.n+' — '+(n+1)+' / '+CH.length;
+    document.getElementById('pl-sec').textContent=B.en+(RV?'':' '+L.n)+' — '+(n+1)+' / '+CH.length;
     document.getElementById('pl-ttl').textContent=c.title;
     if(lastEl)lastEl.classList.remove('speaking');lastEl=blocks[c.title]||null;
     if(lastEl){lastEl.classList.add('speaking');if(scroll&&!document.hidden)window.scrollTo({top:lastEl.getBoundingClientRect().top+scrollY-20,behavior:'smooth'});}
-    if('mediaSession' in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:c.title,artist:B.name+' 第'+L.n+'講',album:L.title,artwork:[{src:'art/'+L.book+'.png',sizes:'512x512',type:'image/png'}]});}catch(e){}}
+    if('mediaSession' in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:c.title,artist:RV?'総復習':B.name+' 第'+L.n+'講',album:L.title,artwork:[{src:'art/'+(RV?'icon':L.book)+'.png',sizes:'512x512',type:'image/png'}]});}catch(e){}}
   function setPP(){pp.innerHTML=au.paused?PLAY:PAUSE;}
   function play(){pl.hidden=false;document.body.classList.add('listening');au.playbackRate=RATES[ri];
     var p=au.play();if(p&&p.catch)p.catch(function(e){meta.hidden=false;meta.textContent='再生できませんでした。もう一度押してください';});}

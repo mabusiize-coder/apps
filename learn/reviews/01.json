@@ -1,0 +1,212 @@
+{
+ "r": 1,
+ "range": [
+  1,
+  10
+ ],
+ "date": "2026-12-07",
+ "title": "第1回から第10回までの総復習",
+ "kicker": "10日分を、ひとつの線でつなぐ",
+ "lead": "講義が始まって、10日がたった。デザインの本が5講、映像の本が5講。毎日少しずつ聞いてきたことも、まとめて振り返ると、一本の線でつながって見えてくると思う。\n今日は総復習の回だ。前半でデザインの本、後半で映像の本を、1講ずつ要点だけたどる。最後に、2冊に共通している考え方をまとめる。忘れていたところがあれば、その講に戻って聞き直してほしい。新しいことを覚えるより、覚えたことを思い出すほうが、ずっと身につくと言われている。",
+ "sections": [
+  {
+   "h": "伝わる順番を決める",
+   "from": 1,
+   "book": "design",
+   "n": 1,
+   "title": "デザインは「伝わる順番」を決める仕事",
+   "body": "デザインは、飾る仕事ではない。見る人の目が、どこから入って、どこで止まるか。その順番を決める仕事だった。\nだから作る前に、一行を書く。誰に、何を伝えて、どうしてほしいか。この一行が、迷ったときの物差しになる。見られる場所と時間も考える。サムネイルなら、親指ほどの大きさで1秒ほど。伝えられるのは、せいぜい一つだ。\n画面の中の1位は、ひとつだけ。うまくいかないときは、足さずに削る。最後に、少し離れて目を細めて見る。1位にしたかったものが最初に目に入れば、合格だ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\">\n<rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/>\n<g transform=\"translate(40,30)\">\n<rect width=\"230\" height=\"250\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/>\n<rect x=\"18\" y=\"20\" width=\"194\" height=\"34\" fill=\"#E8452C\"/><rect x=\"18\" y=\"66\" width=\"150\" height=\"30\" fill=\"#141414\"/>\n<rect x=\"18\" y=\"108\" width=\"194\" height=\"30\" fill=\"#1F4FD8\"/><rect x=\"18\" y=\"150\" width=\"120\" height=\"30\" fill=\"#F4C744\"/>\n<rect x=\"18\" y=\"192\" width=\"194\" height=\"34\" fill=\"#E8452C\"/>\n<text x=\"115\" y=\"285\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">全部が主役</text>\n<text x=\"115\" y=\"308\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">→ どこも見られない</text></g>\n<g transform=\"translate(330,30)\">\n<rect width=\"230\" height=\"250\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/>\n<rect x=\"18\" y=\"24\" width=\"194\" height=\"110\" fill=\"#E8452C\"/>\n<rect x=\"18\" y=\"152\" width=\"150\" height=\"16\" fill=\"#141414\"/><rect x=\"18\" y=\"178\" width=\"110\" height=\"10\" fill=\"#C9C2B6\"/>\n<rect x=\"18\" y=\"196\" width=\"130\" height=\"10\" fill=\"#C9C2B6\"/><rect x=\"18\" y=\"214\" width=\"90\" height=\"10\" fill=\"#C9C2B6\"/>\n<text x=\"115\" y=\"285\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">主役はひとつ</text>\n<text x=\"115\" y=\"308\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">→ 順番に読まれる</text></g>\n</svg>",
+    "cap": "全部を強くすると、どこも見られない。主役をひとつに絞ると、目は順番に動く"
+   }
+  },
+  {
+   "h": "素人っぽさの正体",
+   "from": 3,
+   "book": "design",
+   "n": 2,
+   "title": "素人っぽさの正体",
+   "body": "なんとなく安っぽい。その正体は、小さな違和感の合計だった。原因は三つ。ずれていること。数が多いこと。差が中途半端なこと。\nずれは、目で置かずに数字で置けば直る。左端も余白も、同じ関係のものは同じ数字にする。数の多さは、作る前に上限を決めれば防げる。書体は二つまで、文字の大きさは大中小の三段階、色は基本の色に強調の色を一つ。\n中途半端な差には、二択で答える。完全に揃えるか、大きく崩すか。仕上げには、線を引く、数を数える、差を確かめる。この三つの点検をする。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\">\n<rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/>\n<text x=\"300\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">安っぽさは、小さな違和感の足し算</text>\n<g font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">\n<rect x=\"40\" y=\"80\" width=\"140\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"110\" y=\"117\" fill=\"#E8452C\">ずれ</text>\n<text x=\"200\" y=\"120\" font-size=\"26\" fill=\"#141414\">＋</text>\n<rect x=\"220\" y=\"80\" width=\"140\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"290\" y=\"117\" fill=\"#E8452C\">数の多さ</text>\n<text x=\"380\" y=\"120\" font-size=\"26\" fill=\"#141414\">＋</text>\n<rect x=\"400\" y=\"80\" width=\"160\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"117\" fill=\"#E8452C\">中途半端な差</text></g>\n<path d=\"M300 160 v40\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"290,196 310,196 300,212\" fill=\"#141414\"/>\n<rect x=\"110\" y=\"226\" width=\"380\" height=\"54\" fill=\"#141414\"/>\n<text x=\"300\" y=\"260\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">なんとなく素人っぽい</text>\n<text x=\"300\" y=\"312\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">一つひとつは小さい。でも見る人は合計で感じる</text>\n</svg>",
+    "cap": "ずれ・数の多さ・中途半端な差。小さな違和感が積み重なって安っぽさになる"
+   }
+  },
+  {
+   "h": "分解して盗む",
+   "from": 5,
+   "book": "design",
+   "n": 3,
+   "title": "うまいデザインを分解して盗む",
+   "body": "うまいデザインは、センスの一言で片づけずに、分解できる。手順は三つ。見る、測る、作り直す。\n見るときは、目に入った順に番号をふり、なぜその順番なのかを一行で書く。測るときは、雰囲気ではなく数字を拾う。端の余白、一番大きい文字と一番小さい文字の大きさ、色と書体の数。\n作り直すときは、お手本を閉じて、自分の素材で作る。そのあと重ねて比べると、ずれに自分のくせが出る。主役が控えめすぎる、余白が狭すぎる、といったくせだ。拾った数字は、なぜ良いかの一行と一緒に、参考ファイルに貯めておく。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\">\n<rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/>\n<text x=\"300\" y=\"40\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">フランクリンの練習法</text>\n<rect x=\"30\" y=\"100\" width=\"96\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"78\" y=\"136\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">読む</text>\n<polygon points=\"129,122 129,138 139,130\" fill=\"#141414\"/>\n<rect x=\"142\" y=\"100\" width=\"96\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"136\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">メモを残す</text>\n<polygon points=\"241,122 241,138 251,130\" fill=\"#141414\"/>\n<rect x=\"254\" y=\"100\" width=\"96\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"302\" y=\"136\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">数日おく</text>\n<polygon points=\"353,122 353,138 363,130\" fill=\"#141414\"/>\n<rect x=\"366\" y=\"100\" width=\"96\" height=\"60\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"414\" y=\"136\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">見ずに書く</text>\n<polygon points=\"465,122 465,138 475,130\" fill=\"#141414\"/>\n<rect x=\"478\" y=\"100\" width=\"96\" height=\"60\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"526\" y=\"136\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">比べて直す</text>\n<path d=\"M526 160 V214 H78 V172\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"70,174 86,174 78,162\" fill=\"#141414\"/>\n<text x=\"300\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">次のお手本でくり返す</text>\n<text x=\"300\" y=\"300\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">ずれた所が、そのまま次の学びになる</text>\n</svg>",
+    "cap": "一度手放して作り直し、原本と比べる。ずれが次の学びになる"
+   }
+  },
+  {
+   "h": "制約が良いデザインを生む",
+   "from": 7,
+   "book": "design",
+   "n": 4,
+   "title": "制約が良いデザインを生む",
+   "body": "自由すぎると、かえって手が止まる。制約は邪魔ものではなく、考える場所をはっきりさせてくれるものだった。\nだから作る前に、五つを決める。書体は二つまで。文字の大きさは三段階くらい。色は基本の色に強調の色を一つ。余白は、八の倍数のように決めた刻みから選ぶ。そして、どこに揃えるかの線。\nこれを大きく育てたものが、デザインシステムだ。決めておくと、速くなり、揃い、人にも頼みやすくなる。ただ、決めごとは檻ではない。合わなければ直して育てる。破るときは、一か所だけ、わざと破る。",
+   "fig": {
+    "cap": "選べる数が多いほど迷う。先に絞ると、早く決まり、自然に揃う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"150\" y=\"52\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">選べる数が無限</text><text x=\"450\" y=\"52\" font-size=\"20\" fill=\"#E8452C\" text-anchor=\"middle\" font-weight=\"700\">選べる数は3つ</text><circle cx=\"110\" cy=\"231\" r=\"9\" fill=\"#C9C2B6\"/><rect x=\"136\" y=\"226\" width=\"16\" height=\"16\" fill=\"#555\"/><polygon points=\"205,72 216,94 194,94\" fill=\"#555\"/><circle cx=\"191\" cy=\"139\" r=\"14\" fill=\"#1F4FD8\"/><rect x=\"175\" y=\"207\" width=\"26\" height=\"26\" fill=\"#555\"/><polygon points=\"213,109 222,127 204,127\" fill=\"#1F4FD8\"/><circle cx=\"183\" cy=\"179\" r=\"7\" fill=\"#141414\"/><rect x=\"214\" y=\"89\" width=\"15\" height=\"15\" fill=\"#1F4FD8\"/><polygon points=\"127,73 141,101 113,101\" fill=\"#F4C744\"/><circle cx=\"202\" cy=\"179\" r=\"13\" fill=\"#141414\"/><rect x=\"142\" y=\"218\" width=\"18\" height=\"18\" fill=\"#555\"/><polygon points=\"143,95 152,113 134,113\" fill=\"#E8452C\"/><circle cx=\"176\" cy=\"135\" r=\"13\" fill=\"#F4C744\"/><rect x=\"236\" y=\"227\" width=\"27\" height=\"27\" fill=\"#F4C744\"/><polygon points=\"179,166 191,190 167,190\" fill=\"#C9C2B6\"/><circle cx=\"186\" cy=\"229\" r=\"10\" fill=\"#555\"/><rect x=\"127\" y=\"78\" width=\"19\" height=\"19\" fill=\"#F4C744\"/><polygon points=\"228,155 236,171 220,171\" fill=\"#C9C2B6\"/><circle cx=\"232\" cy=\"247\" r=\"11\" fill=\"#1F4FD8\"/><rect x=\"108\" y=\"97\" width=\"29\" height=\"29\" fill=\"#E8452C\"/><polygon points=\"213,191 225,215 201,215\" fill=\"#E8452C\"/><circle cx=\"67\" cy=\"185\" r=\"7\" fill=\"#1F4FD8\"/><text x=\"150\" y=\"300\" font-size=\"18\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"400\">迷って、止まる</text><line x1=\"300\" y1=\"70\" x2=\"300\" y2=\"300\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"370\" y=\"140\" width=\"50\" height=\"50\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"435\" y=\"140\" width=\"50\" height=\"50\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"500\" y=\"140\" width=\"50\" height=\"50\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"450\" y=\"300\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"400\">すぐ決まり、揃う</text></svg>"
+   }
+  },
+  {
+   "h": "近接・整列・反復・対比",
+   "from": 9,
+   "book": "design",
+   "n": 5,
+   "title": "4つの原則：近接・整列・反復・対比",
+   "body": "ロビン・ウィリアムズの四つの原則は、名前を知ると、急にあちこちで見えてくる。\n近接は、関係のあるものを近づけ、関係のないものを離すこと。整列は、どの要素も見えない線でつなぐこと。反復は、同じ色や書体や間隔をくり返して、ひとつにまとめること。対比は、違うなら、はっきり違えること。\n使う順番も大事だった。近接でまとめ、整列で端をそろえ、反復でそろえる。ここで画面は静かに整う。最後に対比で、主役ひとつだけを思い切り違える。整える前に目立たせようとすると、うまくいかない。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"30\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"172\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"314\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"456\" y=\"52\" width=\"114\" height=\"180\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"46\" y=\"76\" width=\"82\" height=\"10\" fill=\"#E8452C\"/><rect x=\"46\" y=\"90\" width=\"82\" height=\"8\" fill=\"#555\"/><rect x=\"46\" y=\"104\" width=\"82\" height=\"8\" fill=\"#555\"/><rect x=\"46\" y=\"152\" width=\"82\" height=\"10\" fill=\"#E8452C\"/><rect x=\"46\" y=\"166\" width=\"82\" height=\"8\" fill=\"#555\"/><rect x=\"46\" y=\"180\" width=\"82\" height=\"8\" fill=\"#555\"/><line x1=\"190\" y1=\"66\" x2=\"190\" y2=\"220\" stroke=\"#E8452C\" stroke-width=\"3\"/><rect x=\"190\" y=\"76\" width=\"72\" height=\"12\" fill=\"#141414\"/><rect x=\"190\" y=\"98\" width=\"86\" height=\"8\" fill=\"#555\"/><rect x=\"190\" y=\"112\" width=\"60\" height=\"8\" fill=\"#555\"/><rect x=\"190\" y=\"134\" width=\"86\" height=\"46\" fill=\"#C9C2B6\"/><rect x=\"190\" y=\"190\" width=\"50\" height=\"8\" fill=\"#555\"/><rect x=\"330\" y=\"66\" width=\"82\" height=\"44\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"338\" y=\"74\" width=\"8\" height=\"28\" fill=\"#E8452C\"/><rect x=\"352\" y=\"76\" width=\"52\" height=\"8\" fill=\"#555\"/><rect x=\"352\" y=\"90\" width=\"36\" height=\"6\" fill=\"#555\"/><rect x=\"330\" y=\"122\" width=\"82\" height=\"44\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"338\" y=\"130\" width=\"8\" height=\"28\" fill=\"#E8452C\"/><rect x=\"352\" y=\"132\" width=\"52\" height=\"8\" fill=\"#555\"/><rect x=\"352\" y=\"146\" width=\"36\" height=\"6\" fill=\"#555\"/><rect x=\"330\" y=\"178\" width=\"82\" height=\"44\" fill=\"#F4EFE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"338\" y=\"186\" width=\"8\" height=\"28\" fill=\"#E8452C\"/><rect x=\"352\" y=\"188\" width=\"52\" height=\"8\" fill=\"#555\"/><rect x=\"352\" y=\"202\" width=\"36\" height=\"6\" fill=\"#555\"/><rect x=\"472\" y=\"74\" width=\"82\" height=\"60\" fill=\"#E8452C\"/><rect x=\"472\" y=\"160\" width=\"62\" height=\"6\" fill=\"#555\"/><rect x=\"472\" y=\"174\" width=\"50\" height=\"6\" fill=\"#555\"/><rect x=\"472\" y=\"188\" width=\"58\" height=\"6\" fill=\"#555\"/><text x=\"87\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">近接</text><text x=\"87\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">まとめる</text><text x=\"229\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">整列</text><text x=\"229\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">そろえる</text><text x=\"371\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">反復</text><text x=\"371\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">くり返す</text><text x=\"513\" y=\"270\" font-size=\"24\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">対比</text><text x=\"513\" y=\"298\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">差をつける</text></svg>",
+    "cap": "4つの原則は、まとめる・そろえる・くり返す・差をつける、の4つの動き"
+   }
+  },
+  {
+   "h": "映像は感情の設計",
+   "from": 2,
+   "book": "video",
+   "n": 1,
+   "title": "映像は感情の設計である",
+   "body": "映像は、説明が得意な道具ではない。強みは、表情や声や間で、見る人の気持ちを直接動かせることだった。\nだから作る前に、見終わった人に残したい気持ちを一語で決める。わくわく、すっきり、悔しい。同じ100切りの素材でも、達成感にするか、笑いにするかで、残すカットはまるで変わる。情報は、気持ちを運ぶ乗り物だ。\n気持ちには上がり下がりがいる。谷があるから、山が効く。一本の動画に、テーマはひとつ。外した場面は捨てずに、ショートや別の回に回せばいい。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\">\n<rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/>\n<text x=\"300\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">見終わったあと、残るもの</text>\n<g transform=\"translate(40,70)\"><rect width=\"230\" height=\"200\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/>\n<text x=\"115\" y=\"40\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">情報</text>\n<rect x=\"30\" y=\"64\" width=\"170\" height=\"12\" fill=\"#555\"/><rect x=\"30\" y=\"88\" width=\"140\" height=\"12\" fill=\"#C9C2B6\"/>\n<rect x=\"30\" y=\"112\" width=\"160\" height=\"12\" fill=\"#C9C2B6\"/><rect x=\"30\" y=\"136\" width=\"100\" height=\"12\" fill=\"#C9C2B6\"/>\n<text x=\"115\" y=\"182\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">細かいことは薄れる</text></g>\n<g transform=\"translate(330,70)\"><rect width=\"230\" height=\"200\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/>\n<text x=\"115\" y=\"40\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">気持ち</text>\n<circle cx=\"115\" cy=\"104\" r=\"46\" fill=\"#1F4FD8\"/>\n<text x=\"115\" y=\"111\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">胸が熱い</text>\n<text x=\"115\" y=\"182\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1F4FD8\">長く残る</text></g>\n<text x=\"300\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">映像の強みは、表情・音・間で気持ちを動かせること</text>\n</svg>",
+    "cap": "細かい情報は薄れていく。見終わったときの気持ちは長く残る"
+   }
+  },
+  {
+   "h": "映像は時間のデザイン",
+   "from": 4,
+   "book": "video",
+   "n": 2,
+   "title": "映像は時間のデザイン",
+   "body": "紙と違って、映像は一秒ごとに、見続けるかやめるかを選ばれている。人の注意は、放っておくと少しずつ減っていく。特に最初の30秒で大きく減る。\nだから冒頭では、サムネイルとタイトルで約束した期待に、できるだけ早く答える。あいさつや説明を先に並べない。\nそのあとは、変化と予告で注意をこぎ直す。変化は、話の区切りに置く。予告は、答えを言わずに問いだけを置き、必ず回収する。見どころは、冒頭にちら見せ、途中に中くらいの山、終わり近くに一番の山。公開したら、視聴者維持率のグラフで答え合わせをする。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">何もしなければ、見る人は減っていく</text>\n<line x1=\"80\" y1=\"70\" x2=\"80\" y2=\"270\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"80\" y1=\"270\" x2=\"550\" y2=\"270\" stroke=\"#141414\" stroke-width=\"3\"/>\n<text x=\"70\" y=\"82\" font-size=\"14\" text-anchor=\"end\" fill=\"#555\">100</text>\n<text x=\"550\" y=\"296\" font-size=\"14\" text-anchor=\"end\" fill=\"#555\">時間</text>\n<text x=\"88\" y=\"296\" font-size=\"14\" fill=\"#555\">はじまり</text>\n<path d=\"M82 78 C110 80 125 140 160 160 S 300 200 540 236\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/>\n<rect x=\"160\" y=\"88\" width=\"170\" height=\"34\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">最初にどっと減る</text>\n<line x1=\"160\" y1=\"122\" x2=\"132\" y2=\"132\" stroke=\"#141414\" stroke-width=\"2\"/>\n<rect x=\"340\" y=\"150\" width=\"190\" height=\"34\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"435\" y=\"173\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">そのあとも少しずつ</text>\n<line x1=\"420\" y1=\"184\" x2=\"420\" y2=\"214\" stroke=\"#141414\" stroke-width=\"2\"/></svg>",
+    "cap": "始まってすぐ大きく減り、そのあとも何もしなければ少しずつ減っていく"
+   }
+  },
+  {
+   "h": "構成の型",
+   "from": 6,
+   "book": "video",
+   "n": 3,
+   "title": "構成の型",
+   "body": "素材を起きた順に並べても、面白い順になるとは限らない。型は、見る人のための地図だった。\nどの型でも、最初にやることは同じ。冒頭で、何が起きるかを約束する。そして最後に、同じ大きさの答えで必ず回収する。\n三幕構成は、設定、対立、解決。YouTubeでは設定を短くして、対立を厚くする。起承転結は、ぶつかり合いではなく、転で視点をずらして話を動かす型だ。\n山場は終わりの少し手前に置き、その前に一番深い谷を置く。山場のあとは短く締める。型は、撮る前から使える。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/>\n<text x=\"300\" y=\"50\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">型があると、見る人は迷わない</text>\n<g transform=\"translate(40,70)\"><rect width=\"240\" height=\"180\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/>\n<polyline points=\"20,150 50,60 80,130 110,40 140,160 170,70 200,120 220,90\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"212\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">起きた順に並べる</text>\n<text x=\"120\" y=\"236\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">どこへ行くか分からない</text></g>\n<g transform=\"translate(320,70)\"><rect width=\"240\" height=\"180\" fill=\"#fff\" stroke=\"#141414\" stroke-width=\"3\"/>\n<line x1=\"20\" y1=\"150\" x2=\"70\" y2=\"150\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><line x1=\"70\" y1=\"150\" x2=\"170\" y2=\"70\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><line x1=\"170\" y1=\"70\" x2=\"200\" y2=\"40\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><line x1=\"200\" y1=\"40\" x2=\"220\" y2=\"110\" stroke=\"#1F4FD8\" stroke-width=\"4\"/>\n<circle cx=\"200\" cy=\"40\" r=\"9\" fill=\"#E8452C\"/>\n<text x=\"120\" y=\"212\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">型に沿って並べる</text>\n<text x=\"120\" y=\"236\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1F4FD8\">行き先が見えている</text></g></svg>",
+    "cap": "起きた順ではなく、型に沿って並べると行き先が見える"
+   }
+  },
+  {
+   "h": "ディレクターは決める人",
+   "from": 8,
+   "book": "video",
+   "n": 4,
+   "title": "ディレクターの仕事とは",
+   "body": "ディレクターは、何でも自分でやる人ではない。現場や編集で生まれる判断の、答えが集まる人。決める人だった。\n決めるよりどころが、狙いだ。誰に、何を感じてほしいかを一言にする。使える一言かどうかは、二つの場面のどちらを残すか迷ったとき、答えが出るかで確かめる。\n狙いは、出演者にも、外注の編集者にも渡す。細かい指示は書いた場面にしか効かないが、狙いは想定外の場面でも効く。意見は広く集め、決めるのは一人。決めないのが、一番高くつく。最後に通して見る責任も、ディレクターにある。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">現場の判断は、すべて狙いに集まる</text><line x1=\"300\" y1=\"195\" x2=\"120\" y2=\"110\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"300\" y1=\"195\" x2=\"480\" y2=\"110\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"300\" y1=\"195\" x2=\"120\" y2=\"280\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"300\" y1=\"195\" x2=\"480\" y2=\"280\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"86\" width=\"120\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"116\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">出演者</text><rect x=\"420\" y=\"86\" width=\"120\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"480\" y=\"116\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">カメラ</text><rect x=\"60\" y=\"256\" width=\"120\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"286\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">編集</text><rect x=\"420\" y=\"256\" width=\"120\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"480\" y=\"286\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">サムネ</text><circle cx=\"300\" cy=\"195\" r=\"62\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"190\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">狙い</text><text x=\"300\" y=\"216\" font-size=\"15\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#FFFFFF\">一言</text></svg>",
+    "cap": "出演者もカメラも編集もサムネも、判断の答えは一つの狙いに集まる"
+   }
+  },
+  {
+   "h": "企画を立てる",
+   "from": 10,
+   "book": "video",
+   "n": 5,
+   "title": "企画を立てる",
+   "body": "ネタは、素材の名前にすぎない。100切りに挑戦、はまだ企画ではなかった。企画は、ネタを、見る人が見たいと思う形に変えたものだ。\nまず、誰が何を見たいのかを決める。100が切れずに悩む週末ゴルファーなら、完璧なスイングより、崩れた人がどう立て直すかを見たい。\n次に切り口。ネタに一つだけ何かを掛ける。クラブ3本だけ、のような制約。対決。比べる。見る人の頭に問いが生まれれば、いい切り口だ。\n撮る前に仮のタイトルを書き、企画書は1枚にまとめる。項目は、タイトル、誰に、狙い、冒頭の約束、見どころ三つ、ルールと持ち物の六つ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"120\" width=\"150\" height=\"100\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"115\" y=\"160\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"bold\">ネタ</text><text x=\"115\" y=\"192\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"normal\">100切り</text><line x1=\"200\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"260,170 248,163 248,177\" fill=\"#141414\"/><rect x=\"270\" y=\"50\" width=\"290\" height=\"240\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"415\" y=\"84\" font-size=\"22\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"bold\">企画</text><rect x=\"290\" y=\"106\" width=\"80\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"330\" y=\"134\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">誰が</text><text x=\"386\" y=\"134\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">週末ゴルファーが</text><rect x=\"290\" y=\"164\" width=\"80\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"330\" y=\"192\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">何を</text><text x=\"386\" y=\"192\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">崩れて立て直す姿</text><rect x=\"290\" y=\"222\" width=\"80\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"0\"/><text x=\"330\" y=\"250\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"bold\">切り口</text><text x=\"386\" y=\"250\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\" font-weight=\"normal\">クラブ3本だけ</text><text x=\"115\" y=\"260\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\" font-weight=\"normal\">素材の名前</text></svg>",
+    "cap": "ネタは素材の名前。誰が何を見たいかと切り口が加わって、はじめて企画になる"
+   }
+  },
+  {
+   "h": "2冊に通っている一本の線",
+   "book": "both",
+   "body": "こうして並べてみると、2冊は、同じことを別の言葉で言っているのが分かる。\nひとつめは、作る前に一言で決めること。デザインでは、誰に何を伝えてどうしてほしいかの一行。映像では、残したい気持ちの一語。ディレクションでは、狙いの一言。どれも、迷ったときに戻る物差しだ。\nふたつめは、主役をひとつにすること。画面の1位はひとつ。一本の動画のテーマもひとつ。対比で思い切り違えるのも、主役ひとつだけ。\nみっつめは、差をはっきりつけること。中途半端な差は違和感になる。谷があるから山が効く。デザインの対比と、映像の上がり下がりは、同じ考え方の別の姿だと思う。\nそして、決めごとと型。デザインの五つの決めごとも、映像の構成の型も、自由を奪う檻ではない。中身に集中するための枠だ。"
+  }
+ ],
+ "keys": [
+  "作る前に一言で決める。伝えたいことの一行、残したい気持ちの一語、狙いの一言",
+  "主役はひとつ。画面の1位も、動画のテーマも、思い切り違えるのも一つだけ",
+  "差ははっきりつける。中途半端な差は違和感になり、谷があるから山が効く",
+  "書体・大きさ・色・余白・揃える線を先に決め、整えてから主役を目立たせる",
+  "冒頭で約束し、変化と予告で注意をつなぎ、山場は終わりの少し手前に置く"
+ ],
+ "practice": {
+  "title": "10日分で、次の回を1枚に",
+  "body": "担当している動画の次の回を、10日分の学びを使って1枚にまとめてみる。まず、狙いの一言と、残したい気持ちの一語を書く。次に、冒頭の約束、途中の谷、最後の山場を一行ずつ。仮のタイトルを書き、サムネイルの1位の要素をひとつだけ決める。書体と色の数も先に決めておく。書けたら、二つの場面のどちらを残すか迷ったときに、その一言で答えが出るかを試す。"
+ },
+ "audio": {
+  "src": "01.mp3",
+  "dur": 721.7,
+  "engine": "gemini",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 44.63,
+    "title": "伝わる順番を決める"
+   },
+   {
+    "t": 105.26,
+    "title": "素人っぽさの正体"
+   },
+   {
+    "t": 155.47,
+    "title": "分解して盗む"
+   },
+   {
+    "t": 210.1,
+    "title": "制約が良いデザインを生む"
+   },
+   {
+    "t": 264.47,
+    "title": "近接・整列・反復・対比"
+   },
+   {
+    "t": 320.48,
+    "title": "映像は感情の設計"
+   },
+   {
+    "t": 365.31,
+    "title": "映像は時間のデザイン"
+   },
+   {
+    "t": 411.82,
+    "title": "構成の型"
+   },
+   {
+    "t": 457.42,
+    "title": "ディレクターは決める人"
+   },
+   {
+    "t": 506.66,
+    "title": "企画を立てる"
+   },
+   {
+    "t": 560.56,
+    "title": "2冊に通っている一本の線"
+   },
+   {
+    "t": 629.71,
+    "title": "今日の要点"
+   },
+   {
+    "t": 672.2,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
