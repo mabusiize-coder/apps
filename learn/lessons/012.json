@@ -1,0 +1,131 @@
+{
+ "no": 12,
+ "book": "video",
+ "n": 6,
+ "part": "第2部 ディレクション",
+ "date": "2026-12-07",
+ "title": "構成台本と段取り",
+ "kicker": "撮れ高は、撮る前に決まる",
+ "lead": "前回は、企画を1枚の紙にまとめるところまで進んだ。今日は、その1枚を、撮影の日にそのまま動ける形に変える話をしたい。面白い動画は、現場のひらめきだけでは生まれないと思う。むしろ、準備が細かいほど、現場で遊ぶ余裕が生まれる。撮れ高を先に決める。構成台本を書く。香盤表で一日を組み、予備を用意しておく。地味な作業に聞こえるかもしれない。でも、この地味さが、当日の自由を支えている。",
+ "review": [
+  {
+   "q": "企画書1枚に書く六つの項目は何だったか。",
+   "a": "仮のタイトル、誰に向けた動画か、狙いの一言、冒頭の約束、見どころの場面三つ、ルールと当日に必要なもの。"
+  },
+  {
+   "q": "作り始める前に、一語で決めておくものは何だったか。",
+   "a": "見終わった人に残したい気持ち。迷ったら、その一語に戻って判断する。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "撮れ高を、先に決める",
+   "body": "撮れ高とは、動画に使える、面白い場面のことだ。素人は、とにかくカメラを回して、あとから編集で面白いところを探す。たいてい、肝心の瞬間が撮れていない。\nプロは逆から考える。完成した動画を、頭の中で先に再生してみる。冒頭で何を言っているか。どこで盛り上がり、どう終わるか。そこから、絶対に撮らなければいけない場面を書き出す。\nたとえば、クラブ3本で100切り、という企画ならどうだろう。冒頭の意気込み。3本を選ぶ場面と、その理由。追い込まれた一打と、そのときの顔。最後にスコアが出る瞬間。この四つが撮れていなければ、ほかがどれだけ良くても動画にならない。\nもう一つ、忘れがちなのが、つなぎの画だ。ゴルフ場の全景、移動するカート、風に揺れる旗。話と話の間をつなぐ短い画がないと、編集のときに、つなぎ目がごつごつして見える。これも一覧に入れておく。\n料理で言えば、献立を決めてから買い物に行くようなものだと思う。献立なしで市場に行くと、楽しいけれど、肝心の材料を買い忘れる。撮れ高の一覧は、撮影の日の買い物メモだ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"40\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">完成の画から、逆に決める</text><rect x=\"40\" y=\"64\" width=\"70\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"75.0\" y=\"90\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">冒頭</text><rect x=\"118\" y=\"64\" width=\"60\" height=\"40\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"148.0\" y=\"90\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">ルール</text><rect x=\"186\" y=\"64\" width=\"120\" height=\"40\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"246.0\" y=\"90\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">前半</text><rect x=\"314\" y=\"64\" width=\"130\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"379.0\" y=\"90\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">山場</text><rect x=\"452\" y=\"64\" width=\"80\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"492.0\" y=\"90\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">結果</text><text x=\"300\" y=\"132\" font-size=\"16\" fill=\"#555\" text-anchor=\"middle\">↓ 必ず撮るものを書き出す</text><rect x=\"110\" y=\"150\" width=\"26\" height=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"115\" y1=\"163\" x2=\"122\" y2=\"171\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><line x1=\"122\" y1=\"171\" x2=\"132\" y2=\"155\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"152\" y=\"169\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">約束の一言</text><rect x=\"110\" y=\"190\" width=\"26\" height=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"115\" y1=\"203\" x2=\"122\" y2=\"211\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><line x1=\"122\" y1=\"211\" x2=\"132\" y2=\"195\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"152\" y=\"209\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">クラブを選ぶ場面</text><rect x=\"110\" y=\"230\" width=\"26\" height=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"115\" y1=\"243\" x2=\"122\" y2=\"251\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><line x1=\"122\" y1=\"251\" x2=\"132\" y2=\"235\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"152\" y=\"249\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">勝負の一打と表情</text><rect x=\"110\" y=\"270\" width=\"26\" height=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"115\" y1=\"283\" x2=\"122\" y2=\"291\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><line x1=\"122\" y1=\"291\" x2=\"132\" y2=\"275\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"152\" y=\"289\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">スコアが出る瞬間</text></svg>",
+    "cap": "完成した動画を先に思い浮かべ、必ず撮る場面を書き出す"
+   }
+  },
+  {
+   "h": "構成台本は、セリフを書かない",
+   "body": "撮れ高が決まったら、構成台本にする。ドラマの台本と違って、バラエティや企画動画の構成台本には、ふつうセリフを書かない。出演者の言葉は、現場で生まれるからだ。\nでは、何を書くのか。場面の順番。それぞれの場面の狙い。必ず撮るもの。そして、完成したときの目安の長さ。この四つの欄があれば、たいていの企画は回る。\n大事なのは、狙いの欄に、起きてほしいことを書くことだ。ここで出演者が少し追い込まれてほしい。ここでは、ルールが見る人に一発で分かってほしい。そう書いておけば、現場で何をしかけるかが、自然に決まってくる。\nセリフを書かないのは、手抜きではない。言わせた言葉は、見る人にすぐばれる。起きてほしいことだけを決め、言葉は出演者にまかせる。その線引きが、構成台本の腕だと思う。\nこの台本は、外注の編集者にもそのまま渡すといい。狙いの欄があれば、たくさんの素材のどこを使うべきか、編集者が迷わずにすむ。撮影の前に書いた一枚が、編集の指示書にもなるわけだ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">構成台本：セリフではなく、起きてほしいこと</text><rect x=\"40\" y=\"56\" width=\"90\" height=\"32\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"85.0\" y=\"78\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">場面</text><rect x=\"130\" y=\"56\" width=\"150\" height=\"32\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"205.0\" y=\"78\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">狙い</text><rect x=\"280\" y=\"56\" width=\"150\" height=\"32\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"355.0\" y=\"78\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">必ず撮る</text><rect x=\"430\" y=\"56\" width=\"110\" height=\"32\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"485.0\" y=\"78\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">完成の尺</text><rect x=\"40\" y=\"88\" width=\"90\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"85.0\" y=\"122\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">冒頭</text><rect x=\"130\" y=\"88\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"205.0\" y=\"122\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">約束を見せる</text><rect x=\"280\" y=\"88\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"355.0\" y=\"122\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">意気込みの一言</text><rect x=\"430\" y=\"88\" width=\"110\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"485.0\" y=\"122\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">1分</text><rect x=\"40\" y=\"144\" width=\"90\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"85.0\" y=\"178\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">ルール</text><rect x=\"130\" y=\"144\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"205.0\" y=\"178\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">制約を分からせる</text><rect x=\"280\" y=\"144\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"355.0\" y=\"178\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">クラブを選ぶ</text><rect x=\"430\" y=\"144\" width=\"110\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"485.0\" y=\"178\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">1分</text><rect x=\"40\" y=\"200\" width=\"90\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"85.0\" y=\"234\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">山場</text><rect x=\"130\" y=\"200\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"205.0\" y=\"234\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">追い込まれる</text><rect x=\"280\" y=\"200\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"355.0\" y=\"234\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">勝負の一打</text><rect x=\"430\" y=\"200\" width=\"110\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"485.0\" y=\"234\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">6分</text><text x=\"300\" y=\"320\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">セリフは書かない。出演者の言葉は現場で生まれる</text></svg>",
+    "cap": "場面・狙い・必ず撮る・完成の尺。セリフの欄は作らない"
+   }
+  },
+  {
+   "h": "尺から、逆算する",
+   "body": "構成台本の最後の欄、完成の尺について、もう少し話したい。尺とは、映像の長さのことだ。\n15分の動画を作るなら、場面ごとに何分を使うかを先に割りふる。冒頭とルールで2分。前半で4分。山場で6分。結果と締めで3分。数字はだいたいでいい。こうして並べると、どこに撮影の時間と力をかけるべきかが見えてくる。\nゴルフの企画だと、9ホールを全部同じように撮りがちだ。でも、完成の尺で見れば、全部のホールに同じ長さは使えない。山場になりそうなホールには、カメラを増やし、引きの画も寄りの画も厚く押さえる。なんでもないホールは、結果が分かる最低限でいい。\n映像の本の第2講で、注意は時間とともに減ると話した。尺を割りふるのは、その減り方に合わせて、見どころを置き直す作業でもある。撮る前に尺を考えておくと、編集の時間もぐっと短くなる。"
+  },
+  {
+   "h": "香盤表で、一日を組む",
+   "body": "段取りの道具として、香盤表を使う。もとは舞台やテレビの言葉で、誰が、いつ、どこで、何をするかを一枚にまとめた時間割だ。\n書く欄は、時刻、場所、場面、出演者、それに機材や注意すること。集合、機材の確認、オープニング、スタート、昼食、後半、結果発表、撤収。ここまでを時刻で並べる。\nゴルフ場での撮影なら、とくに気にしたいことがいくつかある。スタートの時刻は動かせない。前後の組がいるので、一打のたびに長く止まれない。冬は日が早く沈むので、結果発表を夕方の暗さの中で撮ることにならないよう、逆算しておく。昼食の時間は、バッテリーを充電し、データを写しておく時間でもある。\n香盤表は、自分のためというより、チーム全員の頭をそろえるためにある。出演者もカメラマンも、次に何が起きるかを知っていれば、待ち時間が減り、集中が続く。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">香盤表：誰が、いつ、どこで</text><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"300\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"60\" y=\"98\" font-size=\"15\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">8:00</text><rect x=\"84\" y=\"80\" width=\"300\" height=\"28\" fill=\"#C9C2B6\"/><text x=\"96\" y=\"100\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\">集合・機材確認</text><text x=\"60\" y=\"136\" font-size=\"15\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">8:40</text><rect x=\"84\" y=\"118\" width=\"300\" height=\"28\" fill=\"#1F4FD8\"/><text x=\"96\" y=\"138\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"start\">オープニング撮影</text><text x=\"60\" y=\"174\" font-size=\"15\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">9:20</text><rect x=\"84\" y=\"156\" width=\"300\" height=\"28\" fill=\"#1F4FD8\"/><text x=\"96\" y=\"176\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"start\">スタート 前半</text><text x=\"60\" y=\"212\" font-size=\"15\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">12:00</text><rect x=\"84\" y=\"194\" width=\"300\" height=\"28\" fill=\"#C9C2B6\"/><text x=\"96\" y=\"214\" font-size=\"15\" fill=\"#141414\" text-anchor=\"start\">昼食・充電</text><text x=\"60\" y=\"250\" font-size=\"15\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">13:00</text><rect x=\"84\" y=\"232\" width=\"300\" height=\"28\" fill=\"#1F4FD8\"/><text x=\"96\" y=\"252\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"start\">後半・山場</text><text x=\"60\" y=\"288\" font-size=\"15\" fill=\"#141414\" text-anchor=\"end\" font-weight=\"700\">15:30</text><rect x=\"84\" y=\"270\" width=\"300\" height=\"28\" fill=\"#1F4FD8\"/><text x=\"96\" y=\"290\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"start\">結果発表・撤収</text><rect x=\"410\" y=\"150\" width=\"150\" height=\"76\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"485\" y=\"182\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">日没の前に</text><text x=\"485\" y=\"206\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">結果を撮る</text></svg>",
+    "cap": "香盤表は、チーム全員が同じ時間割で動くための一枚"
+   }
+  },
+  {
+   "h": "予備を、組みこんでおく",
+   "body": "どんなに準備しても、撮影の日には何かが起きる。雨が降る。電池が切れる。出演者が遅れる。だから、予備を最初から段取りに組みこんでおく。\n一つ目は、物の予備だ。電池、記録用のカード、マイクの電池。多めに持っていくのは当たり前で、どこに入れたかまで決めておく。\n二つ目は、時間の予備だ。香盤表をぎっしり詰めると、一つの遅れが全部に響く。場面と場面の間に、少しずつすき間を残しておく。\n三つ目が、いちばん大事な、削る順番だ。撮れ高の一覧を、必ず撮るもの、できれば撮るもの、余裕があれば撮るもの、の三段に分けておく。時間が足りなくなったら、下の段から迷わず削る。現場でゼロから考えると、焦って、必ず撮るものまで落としてしまう。\n雨の日の案も、一つだけでいいので用意しておく。予備があると、不思議と予定どおりに進むことが多いと思う。気持ちに余裕が生まれるからだろう。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"40\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">時間が足りないとき、削る順番を先に決める</text><rect x=\"120\" y=\"70\" width=\"56\" height=\"48\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"148\" y=\"103\" font-size=\"22\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">A</text><text x=\"196\" y=\"101\" font-size=\"17\" fill=\"#141414\" text-anchor=\"start\">必ず撮る</text><rect x=\"120\" y=\"132\" width=\"56\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"148\" y=\"165\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">B</text><text x=\"196\" y=\"163\" font-size=\"17\" fill=\"#141414\" text-anchor=\"start\">できれば撮る</text><rect x=\"120\" y=\"194\" width=\"56\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"148\" y=\"227\" font-size=\"22\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">C</text><text x=\"196\" y=\"225\" font-size=\"17\" fill=\"#141414\" text-anchor=\"start\">余裕があれば</text><rect x=\"400\" y=\"70\" width=\"150\" height=\"172\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"475\" y=\"100\" font-size=\"17\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"700\">予備</text><text x=\"475\" y=\"132\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">雨の日の案</text><text x=\"475\" y=\"162\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">電池・カード</text><text x=\"475\" y=\"192\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">マイクの電池</text><text x=\"475\" y=\"222\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">時間の余白</text><text x=\"300\" y=\"300\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">削るのはCから。Aは何があっても守る</text></svg>",
+    "cap": "削る順番を決めておけば、現場で焦っても必ず撮るものは守れる"
+   }
+  }
+ ],
+ "keys": [
+  "撮る前に完成した動画を頭で再生し、必ず撮る場面を書き出す。これが撮れ高の一覧になる",
+  "構成台本はセリフを書かず、場面・狙い・必ず撮るもの・完成の尺を書く。狙いには起きてほしいことを書く",
+  "香盤表で一日を組み、物と時間の予備を持つ。撮れ高は三段に分け、足りなければ下から削る"
+ ],
+ "practice": {
+  "title": "次の回の撮れ高と三段分け",
+  "body": "次に撮る予定の回を一つ選び、完成した動画を頭の中で冒頭から最後まで再生してみてください。浮かんだ場面を、紙に十個ほど書き出します。それを、必ず撮る、できれば撮る、余裕があれば撮る、の三段に分けましょう。必ず撮るものは五つ以内にしぼります。最後に、それぞれに完成の尺をだいたいで書きこみ、合計が予定の長さに収まるかを確かめてください。"
+ },
+ "books": [
+  {
+   "title": "企画は、ひと言。",
+   "who": "石田章洋",
+   "why": "放送作家の視点で、企画の芯を一言にしぼり、番組の形に組み立てていく考え方が学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "構成台本",
+   "d": "バラエティや企画ものの台本。セリフではなく、場面の順番と狙い、撮るものを書く。出演者の言葉は現場にまかせる。"
+  },
+  {
+   "w": "香盤表",
+   "d": "誰が、いつ、どこで、何をするかを一枚にまとめた時間割。もとは舞台やテレビの言葉で、撮影の段取りに使う。"
+  },
+  {
+   "w": "尺",
+   "d": "映像や番組の長さのこと。15分の尺、尺が足りない、のように使う。"
+  }
+ ],
+ "audio": {
+  "src": "012.mp3",
+  "dur": 545.9,
+  "engine": "openjtalk",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 43.02,
+    "title": "おさらい"
+   },
+   {
+    "t": 72.4,
+    "title": "撮れ高を、先に決める"
+   },
+   {
+    "t": 163.46,
+    "title": "構成台本は、セリフを書かない"
+   },
+   {
+    "t": 248.77,
+    "title": "尺から、逆算する"
+   },
+   {
+    "t": 320.25,
+    "title": "香盤表で、一日を組む"
+   },
+   {
+    "t": 393.83,
+    "title": "予備を、組みこんでおく"
+   },
+   {
+    "t": 468.63,
+    "title": "今日の要点"
+   },
+   {
+    "t": 501.66,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
