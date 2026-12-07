@@ -58,6 +58,14 @@ ol.items{list-style:none;margin:8px 0 0;padding:0;counter-reset:q}
 .src{font:700 11px/1 var(--f-jp);color:var(--faint);text-decoration:none;white-space:nowrap;border:1px solid var(--rule);padding:3px 5px 2px;margin-left:4px}
 .askq{border:1px solid var(--ink);background:#fff;font:700 11.5px/1 var(--f-jp);padding:5px 8px 4px;cursor:pointer;color:var(--ink);margin:0 0 8px}
 .items li.check .askq{margin:2px 0 0}
+.ans{background:var(--cream);padding:12px 14px;margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.ans .who{font:800 11px/1 var(--f-en);letter-spacing:.12em;color:var(--k);margin:10px 0 6px}.ans .who:first-child{margin-top:0}
+.ans .me{color:var(--sub);font-size:13.5px}
+.ans .fu{display:flex;gap:6px;margin-top:10px}.ans .fu input{flex:1;min-width:0;border:1.5px solid var(--rule);font:400 15px/1.6 var(--f-jp);padding:6px 8px;background:#fff}
+.ans .fu button{border:0;background:var(--ink);color:#fff;font:700 13px/1 var(--f-jp);padding:0 12px;cursor:pointer}
+.ans .err{color:#B3261E}
+.keybox{margin-top:16px;border-top:1px solid var(--rule);padding-top:12px;font-size:12.5px;color:var(--sub);line-height:1.8}
+.keybox .conn{margin-top:6px}
 .new{font:800 10px/1 var(--f-en);background:#F4C744;padding:3px 5px 2px;margin-left:4px;letter-spacing:.08em}
 textarea{width:100%;border:1.5px solid var(--rule);background:#fff;font:500 16px/1.7 var(--f-jp);padding:8px 10px;resize:vertical;min-height:48px;outline:none;border-radius:0;-webkit-appearance:none}
 textarea:focus{border-color:var(--k)}
@@ -89,6 +97,8 @@ textarea:focus{border-color:var(--k)}
   <details class="prev" id="prev" hidden><summary id="prevh"></summary><dl id="prevl"></dl></details>
   <ol class="items" id="items"></ol>
   <div class="saved" id="saved" hidden><h3>RECENT</h3><div id="savedl"></div></div>
+  <div id="allans"></div>
+  <div class="keybox" id="keybox"></div>
   <p class="note">項目は毎日の講義で学んだところから作っていて、講義が進むと増えます（新しいものに NEW）。書いた内容はこの端末に自動で保存されます。</p>
 </main>
 <div class="bar"><div class="in"><button id="newv">新しい動画</button><button id="copy">コピー</button><button class="main" id="ask">Claudeに見てもらう</button></div></div>
@@ -141,12 +151,47 @@ textarea:focus{border-color:var(--k)}
       li.addEventListener('click',function(e){if(e.target.tagName==='A'||e.target.tagName==='BUTTON')return;if(e.target!==cb)cb.checked=!cb.checked;li.classList.toggle('done',cb.checked);change();});
     });
     [].forEach.call($('items').querySelectorAll('.askq'),function(b){b.onclick=function(e){e.stopPropagation();askItem(items[b.dataset.q])}});
-    meter(); prev(); listSaved(); drawPick();
+    meter(); prev(); listSaved(); drawPick(); drawKey(); $('allans').innerHTML='';
   }
   // 項目ごとに Claude に聞く：問い・講義の要点・今の答えを添えて claude.ai を開く
   function askItem(x){var K=DATA.kinds[kind],a=answers()[x.q];
     var q='私は映像編集者で、なみきゴルフ（ゴルフのYouTube）などの企画・撮影・編集・サムネ制作をしています。毎日の講義（デザインと映像）の第'+x.from+'回で学んだことから作った「'+K.name+'シート」の項目について相談させてください。\n\n動画：'+(vid||'（未定）')+'\n項目：'+x.q+'\n講義の要点：'+(x.hint||'')+'\n'+(x.type==='check'?'今の状態：'+(a?'できている':'まだ'):'今の答え：'+(a&&String(a).trim()?a:'（まだ書いていない）'))+'\n\n'+(x.type==='check'?'この点検をどうやって確かめ、どう直せばいいか、具体的に教えてください。':'この項目をうまく埋める考え方と、この動画に合う答えの例を2〜3個ください。書いてあれば、良い所と直す所も指摘してください。');
-    var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);}
+    var b=$('items').querySelector('.askq[data-q="'+items.indexOf(x)+'"]');
+    var box=b.nextElementSibling&&b.nextElementSibling.classList.contains('ans')?b.nextElementSibling:null;
+    if(!box&&getKey()){box=document.createElement('div');box.className='ans';b.after(box);}
+    claude(q,box);}
+  // ---- Claude の返事をページの中に出す（APIキーはこの端末にだけ保存。無ければ claude.ai を開く） ----
+  var KEY='sheetcfg:anthropic';
+  var SYS='あなたは一流の映像ディレクター兼デザイナーで、相手は映像編集者（なみきゴルフなどゴルフのYouTubeの企画・撮影・編集・サムネ制作）。作業前のシートを埋める手伝いをする。日本語で、スマホで読みやすく、短く具体的に（目安400字以内）。表は使わず、見出しの記号も使わない。例は相手の動画に合わせて出す。';
+  function getKey(){return localStorage.getItem(KEY)||''}
+  function rich(t){return esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#+\s*/gm,'').replace(/\n/g,'<br>')}
+  function claude(q,box){var key=getKey();
+    if(!key||!box){var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);return}
+    var msgs=[{role:'user',content:q}];box.innerHTML='';
+    function show(){box.innerHTML=msgs.slice(1).map(function(m){return m.role==='user'?'<div class="who">YOU</div><div class="me">'+rich(m.content)+'</div>':'<div class="who">CLAUDE</div><div>'+rich(m.content)+'</div>'}).join('')}
+    function send(){show();box.insertAdjacentHTML('beforeend','<div class="who">CLAUDE</div><div>考えています…</div>');
+      // 断られたときは別のモデルで答え直す設定（fallbacks）。この設定が通らなければ、外してもう一度送る
+      function call(fb){var h={'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'};
+        var body={model:'claude-opus-5-5',max_tokens:16000,output_config:{effort:'low'},system:SYS,messages:msgs};
+        if(fb){h['anthropic-beta']='server-side-fallback-2026-07-01';body.fallbacks='default';}
+        return fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:h,body:JSON.stringify(body)}).then(function(r){return r.json()})
+          .then(function(j){return fb&&j.error&&j.error.type==='invalid_request_error'?call(false):j});}
+      call(true).then(function(j){
+
+          if(j.error)throw new Error(j.error.type==='authentication_error'?'APIキーが正しくないようです。下の欄で入れ直してください。':(j.error.message||'エラー'));
+          if(j.stop_reason==='refusal')throw new Error('この質問には答えられませんでした。聞き方を変えてみてください。');
+          var t=(j.content||[]).filter(function(c){return c.type==='text'}).map(function(c){return c.text}).join('\n').trim();
+          msgs.push({role:'assistant',content:t||'（返事が空でした）'});show();followUp();
+        }).catch(function(e){show();box.insertAdjacentHTML('beforeend','<div class="err">'+esc(e.message||'つながりませんでした')+'</div>');msgs.pop();if(msgs.length)followUp();});}
+    function followUp(){var d=document.createElement('div');d.className='fu';d.innerHTML='<input placeholder="続けて聞く"><button>送る</button>';box.appendChild(d);
+      var inp=d.querySelector('input');function go(){var v=inp.value.trim();if(!v)return;msgs.push({role:'user',content:v});send();}
+      d.querySelector('button').onclick=go;inp.onkeydown=function(e){if(e.key==='Enter'&&!e.isComposing)go()};}
+    send();}
+  function drawKey(){var el=$('keybox');
+    if(getKey()){el.innerHTML='Claudeの返事はこのページの中に出ます（AnthropicのAPI・使った分だけ課金）。<a href="#" id="keyoff">キーを外す</a>';
+      $('keyoff').onclick=function(e){e.preventDefault();localStorage.removeItem(KEY);drawKey();toast('外しました')};return}
+    el.innerHTML='今は「Claudeに聞く」で claude.ai が開きます。AnthropicのAPIキーを入れると、返事がこのページの中に出ます（キーはこの端末にだけ保存）。<div class="conn"><input id="keyin" placeholder="sk-ant-…" autocomplete="off"><button id="keyb">保存</button></div>';
+    $('keyb').onclick=function(){var v=$('keyin').value.trim();if(!/^sk-ant-/.test(v)){toast('sk-ant- で始まるキーを貼ってください');return}localStorage.setItem(KEY,v);drawKey();toast('保存しました')};}
   function md(d){return d?Number(d.slice(5,7))+'/'+Number(d.slice(8,10)):''}
   function drawPick(){var el=$('pick');if(!DATA)return;var app=localStorage.getItem(CFG);
     if(!app){el.innerHTML='<div class="ph"><span>自分の案件から選ぶには、進捗管理アプリとつなぎます</span></div><div class="conn"><input id="appu" placeholder="進捗管理アプリのURL（…/exec?key=… まで）"><button id="appb">つなぐ</button></div>';
@@ -190,7 +235,7 @@ textarea:focus{border-color:var(--k)}
   $('copy').onclick=function(){var t=text();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('コピーしました')},function(){prompt('コピーしてください',t)})};
   $('ask').onclick=function(){var K=DATA.kinds[kind];
     var q='私は映像編集者で、なみきゴルフ（ゴルフのYouTube）などの企画・撮影・編集・サムネ制作をしています。これから'+K.name.replace('前','')+'の作業に入ります。毎日の講義（デザインと映像）で学んだことをもとに作った「'+K.name+'シート」を埋めました。狙いがぶれていないか、足りない所や、もっと良くできる所を具体的に指摘してください。\n\n'+text();
-    var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);};
+    var box=null;if(getKey()){$('allans').innerHTML='<div class="ans"></div>';box=$('allans').firstChild;box.scrollIntoView({behavior:'smooth',block:'start'});}claude(q,box);};
 })();
 </script>
 </body>
