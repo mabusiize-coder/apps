@@ -1,0 +1,135 @@
+{
+ "no": 20,
+ "book": "video",
+ "n": 10,
+ "part": "第3部 撮影",
+ "date": "2026-12-07",
+ "title": "露出の三角形と180度ルール",
+ "kicker": "明るさの裏に、三つの副作用",
+ "lead": "今日から、映像の本は第3部、撮影の部に入る。ディレクションの部では、何を撮るかを決める話をしてきた。ここからは、それをどう撮るかの話だ。最初は、明るさの話をしたい。映像の明るさは、シャッタースピード、絞り、ISOという三つのつまみで決まる。どれを回しても明るくなるが、それぞれに副作用がある。動きのぶれ、背景のボケ、画面のざらつき。この関係を体で覚えると、カメラまかせの映像から一歩抜け出せると思う。",
+ "review": [
+  {
+   "q": "良い修正指示に必要な、四つの部品は何だったか。",
+   "a": "どこを、何を、どうするか、そしてなぜか。必須と提案を分け、良かった点も具体的に書く。"
+  },
+  {
+   "q": "企画の切り口は、ネタに何を掛けて作るのだったか。",
+   "a": "制約、対決、比べる、期限のどれか一つを掛ける。見る人の頭に問いが生まれるかで良し悪しを見る。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "明るさを決める、三つのつまみ",
+   "body": "カメラに入る光を、バケツにためる水にたとえてみる。\n一つ目のつまみは、シャッタースピード。蛇口を開けている時間の長さだ。長く開ければ、たくさん水がたまる。二つ目は絞り。蛇口の口の太さだ。太く開ければ、短い時間でもたくさんたまる。三つ目はISO。たまった水を、あとから機械でふくらませる力だ。\nこの三つのどれを回しても、映像は明るくなる。ただし、代わりに必ず何かが変わる。シャッターを遅くすると、動きがぶれる。絞りを開けると、背景がボケる。ISOを上げると、画面がざらつく。この関係を、露出の三角形と呼ぶ。\n素人は、明るさだけを見て、カメラにまかせる。プロは、三つの副作用のうち、どれを受け入れ、どれを避けるかを先に決める。明るさは結果で、本当に選んでいるのは、ぶれとボケとざらつきの組み合わせだと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">明るさは、三つのつまみで決まる</text><polygon points=\"300,104 150,256 450,256\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"104\" r=\"40\" fill=\"#1F4FD8\"/><text x=\"300\" y=\"100\" font-size=\"13\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">シャッター</text><text x=\"300\" y=\"118\" font-size=\"12\" fill=\"#FFFFFF\" text-anchor=\"middle\">ぶれ</text><circle cx=\"150\" cy=\"256\" r=\"40\" fill=\"#1F4FD8\"/><text x=\"150\" y=\"252\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">絞り</text><text x=\"150\" y=\"270\" font-size=\"12\" fill=\"#FFFFFF\" text-anchor=\"middle\">ボケ</text><circle cx=\"450\" cy=\"256\" r=\"40\" fill=\"#1F4FD8\"/><text x=\"450\" y=\"252\" font-size=\"14\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">ISO</text><text x=\"450\" y=\"270\" font-size=\"12\" fill=\"#FFFFFF\" text-anchor=\"middle\">ノイズ</text><text x=\"300\" y=\"214\" font-size=\"20\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">明るさ</text><text x=\"300\" y=\"322\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">どれを回しても明るくなる。代わりに、副作用がつく</text></svg>",
+    "cap": "どのつまみでも明るくなる。代わりに、ぶれ、ボケ、ざらつきが変わる"
+   }
+  },
+  {
+   "h": "シャッターは、コマ数の倍",
+   "body": "動画のシャッタースピードには、昔から使われている目安がある。1秒に何コマで撮るかを、フレームレートと呼ぶ。シャッタースピードは、そのフレームレートの倍を分母にする。1秒に30コマなら、60分の1秒。24コマなら、50分の1秒くらい。60コマなら、120分の1秒くらいだ。\nこれを、180度ルールと呼ぶ。昔の映画のカメラは、半円の羽根が回って光をさえぎっていた。その羽根の開きが180度のとき、ちょうどこの速さになる。私たちの目には、このときのぶれ方が、いちばん自然な動きに見えると言われている。\nシャッターを速くしすぎると、一コマ一コマがくっきりしすぎて、動きがカクカクして見える。遅くしすぎると、ぶれてにじむ。\nもう一つ、電灯の下で撮るときの注意がある。東日本は電気の周波数が50ヘルツなので、蛍光灯などの光がちらつくことがある。そのときは、50分の1か100分の1にすると、ちらつきが消えやすい。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">シャッターは、1秒のコマ数の倍が目安</text><rect x=\"110\" y=\"60\" width=\"180\" height=\"40\" fill=\"#1F4FD8\"/><text x=\"200\" y=\"86\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">コマ数</text><rect x=\"310\" y=\"60\" width=\"180\" height=\"40\" fill=\"#1F4FD8\"/><text x=\"400\" y=\"86\" font-size=\"16\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">シャッター</text><rect x=\"110\" y=\"100\" width=\"180\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"200\" y=\"129\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\">24</text><rect x=\"310\" y=\"100\" width=\"180\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"400\" y=\"129\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">1/50</text><rect x=\"110\" y=\"144\" width=\"180\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"200\" y=\"173\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\">30</text><rect x=\"310\" y=\"144\" width=\"180\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"400\" y=\"173\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">1/60</text><rect x=\"110\" y=\"188\" width=\"180\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"200\" y=\"217\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\">60</text><rect x=\"310\" y=\"188\" width=\"180\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"400\" y=\"217\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">1/120</text><text x=\"300\" y=\"262\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">速すぎるとカクカク、遅すぎるとぶれる</text><text x=\"300\" y=\"290\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">東日本の電灯の下では 1/50 か 1/100 でちらつき防止</text></svg>",
+    "cap": "シャッターは1秒のコマ数の倍が目安。24なら1/50、30なら1/60"
+   }
+  },
+  {
+   "h": "晴れの日は、レンズにサングラス",
+   "body": "ここで、困ることが起きる。晴れたゴルフ場で、シャッターを60分の1に固定すると、たいてい明るすぎて、画面が真っ白に飛んでしまう。\nカメラまかせにすると、カメラはシャッターをどんどん速くして、明るさを合わせる。千分の1秒のような速さになり、動きがカクカクした映像になる。スマホで晴れの日に撮った動画が、どこか落ち着かないのは、これが理由の一つだ。\nでは、どうすればいいのか。NDフィルターを使う。レンズにかける、サングラスのようなものだ。色を変えずに、光の量だけを減らしてくれる。これで、シャッターは60分の1のまま、ちょうどいい明るさにできる。\n屋外でよく撮るなら、明るさを変えられる可変式のNDフィルターが一枚あると便利だと思う。スマホにも、つけられるものがある。スマホの場合は、シャッターを自分で決められる撮影アプリも合わせて使う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">晴れた屋外は、レンズにサングラス</text><rect x=\"60\" y=\"80\" width=\"140\" height=\"120\" fill=\"#F4C744\"/><text x=\"130\" y=\"146\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">晴れの光</text><rect x=\"250\" y=\"70\" width=\"40\" height=\"140\" fill=\"#141414\"/><text x=\"270\" y=\"234\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">ND</text><polygon points=\"200,110 250,110 250,170 200,170\" fill=\"#F4C744\" opacity=\"1\"/><rect x=\"290\" y=\"110\" width=\"60\" height=\"60\" fill=\"#C9A63A\"/><rect x=\"350\" y=\"80\" width=\"190\" height=\"120\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"445\" y=\"130\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">シャッターは</text><text x=\"445\" y=\"154\" font-size=\"15\" fill=\"#1F4FD8\" text-anchor=\"middle\" font-weight=\"700\">1/60 のまま</text><text x=\"445\" y=\"178\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">自然な動き</text><text x=\"300\" y=\"290\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">光だけを減らして、シャッターを守る</text></svg>",
+    "cap": "NDフィルターで光だけを減らし、シャッターは自然な速さのまま守る"
+   }
+  },
+  {
+   "h": "絞りとボケ",
+   "body": "絞りは、F2、F8のように、F値という数字で表す。数字が小さいほど、レンズの口が大きく開き、光がたくさん入る。\n絞りには、明るさのほかに、もう一つ大きな役目がある。ピントの合う奥行きを決めることだ。F値を小さくして開けると、ピントの合う範囲が薄くなり、背景が大きくボケる。F値を大きくして絞ると、手前から奥まで、くっきり写る。\nインタビューや、出演者の表情を撮るときは、開けて背景をボカすと、人が浮き上がって見える。前に話した、図と地を分ける、という話の、撮影版だ。一方、ゴルフ場の広い景色や、何人もが並ぶ場面では、絞って、状況が分かるようにする。\nただし、開けるほど、ピント合わせは難しくなる。動き回る人を撮るとき、すぐにピントが外れてしまう。ボケは魅力的だが、外れたピントは取り返せない。迷ったら、少し絞っておくほうが安全だと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">F値が小さいほど、背景がボケる</text><rect x=\"50\" y=\"62\" width=\"220\" height=\"170\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"94\" cy=\"100\" r=\"26\" fill=\"#E3DED5\"/><circle cx=\"226\" cy=\"100\" r=\"28\" fill=\"#E3DED5\"/><circle cx=\"162\" cy=\"90\" r=\"20\" fill=\"#E3DED5\"/><circle cx=\"240\" cy=\"190\" r=\"24\" fill=\"#E3DED5\"/><circle cx=\"160\" cy=\"140\" r=\"26\" fill=\"#1F4FD8\"/><rect x=\"136\" y=\"166\" width=\"48\" height=\"60\" fill=\"#1F4FD8\"/><text x=\"160\" y=\"262\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">F2：開ける</text><rect x=\"330\" y=\"62\" width=\"220\" height=\"170\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"370\" cy=\"100\" r=\"10\" fill=\"#555\"/><circle cx=\"510\" cy=\"96\" r=\"12\" fill=\"#555\"/><circle cx=\"450\" cy=\"86\" r=\"8\" fill=\"#555\"/><circle cx=\"530\" cy=\"180\" r=\"10\" fill=\"#555\"/><circle cx=\"440\" cy=\"140\" r=\"26\" fill=\"#1F4FD8\"/><rect x=\"416\" y=\"166\" width=\"48\" height=\"60\" fill=\"#1F4FD8\"/><text x=\"440\" y=\"262\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">F8：絞る</text><text x=\"170\" y=\"292\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">人が浮く・ピントがシビア</text><text x=\"450\" y=\"292\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">全部くっきり・状況が分かる</text></svg>",
+    "cap": "開けると人が浮き、絞ると全部がくっきり。場面の狙いで選ぶ"
+   }
+  },
+  {
+   "h": "ISOとノイズ、そして決める順番",
+   "body": "三つ目のつまみ、ISOは、センサーが受けた光を、電気的にふくらませる設定だ。上げれば明るくなるが、画面にざらざらしたノイズが増える。暗いところで撮った映像が、砂をまいたように見えるのはこのためだ。\nこれで三つがそろった。では、どの順番で決めればいいのか。\nまず、シャッターを、フレームレートの倍に固定する。次に、絞りを、どれくらいボカしたいかで決める。最後に、足りない明るさを、ISOで補う。明るすぎるなら、NDフィルターを足す。暗すぎて、ISOを上げてもざらつきが気になるなら、照明を足すか、明るい場所へ移る。\n冬のロケでは、夕方が近づくと、光が一気に減る。前に、時間と天気を見張る話をしたが、光もその一つだ。ISOを上げ続けて粘るより、明るいうちに大事な場面を撮るほうが、仕上がりはずっと良くなる。どの順番で何を決めるか。撮影でも、ディレクターの考え方はそのまま生きる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"18\" fill=\"#141414\" text-anchor=\"middle\" font-weight=\"700\">決める順番</text><rect x=\"90\" y=\"64\" width=\"180\" height=\"56\" fill=\"#1F4FD8\"/><text x=\"180\" y=\"99\" font-size=\"17\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">1. シャッター</text><text x=\"290\" y=\"99\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">コマ数の倍に固定</text><rect x=\"90\" y=\"136\" width=\"180\" height=\"56\" fill=\"#1F4FD8\"/><text x=\"180\" y=\"171\" font-size=\"17\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">2. 絞り</text><text x=\"290\" y=\"171\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">ボケの量で決める</text><rect x=\"90\" y=\"208\" width=\"180\" height=\"56\" fill=\"#141414\"/><text x=\"180\" y=\"243\" font-size=\"17\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">3. ISO</text><text x=\"290\" y=\"243\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">最後に、足りない分だけ</text><text x=\"300\" y=\"300\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">明るすぎるならND、暗すぎるなら光を足すかISO</text></svg>",
+    "cap": "シャッターを固定し、絞りでボケを決め、足りない分だけISOで補う"
+   }
+  }
+ ],
+ "keys": [
+  "明るさはシャッター、絞り、ISOで決まり、代わりに、ぶれ、ボケ、ざらつきが変わる",
+  "シャッターはフレームレートの倍が目安。晴れの屋外ではNDフィルターで光を減らし、シャッターを守る",
+  "決める順番は、シャッター、絞り、ISO。開けるほどボケるがピントは難しくなる"
+ ],
+ "practice": {
+  "title": "シャッターを変えて撮る",
+  "body": "スマホか手持ちのカメラで、シャッターを自分で決められる設定にしてください。素振りか、手を左右に振る動きを、1秒30コマで、60分の1、250分の1、千分の1の三つのシャッターで、5秒ずつ撮ります。三つを並べて見比べ、動きがいちばん自然に見えるのはどれか、カクカクして見えるのはどれかを書きましょう。明るさが変わったときに、どのつまみで合わせたかもメモしておきます。"
+ },
+ "books": [
+  {
+   "title": "Cinematography: Theory and Practice",
+   "who": "ブレイン・ブラウン",
+   "why": "露出、レンズ、光の扱いまで、映画の撮影の基本を図とともに体系的に学べる定番の教科書"
+  }
+ ],
+ "terms": [
+  {
+   "w": "フレームレート",
+   "d": "映像が1秒間に何枚の絵でできているかを表す数。24、30、60などがよく使われる。"
+  },
+  {
+   "w": "NDフィルター",
+   "d": "レンズにつける灰色のフィルター。色を変えずに光の量だけを減らし、明るい場所でもシャッターや絞りを自由に選べる。"
+  },
+  {
+   "w": "F値",
+   "d": "レンズの絞りの開き具合を表す数字。小さいほど開いて明るく、背景がボケやすい。大きいほど絞られて、くっきり写る。"
+  }
+ ],
+ "audio": {
+  "src": "020.mp3",
+  "dur": 514.7,
+  "engine": "openjtalk",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 45.3,
+    "title": "おさらい"
+   },
+   {
+    "t": 76.51,
+    "title": "明るさを決める、三つのつまみ"
+   },
+   {
+    "t": 148.55,
+    "title": "シャッターは、コマ数の倍"
+   },
+   {
+    "t": 225.04,
+    "title": "晴れの日は、レンズにサングラス"
+   },
+   {
+    "t": 292.31,
+    "title": "絞りとボケ"
+   },
+   {
+    "t": 365.11,
+    "title": "ISOとノイズ、そして決める順番"
+   },
+   {
+    "t": 441.45,
+    "title": "今日の要点"
+   },
+   {
+    "t": 471.89,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
