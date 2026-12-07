@@ -14,6 +14,7 @@
 5. 図を確かめる（下の「図解」）。
 6. `python3 learn/tools/make_lesson.py /tmp/lesson.json` を動かす（約15〜25分。Gemini の声を作る）。`learn/lessons/NNN.json`・`NNN.mp3`・`index.json` ができる。
 7. 作業前シートを育てる：この講で、撮影前・サムネ前・編集前に「作業の前に自分に問うと効くこと」があれば、`learn/sheet/items.json` の items に1〜2個足す（無理に足さない。0個の日があってよい）。形は `{"kind": "shoot|thumb|edit", "from": 今日のno, "q": "問い（25字以内）", "hint": "講の要点を短く（50字以内）", "ph": "記入例（任意）"}`、点検項目なら `"type": "check"`。同じ種類の中で近い場所に入れ、似た問いが既にあれば足さずにその hint を良くする。1つの種類は12個までを目安に、増えすぎたら古い問いを新しい問いにまとめる。q を書き換えると翔太さんの書いた答えが離れるので、既存の q は変えない。
+   - 本番のシートは claude.ai のページ「作業前シート」（https://claude.ai/artifact/KHf666djxbC5r3GZrUY7an、slug 9417de5c-148e-4625-9ed1-69cbdd21cf27）。items.json を変えたら、`mcp__claude-artifacts__db_write` が使えるときは同じ中身をそのページのデータ `config/items` に `{"items": [...], "kinds": {...}, "pub": 今日のno}` で set する（既にあれば db_get で version を取って ifVersion に）。項目を足さない日も pub だけは今日の no に更新する。ツールが無い日は飛ばしてよい（ページは埋め込みの項目で動く）。
 8. `learn/` だけを main にコミットして push（メッセージ「講義 第N回」）。push が弾かれたら `git pull --rebase` してからもう一度。
 
 ## 内容の方針
