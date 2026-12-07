@@ -141,6 +141,11 @@ body.listening .selask{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 .lnav.bottom a{background:var(--ink);color:#fff}.lnav.bottom a span{color:#ccc}.lnav.bottom a small{color:#fff}
 .auto{display:flex;gap:8px;align-items:center;font-size:12.5px;line-height:1.5;color:var(--sub);margin:6px 0 0;cursor:pointer}
 .auto input{width:18px;height:18px;accent-color:var(--ink);flex:none}
+.bnav{display:flex;justify-content:space-between;gap:10px;margin:8px 0 4px}
+.bnav a,.bnav span{font:700 12.5px/1.5 var(--f-jp);letter-spacing:.04em;color:var(--bk);text-decoration:none;border-bottom:1.5px solid var(--bk);padding:6px 0 3px}
+.bnav .nx{text-align:right}
+.bnav span.off{color:var(--faint);border-color:var(--rule);font-weight:500}
+.bnav span:empty{border:0}
 </style>
 </head>
 <body>
@@ -232,6 +237,11 @@ function lnav(L,where){
   if(nb.nx)h+='<a href="'+(RV?'?r=':'?n=')+nb.nx.id+'" data-go="'+nb.nx.id+'" class="nx"><small>次の回 →</small><b>'+lab(nb.nx)+'</b><span>'+ttl(nb.nx)+'</span></a>';
   else{var np=!RV&&C.lessons[L.no];h+='<span class="nx off"><small>次の回 →</small><b>'+(np?'明日の朝に公開':'まだありません')+'</b><span>'+(np?esc(C.books[np.book].name)+'「'+esc(np.title)+'」':'')+'</span></span>';}
   h+='</nav>';
+  // 同じ本の前後の講（デザイン→デザイン、映像→映像）
+  if(!RV){var bk=G.IDX.filter(function(x){return x.book===L.book;}),bi=bk.findIndex(function(x){return x.no===L.no;}),bp=bk[bi-1],bn=bk[bi+1],BN=esc(C.books[L.book].name);
+    var np2=C.lessons.filter(function(x){return x.book===L.book&&x.no>L.no;})[0];
+    h+='<nav class="bnav">'+(bp?'<a href="?n='+bp.no+'" data-go="'+bp.no+'">← '+BN+' 第'+bp.n+'講</a>':'<span></span>')+
+      (bn?'<a href="?n='+bn.no+'" data-go="'+bn.no+'" class="nx">'+BN+' 第'+bn.n+'講 →</a>':(np2?'<span class="off nx">'+BN+' 第'+np2.n+'講は第'+np2.no+'回で公開</span>':'<span></span>'))+'</nav>';}
   if(where==='top'&&L.audio&&(nb.nx||nb.pv))h+='<label class="auto"><input type="checkbox" class="autonext">聞き終わったら、次の回へ自動で進んで続けて再生</label>';
   return h;
 }
