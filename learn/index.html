@@ -127,6 +127,25 @@ figcaption{font-size:12.5px;line-height:1.7;color:var(--sub);margin-top:8px;padd
 .selask{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:10;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 body.listening .selask{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 
+/* 前の回・次の回 */
+.lnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.lnav.bottom{margin:40px 0 0}
+.lnav a,.lnav span.off{display:flex;flex-direction:column;gap:2px;border:2px solid var(--ink);padding:12px 12px 11px;text-decoration:none;min-height:64px;-webkit-tap-highlight-color:transparent}
+.lnav a:active{background:var(--ink);color:#fff}
+.lnav .nx{text-align:right;align-items:flex-end}
+.lnav small{font:800 12px/1.2 var(--f-jp);letter-spacing:.1em;color:var(--bk)}
+.lnav b{font-size:13px;line-height:1.5;letter-spacing:.04em}
+.lnav span span,.lnav a span{font-size:11.5px;line-height:1.5;color:var(--sub);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lnav span.off{border-color:var(--rule);color:var(--faint)}
+.lnav span.off small{color:var(--faint)}
+.lnav.bottom a{background:var(--ink);color:#fff}.lnav.bottom a span{color:#ccc}.lnav.bottom a small{color:#fff}
+.auto{display:flex;gap:8px;align-items:center;font-size:12.5px;line-height:1.5;color:var(--sub);margin:6px 0 0;cursor:pointer}
+.auto input{width:18px;height:18px;accent-color:var(--ink);flex:none}
+.bnav{display:flex;justify-content:space-between;gap:10px;margin:8px 0 4px}
+.bnav a,.bnav span{font:700 12.5px/1.5 var(--f-jp);letter-spacing:.04em;color:var(--bk);text-decoration:none;border-bottom:1.5px solid var(--bk);padding:6px 0 3px}
+.bnav .nx{text-align:right}
+.bnav span.off{color:var(--faint);border-color:var(--rule);font-weight:500}
+.bnav span:empty{border:0}
 </style>
 </head>
 <body>
@@ -157,17 +176,31 @@ var BAD=/<script|<foreignObject|<image|<iframe|<a[\s>]|href|\son\w+\s*=|url\(|ja
 function svg(s){if(!s||BAD.test(s))return '';return s.trim().indexOf('<svg')===0?s:'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">'+s+'</svg>';}
 function paras(t){return String(t||'').split(/\n+/).filter(Boolean).map(function(p){return '<p>'+esc(p)+'</p>';}).join('');}
 
+var G={},JC={};  // G: curriculum/index、JC: 読み込んだ講のキャッシュ
+// 講と総復習を同じ形で扱う：{rv:true/false, id:回の番号}
+function path(rv,id){return rv?'reviews/'+('0'+id).slice(-2)+'.json':'lessons/'+('00'+id).slice(-3)+'.json';}
+function getL(rv,id){var k=(rv?'r':'n')+id;if(JC[k])return Promise.resolve(JC[k]);
+  return j(path(rv,id)).then(function(L){if(rv)L.book='review';JC[k]=L;return L;});}
+function list(rv){return rv?G.REV.map(function(x){return{id:x.r,x:x};}):G.IDX.map(function(x){return{id:x.no,x:x};});}
+function neighbors(rv,id){var a=list(rv),i=a.findIndex(function(e){return e.id===id;});return{pv:i>0?a[i-1]:null,nx:i>=0&&i<a.length-1?a[i+1]:null};}
+
 Promise.all([j('curriculum.json'),j('lessons/index.json').catch(function(){return[];}),j('reviews/index.json').catch(function(){return[];})]).then(function(r){
-  var C=r[0], IDX=r[1], REV=r[2];
-  C.books.review={name:'総復習',en:'REVIEW',sub:''};
-  if(Q.has('r')&&REV.length){document.getElementById('t-rev').className='on';
-    var rn=+Q.get('r')||REV[REV.length-1].r;
-    return j('reviews/'+('0'+rn).slice(-2)+'.json').then(function(L){L.book='review';showLesson(C,IDX,L);});}
-  if(Q.has('map')||Q.has('r')||!IDX.length){document.getElementById('t-map').className='on';return showMap(C,IDX,REV);}
-  document.getElementById('t-today').className=Q.get('n')?'':'on';
-  var n=+Q.get('n')||IDX[IDX.length-1].no;
-  return j('lessons/'+('00'+n).slice(-3)+'.json').then(function(L){showLesson(C,IDX,L);});
-}).catch(function(e){M.innerHTML='<p class="err" style="padding:40px 0">読み込めませんでした（'+esc(e.message)+'）。少し待って再読み込みしてください。</p>';});
+  G.C=r[0];G.IDX=r[1];G.REV=r[2];G.C.books.review={name:'総復習',en:'REVIEW',sub:''};
+  return route();
+}).catch(fail);
+function fail(e){M.innerHTML='<p class="err" style="padding:40px 0">読み込めませんでした（'+esc(e.message)+'）。少し待って再読み込みしてください。</p>';}
+function tab(id){['t-today','t-rev','t-map'].forEach(function(t){document.getElementById(t).className=t===id?'on':'';});}
+function route(){
+  Q=new URLSearchParams(location.search);var C=G.C,IDX=G.IDX,REV=G.REV;
+  if(Q.has('r')&&REV.length)return getL(true,+Q.get('r')||REV[REV.length-1].r).then(function(L){showLesson(L,false);});
+  if(Q.has('map')||Q.has('r')||!IDX.length){tab('t-map');P.load(null);return showMap(C,IDX,REV);}
+  return getL(false,+Q.get('n')||IDX[IDX.length-1].no).then(function(L){showLesson(L,false);});
+}
+// 前後の回へ：ページを読み直さずに切り替える（再生中なら、そのまま次の回を再生）
+function openL(rv,id,auto){
+  return getL(rv,id).then(function(L){history.pushState(null,'',(rv?'?r=':'?n=')+id);showLesson(L,auto);window.scrollTo(0,0);}).catch(fail);
+}
+window.addEventListener('popstate',function(){route().catch(fail);});
 
 function showMap(C,IDX,REV){
   var done={};IDX.forEach(function(x){done[x.no]=x;});
@@ -187,11 +220,35 @@ function showMap(C,IDX,REV){
       if(done[x.no])h+='<a href="?n='+x.no+'" class="'+(x.no===last?'cur':'')+'">'+num+'<span>'+esc(x.title)+'</span><em>'+(store('learn-done-'+x.no)?'課題済 ':'')+mmss(done[x.no].dur)+'</em></a>';
       else h+='<div class="'+(x.no===last+1?'next':'')+'">'+num+'<span>'+esc(x.title)+'</span><em>'+(x.no===last+1?'次回':'')+'</em></div>';});
     h+='</div></div>';});
+  resetMain();
   M.innerHTML=h+'</div><div class="foot">講義はAIが書いています。紹介する本や数字は確かめていますが、気になる点は原典でどうぞ。</div>';
 }
+// 描き直すとき、前の講のクリック処理が残らないよう main を作り直す
+function resetMain(){var m=M.cloneNode(false);M.parentNode.replaceChild(m,M);M=m;}
 
-function showLesson(C,IDX,L){
-  var B=C.books[L.book],RV=!!L.range,K=RV?'r'+L.r:L.no,BASE=RV?'reviews/':'lessons/';
+// 前の回・次の回ボタン（公開済みの回だけ）
+function lnav(L,where){
+  var C=G.C,RV=!!L.range,id=RV?L.r:L.no,nb=neighbors(RV,id);
+  function lab(e){if(!e)return '';var x=e.x;return RV?esc(x.title):'第'+x.no+'回　'+esc(C.books[x.book].name);}
+  function ttl(e){return e&&!RV?esc(e.x.title):'';}
+  if(RV&&!nb.pv&&!nb.nx)return '';
+  var h='<nav class="lnav '+where+'">';
+  h+=nb.pv?'<a href="'+(RV?'?r=':'?n=')+nb.pv.id+'" data-go="'+nb.pv.id+'" class="pv"><small>← 前の回</small><b>'+lab(nb.pv)+'</b><span>'+ttl(nb.pv)+'</span></a>':'<span class="pv off"><small>← 前の回</small><b>ここが最初の回</b></span>';
+  if(nb.nx)h+='<a href="'+(RV?'?r=':'?n=')+nb.nx.id+'" data-go="'+nb.nx.id+'" class="nx"><small>次の回 →</small><b>'+lab(nb.nx)+'</b><span>'+ttl(nb.nx)+'</span></a>';
+  else{var np=!RV&&C.lessons[L.no];h+='<span class="nx off"><small>次の回 →</small><b>'+(np?'明日の朝に公開':'まだありません')+'</b><span>'+(np?esc(C.books[np.book].name)+'「'+esc(np.title)+'」':'')+'</span></span>';}
+  h+='</nav>';
+  // 同じ本の前後の講（デザイン→デザイン、映像→映像）
+  if(!RV){var bk=G.IDX.filter(function(x){return x.book===L.book;}),bi=bk.findIndex(function(x){return x.no===L.no;}),bp=bk[bi-1],bn=bk[bi+1],BN=esc(C.books[L.book].name);
+    var np2=C.lessons.filter(function(x){return x.book===L.book&&x.no>L.no;})[0];
+    h+='<nav class="bnav">'+(bp?'<a href="?n='+bp.no+'" data-go="'+bp.no+'">← '+BN+' 第'+bp.n+'講</a>':'<span></span>')+
+      (bn?'<a href="?n='+bn.no+'" data-go="'+bn.no+'" class="nx">'+BN+' 第'+bn.n+'講 →</a>':(np2?'<span class="off nx">'+BN+' 第'+np2.n+'講は第'+np2.no+'回で公開</span>':'<span></span>'))+'</nav>';}
+  if(where==='top'&&L.audio&&(nb.nx||nb.pv))h+='<label class="auto"><input type="checkbox" class="autonext">聞き終わったら、次の回へ自動で進んで続けて再生</label>';
+  return h;
+}
+
+function showLesson(L,auto){
+  var C=G.C,B=C.books[L.book],RV=!!L.range,K=RV?'r'+L.r:L.no,BASE=RV?'reviews/':'lessons/';
+  tab(RV?'t-rev':(!new URLSearchParams(location.search).get('n')?'t-today':''));
   document.documentElement.style.setProperty('--bk','var(--'+L.book+')');
   document.title=(RV?'':'第'+L.n+'講 ')+L.title+'｜'+B.name;
   var h='<div class="cover"><div class="bkline"><span class="chip">'+B.en+'</span>'+esc(B.name)+(L.part?' ・ '+esc(L.part):'')+'</div>';
@@ -200,6 +257,7 @@ function showLesson(C,IDX,L){
   if(L.kicker)h+='<div class="kicker">'+esc(L.kicker)+'</div>';
   h+='<h1 class="ttl">'+esc(L.title)+'</h1><div class="lede">'+paras(L.lead)+'</div>';
   if(L.audio)h+='<div class="listen"><div><b>聞いて学ぶ</b><span>約'+Math.round(L.audio.dur/60)+'分。画面を消しても続きます</span><span id="lsn-meta" class="err" hidden></span></div><button class="go" id="go"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>聞く</button></div>';
+  h+=lnav(L,'top');
   h+='<nav class="toc">';
   L.sections.forEach(function(s,i){h+='<a href="#s'+i+'"><i>'+('0'+(i+1)).slice(-2)+'</i><span>'+esc(s.h)+'</span><em></em></a>';});
   h+='</nav></div>';
@@ -213,19 +271,22 @@ function showLesson(C,IDX,L){
     if(f){ps.splice(1,0,'<figure><div class="fg">'+f+'</div>'+(s.fig.cap?'<figcaption>'+esc(s.fig.cap)+'</figcaption>':'')+'</figure>');body=ps.join('</p>');}
     h+=body+(s.from?'<p><a href="?n='+s.from+'" style="font-weight:700;font-size:14px">この講を全部聞き直す →</a></p>':'')+'<a class="ask" href="#" data-ask-sec="'+i+'">この節についてClaudeに聞く</a></section>';});
   h+='<div class="keys" data-ch="今日の要点"><h3 class="en">KEY POINTS — 今日の要点</h3><ol>'+L.keys.map(function(k){return '<li>'+esc(k)+'</li>';}).join('')+'</ol></div>';
-  var P=L.practice||{};
-  h+='<div class="prac" data-ch="今日の課題"><h3 class="en">PRACTICE — 今日の課題</h3><h4>'+esc(P.title)+'</h4>'+paras(P.body)+'<label><input type="checkbox" id="done">やった</label></div>';
+  var Pr=L.practice||{};
+  h+='<div class="prac" data-ch="今日の課題"><h3 class="en">PRACTICE — 今日の課題</h3><h4>'+esc(Pr.title)+'</h4>'+paras(Pr.body)+'<label><input type="checkbox" id="done">やった</label></div>';
   h+='<div class="qbox" id="qbox"><h3 class="en">QUESTIONS — 質問する</h3><p>気になったこと、分からなかったことを書いて「Claudeに聞く」を押すと、この講の内容を添えてClaudeが開きます。文章を指でなぞって選んでも聞けます。</p>'+
      '<textarea id="qtext" placeholder="例：サムネで1位と2位の差はどれくらいつければいい？"></textarea><div class="row">'+
      ['もっと具体例がほしい','自分の動画にどう活かす？','ここが分からなかった：'].map(function(x){return '<button type="button" class="sug">'+x+'</button>';}).join('')+
      '</div><button type="button" class="go" id="qgo">Claudeに聞く</button></div>';
   if(L.books&&L.books.length){h+='<div class="books"><h3 class="en">BOOKS — もっと深く</h3>';L.books.forEach(function(b){h+='<div><b>『'+esc(b.title)+'』</b> '+esc(b.who)+'<span>'+esc(b.why)+'</span></div>';});h+='</div>';}
   // 前後の講
-  var i=IDX.findIndex(function(x){return x.no===L.no;}),pv=IDX[i-1],nx=IDX[i+1],nextPlan=C.lessons[L.no];
-  if(RV)h+='<div class="foot" style="display:flex;justify-content:space-between;gap:12px"><a href="?map">← 目次</a><a href="./">今日の講へ →</a></div>';
-  else h+='<div class="foot" style="display:flex;justify-content:space-between;gap:12px">'+(pv?'<a href="?n='+pv.no+'">← '+esc(C.books[pv.book].name)+' 第'+pv.n+'講</a>':'<span></span>')+
-     (nx?'<a href="?n='+nx.no+'">'+esc(C.books[nx.book].name)+' 第'+nx.n+'講 →</a>':(nextPlan?'<span>次回：'+esc(C.books[nextPlan.book].name)+'「'+esc(nextPlan.title)+'」</span>':''))+'</div>';
+  h+=lnav(L,'bottom');
+  h+='<div class="foot" style="display:flex;justify-content:space-between;gap:12px"><a href="?map">← 目次</a>'+(RV?'<a href="./">今日の講へ →</a>':'')+'</div>';
+  resetMain();
   M.innerHTML=h;
+  // 前後の回：ページ内で切り替え（再生中ならそのまま続けて再生）
+  M.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){
+    if(e.metaKey||e.ctrlKey)return;e.preventDefault();openL(RV,+a.dataset.go,P.playing());});});
+  M.querySelectorAll('.autonext').forEach(function(c){c.checked=P.autoNext();c.addEventListener('change',function(){store('learn-autonext',c.checked?'1':'0');});});
   // 用語：本文の最初の出現をタップで解説
   (L.terms||[]).forEach(function(t){if(!t.w||t.w.length<2)return;
     var ps=M.querySelectorAll('.blk p,.lede p');for(var k=0;k<ps.length;k++){var p=ps[k],x=p.innerHTML.indexOf(esc(t.w));
@@ -241,63 +302,90 @@ function showLesson(C,IDX,L){
     t+='この講の要点：'+L.keys.join('／')+'\n';
     if(sec)t+='節「'+sec.h+'」の内容：'+String(sec.body).replace(/\n/g,'').slice(0,500)+'\n';
     return t;}
-  function ask(q){var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);}
   M.addEventListener('click',function(e){var a=e.target.closest('[data-ask-sec]');if(!a)return;e.preventDefault();
     var sec=L.sections[+a.dataset.askSec];ask(ctx(sec)+'\nこの節について、プロの視点でもっと深く、具体例を交えて教えてください。私の仕事（YouTube編集・サムネイル）での活かし方も知りたいです。');});
   var qt=document.getElementById('qtext');
   M.querySelectorAll('.sug').forEach(function(b){b.addEventListener('click',function(){qt.value=(qt.value?qt.value+'\n':'')+b.textContent;qt.focus();});});
   document.getElementById('qgo').addEventListener('click',function(){var q=qt.value.trim();if(!q){qt.focus();return;}store('learn-q-'+K,'');ask(ctx()+'\n質問：'+q);});
   qt.value=store('learn-q-'+K)||'';qt.addEventListener('input',function(){store('learn-q-'+K,qt.value);});
-  var sb=document.createElement('button');sb.className='ask selask';sb.hidden=true;sb.textContent='選んだ部分をClaudeに聞く';document.body.appendChild(sb);
-  var selText='',selSec=null;
-  document.addEventListener('selectionchange',function(){var s=getSelection(),t=s?String(s).trim():'';
-    if(t.length<2||t.length>400||!M.contains(s.anchorNode)){setTimeout(function(){if(!String(getSelection()).trim())sb.hidden=true;},300);return;}
-    selText=t;var bl=s.anchorNode.parentElement&&s.anchorNode.parentElement.closest('section.blk');selSec=bl?L.sections[+bl.id.slice(1)]:null;sb.hidden=false;});
-  sb.addEventListener('mousedown',function(e){e.preventDefault();});
-  sb.addEventListener('click',function(){sb.hidden=true;ask(ctx(selSec)+'\n本文のこの部分について、分かりやすく、具体例を交えて説明してください：「'+selText+'」');});
+  SEL.L=L;SEL.ask=function(sec,text){ask(ctx(sec)+'\n本文のこの部分について、分かりやすく、具体例を交えて説明してください：「'+text+'」');};
   if(location.hash){var el=document.querySelector(location.hash);el&&el.scrollIntoView();}
-  if(L.audio)player(B,L,K,BASE);
+  P.load(L.audio?{B:B,L:L,K:K,BASE:BASE}:null,auto);
+  // 次の回を先に読んでおく（画面オフで続けて再生するとき、すぐ切り替えられるように）
+  var nb=neighbors(RV,RV?L.r:L.no);if(nb.nx)getL(RV,nb.nx.id).catch(function(){});
 }
+function ask(q){var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);}
 
-function player(B,L,K,BASE){
-  var CH=L.audio.chapters,au=new Audio(),RV=!!L.range;au.preload='metadata';au.src=BASE+L.audio.src+V;
-  var pl=document.getElementById('player'),pp=document.getElementById('pl-pp'),bar=document.querySelector('#pl-bar i'),meta=document.getElementById('lsn-meta');
+// 文字を選んで「Claudeに聞く」（ページに1つだけ）
+var SEL={L:null,ask:null},sb=document.createElement('button');sb.className='ask selask';sb.hidden=true;sb.textContent='選んだ部分をClaudeに聞く';document.body.appendChild(sb);
+var selText='',selSec=null;
+document.addEventListener('selectionchange',function(){var s=getSelection(),t=s?String(s).trim():'';
+  if(!SEL.L||t.length<2||t.length>400||!M.contains(s.anchorNode)){setTimeout(function(){if(!String(getSelection()).trim())sb.hidden=true;},300);return;}
+  selText=t;var bl=s.anchorNode.parentElement&&s.anchorNode.parentElement.closest('section.blk');selSec=bl?SEL.L.sections[+bl.id.slice(1)]:null;sb.hidden=false;});
+sb.addEventListener('mousedown',function(e){e.preventDefault();});
+sb.addEventListener('click',function(){sb.hidden=true;SEL.ask&&SEL.ask(selSec,selText);});
+
+// プレイヤー：音声は1つを使い回す（iPhoneで、回を移っても続けて再生できるように）
+var P=(function(){
+  var au=new Audio();au.preload='metadata';
+  var pl=document.getElementById('player'),pp=document.getElementById('pl-pp'),bar=document.querySelector('#pl-bar i');
   var PLAY='<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>',PAUSE='<svg viewBox="0 0 16 16"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z" fill="currentColor"/></svg>';
-  var RATES=[1,1.2,1.4,1.6,0.9],ri=Math.max(0,RATES.indexOf(+store('learn-rate'))),PK='learn-pos-'+K,ci=-1,lastEl=null;
-  var blocks={};document.querySelectorAll('[data-ch]').forEach(function(e){blocks[e.dataset.ch]=e;});
-  pp.innerHTML=PLAY;document.getElementById('pl-dur').textContent=mmss(L.audio.dur);
+  var RATES=[1,1.2,1.4,1.6,0.9],ri=Math.max(0,RATES.indexOf(+store('learn-rate')));
+  var S=null,CH=[],PK='',ci=-1,lastEl=null,blocks={},meta=null;
+  pp.innerHTML=PLAY;
   function idx(t){var i=0;CH.forEach(function(c,k){if(c.t<=t+0.05)i=k;});return i;}
-  function show(scroll){var n=idx(au.currentTime);bar.style.width=(au.currentTime/(au.duration||L.audio.dur)*100)+'%';
+  function show(scroll){if(!S)return;var n=idx(au.currentTime);bar.style.width=(au.currentTime/(au.duration||S.L.audio.dur)*100)+'%';
     document.getElementById('pl-cur').textContent=mmss(au.currentTime);
-    if(n===ci&&!scroll)return;ci=n;var c=CH[n];
-    document.getElementById('pl-sec').textContent=B.en+(RV?'':' '+L.n)+' — '+(n+1)+' / '+CH.length;
+    if(n===ci&&!scroll)return;ci=n;var c=CH[n],L=S.L,B=S.B,RV=!!L.range;
+    document.getElementById('pl-sec').textContent=(RV?B.en:'第'+L.no+'回 '+B.en+' '+L.n)+' — '+(n+1)+' / '+CH.length;
     document.getElementById('pl-ttl').textContent=c.title;
     if(lastEl)lastEl.classList.remove('speaking');lastEl=blocks[c.title]||null;
     if(lastEl){lastEl.classList.add('speaking');if(scroll&&!document.hidden)window.scrollTo({top:lastEl.getBoundingClientRect().top+scrollY-20,behavior:'smooth'});}
     if('mediaSession' in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:c.title,artist:RV?'総復習':B.name+' 第'+L.n+'講',album:L.title,artwork:[{src:'art/'+(RV?'icon':L.book)+'.png',sizes:'512x512',type:'image/png'}]});}catch(e){}}
   function setPP(){pp.innerHTML=au.paused?PLAY:PAUSE;}
-  function play(){pl.hidden=false;document.body.classList.add('listening');au.playbackRate=RATES[ri];
-    var p=au.play();if(p&&p.catch)p.catch(function(e){meta.hidden=false;meta.textContent='再生できませんでした。もう一度押してください';});}
+  function play(){if(!S)return;pl.hidden=false;document.body.classList.add('listening');au.playbackRate=RATES[ri];
+    var p=au.play();if(p&&p.catch)p.catch(function(e){if(meta){meta.hidden=false;meta.textContent='再生できませんでした。もう一度押してください';}});}
+  function resume(){var s=+store(PK)||0;if(s>5&&s<(S.L.audio.dur||1e9)-10)au.currentTime=Math.max(0,s-3);}
   function go(n){n=Math.max(0,Math.min(CH.length-1,n));au.currentTime=CH[n].t+0.01;show(true);}
+  function nb(){if(!S)return{};var RV=!!S.L.range;return neighbors(RV,RV?S.L.r:S.L.no);}
+  function autoNext(){return store('learn-autonext')!=='0';}
   au.addEventListener('play',setPP);au.addEventListener('pause',setPP);
-  au.addEventListener('timeupdate',function(){show(false);if(Math.floor(au.currentTime)%5===0)store(PK,au.currentTime);});
-  au.addEventListener('ended',function(){store(PK,'0');setPP();});
-  au.addEventListener('error',function(){meta.hidden=false;meta.textContent='音声を読み込めませんでした';});
-  document.getElementById('go').addEventListener('click',function(){var s=+store(PK)||0;if(au.currentTime<1&&s>5)au.currentTime=Math.max(0,s-3);play();show(true);});
+  au.addEventListener('timeupdate',function(){show(false);if(S&&Math.floor(au.currentTime)%5===0)store(PK,au.currentTime);});
+  au.addEventListener('ended',function(){store(PK,'0');setPP();var n=nb().nx;
+    if(n&&autoNext())openL(!!S.L.range,n.id,true);});
+  au.addEventListener('error',function(){if(S&&meta){meta.hidden=false;meta.textContent='音声を読み込めませんでした';}});
   pp.addEventListener('click',function(){au.paused?play():au.pause();});
-  document.getElementById('pl-prev').addEventListener('click',function(){var n=idx(au.currentTime);go(au.currentTime-CH[n].t>3?n:n-1);});
-  document.getElementById('pl-next').addEventListener('click',function(){go(idx(au.currentTime)+1);});
+  // 最初の章で「前」→前の回、最後の章で「次」→次の回
+  function prev(){var n=idx(au.currentTime);if(au.currentTime-CH[n].t>3)go(n);else if(n>0)go(n-1);else{var p=nb().pv;p?openL(!!S.L.range,p.id,!au.paused):go(0);}}
+  function next(){var n=idx(au.currentTime);if(n<CH.length-1)go(n+1);else{var x=nb().nx;x&&openL(!!S.L.range,x.id,!au.paused);}}
+  document.getElementById('pl-prev').addEventListener('click',prev);
+  document.getElementById('pl-next').addEventListener('click',next);
   document.getElementById('pl-x').addEventListener('click',function(){au.pause();pl.hidden=true;document.body.classList.remove('listening');});
-  document.getElementById('pl-bar').addEventListener('click',function(e){var r=this.getBoundingClientRect();au.currentTime=(e.clientX-r.left)/r.width*(au.duration||L.audio.dur);show(true);});
+  document.getElementById('pl-bar').addEventListener('click',function(e){if(!S)return;var r=this.getBoundingClientRect();au.currentTime=(e.clientX-r.left)/r.width*(au.duration||S.L.audio.dur);show(true);});
   var rb=document.getElementById('pl-rate');function setRate(){rb.textContent=RATES[ri].toFixed(1)+'×';au.playbackRate=RATES[ri];}setRate();
   rb.addEventListener('click',function(){ri=(ri+1)%RATES.length;setRate();store('learn-rate',RATES[ri]);});
   if('mediaSession' in navigator){var ms=navigator.mediaSession;try{ms.setActionHandler('play',play);ms.setActionHandler('pause',function(){au.pause();});
-    ms.setActionHandler('previoustrack',function(){document.getElementById('pl-prev').click();});
-    ms.setActionHandler('nexttrack',function(){document.getElementById('pl-next').click();});
+    ms.setActionHandler('previoustrack',prev);ms.setActionHandler('nexttrack',next);
     ms.setActionHandler('seekbackward',function(){au.currentTime=Math.max(0,au.currentTime-15);});
     ms.setActionHandler('seekforward',function(){au.currentTime+=15;});
     ms.setActionHandler('seekto',function(e){au.currentTime=e.seekTime;});}catch(e){}}
-}
+  return{
+    playing:function(){return !!S&&!au.paused;},
+    autoNext:autoNext,
+    // 講を切り替える。auto=true なら続けて再生
+    load:function(s,auto){
+      if(!s){if(S){au.pause();S=null;pl.hidden=true;document.body.classList.remove('listening');}return;}
+      var src=s.BASE+s.L.audio.src+V,same=S&&S.src===src;
+      S=s;S.src=src;CH=s.L.audio.chapters;PK='learn-pos-'+s.K;ci=-1;lastEl=null;blocks={};meta=document.getElementById('lsn-meta');
+      document.querySelectorAll('[data-ch]').forEach(function(e){blocks[e.dataset.ch]=e;});
+      document.getElementById('pl-dur').textContent=mmss(s.L.audio.dur);
+      if(!same){au.src=src;bar.style.width='0';document.getElementById('pl-cur').textContent='0:00';}
+      document.getElementById('go').addEventListener('click',function(){if(au.currentTime<1)resume();play();show(true);});
+      if(auto){resume();play();}
+      if(!pl.hidden||auto)show(false);
+    }
+  };
+})();
 })();
 </script>
 </body>
