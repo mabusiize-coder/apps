@@ -119,6 +119,23 @@ def looks_ok(x, sr, nchar):
     return (rms < 150).mean() < 0.6 and 2.5 <= nchar / (len(x) / sr) <= 10
 
 
+def trim_tail(x, sr=24000):
+    """読み終わりのあとに付く短いガサ音（0.1秒以上の間のあとの0.45秒以内の大きな音）を消す"""
+    f = int(sr * 0.02); n = len(x) // f
+    if n < 60: return x
+    rms = np.sqrt((x[:n * f].reshape(n, f) ** 2).mean(1))
+    loud = rms[rms > 300]
+    if not len(loud): return x
+    end = n
+    while end > 0 and rms[end - 1] < 2: end -= 1
+    q = end
+    while q > 5 and not (rms[q - 5:q] < 50).all(): q -= 1
+    if 0 < end - q <= 22 and rms[q:end].max() > 1.5 * np.percentile(loud, 90):
+        print("  末尾のガサ音を消しました", file=sys.stderr)
+        return x[:q * f]
+    return x
+
+
 def say(text, voice):
     """650字ずつに分けて読ませる。変な音声は読み直し、だめなら半分に分ける"""
     parts, cur = [], ""
@@ -133,7 +150,7 @@ def say(text, voice):
         x = None
         for _ in range(2):
             y, sr = gemini(p, voice)
-            if looks_ok(y, sr, len(p)): x = y; break
+            if looks_ok(y, sr, len(p)): x = trim_tail(y); break
             print("  読み直し:", p[:20], file=sys.stderr)
         if x is None:
             ss = sentences(p)
