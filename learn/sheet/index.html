@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="作業前シート">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="../art/icon.png">
+<title>作業前シート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#141414;--sub:#555;--faint:#999;--rule:#DCDCDC;--cream:#F4EFE6;--k:#1F4FD8;
+  --f-en:"Archivo","Helvetica Neue",Arial,sans-serif;--f-jp:"Noto Sans JP","Hiragino Sans",system-ui,sans-serif;
+  --gut:max(20px,env(safe-area-inset-left,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--f-jp);font-size:16px;line-height:1.8;letter-spacing:.03em;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:110px}
+[hidden]{display:none!important}
+a{color:inherit}
+.in{max-width:660px;margin:0 auto;padding:0 var(--gut)}
+.runhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding:14px 0 8px;font:800 12px/1 var(--f-en);letter-spacing:.08em;gap:10px}
+.runhead a{text-decoration:none}
+.kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:18px 0 0}
+.kinds a{border:2px solid var(--ink);text-align:center;padding:10px 4px 8px;text-decoration:none;font-weight:900;font-size:15px;line-height:1.2}
+.kinds a small{display:block;font:800 10px/1.4 var(--f-en);letter-spacing:.12em;color:var(--sub)}
+.kinds a.on{background:var(--k);border-color:var(--k);color:#fff}
+.kinds a.on small{color:#fff}
+h1{font-weight:900;font-size:clamp(26px,7.4vw,34px);line-height:1.4;margin:22px 0 4px;letter-spacing:.05em}
+h1 i{font:900 .5em/1 var(--f-en);font-style:normal;color:var(--k);letter-spacing:.12em;display:block;margin-bottom:6px}
+.lead{font-size:14px;color:var(--sub);margin:0 0 16px}
+.vid{display:flex;gap:8px;align-items:center;border:2px solid var(--ink);padding:8px 10px}
+.vid b{font-size:12px;white-space:nowrap}
+.vid input{flex:1;min-width:0;border:0;font:700 16px/1.5 var(--f-jp);outline:none;background:transparent}
+.meter{display:flex;align-items:center;gap:10px;font:800 12px/1 var(--f-en);letter-spacing:.08em;margin:14px 0 0}
+.meter div{flex:1;height:6px;background:var(--rule)}
+.meter div span{display:block;height:100%;background:var(--k);width:0;transition:width .3s}
+.prev{background:var(--cream);padding:12px 14px;margin:18px 0 0;font-size:13.5px;line-height:1.75}
+.prev summary{font-weight:700;cursor:pointer}
+.prev dl{margin:8px 0 0}.prev dt{font-weight:700;margin-top:6px}.prev dd{margin:0;white-space:pre-wrap}
+ol.items{list-style:none;margin:8px 0 0;padding:0;counter-reset:q}
+.items li{border-top:1px solid var(--ink);padding:16px 0 14px;counter-increment:q}
+.items li.check{display:grid;grid-template-columns:30px 1fr;gap:6px;align-items:start;cursor:pointer}
+.qh{display:flex;gap:8px;align-items:baseline}
+.qh::before{content:counter(q,decimal-leading-zero);font:900 14px/1 var(--f-en);color:var(--k)}
+.q{font-weight:700;font-size:16px;line-height:1.6}
+.hint{font-size:12.5px;color:var(--sub);line-height:1.7;margin:4px 0 8px}
+.src{font:700 11px/1 var(--f-jp);color:var(--faint);text-decoration:none;white-space:nowrap;border:1px solid var(--rule);padding:3px 5px 2px;margin-left:4px}
+.new{font:800 10px/1 var(--f-en);background:#F4C744;padding:3px 5px 2px;margin-left:4px;letter-spacing:.08em}
+textarea{width:100%;border:1.5px solid var(--rule);background:#fff;font:500 16px/1.7 var(--f-jp);padding:8px 10px;resize:vertical;min-height:48px;outline:none;border-radius:0;-webkit-appearance:none}
+textarea:focus{border-color:var(--k)}
+.items li.check input{width:22px;height:22px;accent-color:var(--k);margin:2px 0 0}
+.items li.check .qh::before{content:none}
+.items li.check.done .q{color:var(--faint);text-decoration:line-through}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--ink);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.bar .in{display:flex;gap:8px}
+.bar button{flex:1;border:2px solid var(--ink);background:#fff;font:700 14px/1 var(--f-jp);padding:12px 6px;cursor:pointer;color:var(--ink)}
+.bar button.main{background:var(--ink);color:#fff}
+.saved{margin-top:40px;border-top:1px solid var(--ink);padding-top:14px}
+.saved h3{font:800 12px/1 var(--f-en);letter-spacing:.14em;margin:0 0 8px}
+.saved a{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px;text-decoration:none}
+.saved a em{font:500 12px/1.8 var(--f-en);font-style:normal;color:var(--faint);white-space:nowrap}
+.note{font-size:12px;color:var(--faint);margin-top:18px;line-height:1.8}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;padding:8px 14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header class="in"><div class="runhead"><a href="../">← 毎日の講義</a><span>BEFORE YOU START</span></div></header>
+<main class="in">
+  <nav class="kinds" id="kinds"></nav>
+  <h1 id="ttl"></h1>
+  <p class="lead" id="lead"></p>
+  <label class="vid"><b>動画</b><input id="vid" list="vids" placeholder="動画のタイトル（仮でOK）" autocomplete="off"><datalist id="vids"></datalist></label>
+  <div class="meter"><span id="cnt">0/0</span><div><span id="fill"></span></div></div>
+  <details class="prev" id="prev" hidden><summary id="prevh"></summary><dl id="prevl"></dl></details>
+  <ol class="items" id="items"></ol>
+  <div class="saved" id="saved" hidden><h3>RECENT</h3><div id="savedl"></div></div>
+  <p class="note">項目は毎日の講義で学んだところから作っていて、講義が進むと増えます（新しいものに NEW）。書いた内容はこの端末に自動で保存されます。</p>
+</main>
+<div class="bar"><div class="in"><button id="newv">新しい動画</button><button id="copy">コピー</button><button class="main" id="ask">Claudeに見てもらう</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var P=new URLSearchParams(location.search);
+  var kind=P.get('t')||'edit', vid=(P.get('v')||'').trim();
+  var DATA, MAX=0, items=[];
+  var LS='sheet:';
+  function load(k,v){try{return JSON.parse(localStorage.getItem(LS+k+':'+v)||'null')}catch(e){return null}}
+  function save(k,v,o){if(!v)return;o.at=new Date().toISOString();localStorage.setItem(LS+k+':'+v,JSON.stringify(o));listSaved();}
+  function toast(t){var e=$('toast');e.textContent=t;e.classList.add('show');setTimeout(function(){e.classList.remove('show')},1600)}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function url(k,v){return '?t='+k+(v?'&v='+encodeURIComponent(v):'')}
+
+  Promise.all([fetch('items.json',{cache:'no-cache'}).then(function(r){return r.json()}),
+    fetch('../lessons/index.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return[]})]).then(function(a){
+    DATA=a[0]; MAX=(a[1]||[]).reduce(function(m,l){return Math.max(m,l.no||0)},0);
+    if(!DATA.kinds[kind])kind='edit';
+    draw();
+  });
+
+  function draw(){
+    var K=DATA.kinds[kind];
+    document.documentElement.style.setProperty('--k',K.color);
+    $('kinds').innerHTML=Object.keys(DATA.kinds).map(function(k){var x=DATA.kinds[k];
+      return '<a href="'+url(k,vid)+'" class="'+(k===kind?'on':'')+'">'+x.name+'<small>'+x.en+'</small></a>'}).join('');
+    $('ttl').innerHTML='<i>'+K.en+' SHEET</i>'+K.name+'シート';
+    document.title=K.name+'シート';
+    $('lead').textContent=K.lead;
+    $('vid').value=vid;
+    items=DATA.items.filter(function(x){return x.kind===kind&&(!MAX||x.from<=MAX)});
+    var st=load(kind,vid)||{a:{}};
+    $('items').innerHTML=items.map(function(x,i){
+      var tag='<a class="src" href="../?n='+x.from+'">第'+x.from+'回</a>'+(MAX&&x.from>=MAX-1?'<span class="new">NEW</span>':'');
+      var v=st.a[x.q];
+      if(x.type==='check')return '<li class="check'+(v?' done':'')+'" data-i="'+i+'"><input type="checkbox" '+(v?'checked':'')+'><div><div class="qh"><span class="q">'+esc(x.q)+tag+'</span></div><div class="hint">'+esc(x.hint||'')+'</div></div></li>';
+      return '<li data-i="'+i+'"><div class="qh"><span class="q">'+esc(x.q)+tag+'</span></div><div class="hint">'+esc(x.hint||'')+'</div><textarea rows="'+Math.max(2,(x.ph||'').split('\n').length)+'" placeholder="'+esc(x.ph||'')+'">'+esc(v||'')+'</textarea></li>';
+    }).join('');
+    [].forEach.call($('items').querySelectorAll('textarea'),function(t){t.addEventListener('input',change);grow(t)});
+    [].forEach.call($('items').querySelectorAll('li.check'),function(li){
+      var cb=li.querySelector('input');
+      li.addEventListener('click',function(e){if(e.target.tagName==='A')return;if(e.target!==cb)cb.checked=!cb.checked;li.classList.toggle('done',cb.checked);change();});
+    });
+    meter(); prev(); listSaved();
+  }
+  function grow(t){t.style.height='auto';t.style.height=Math.max(48,t.scrollHeight+4)+'px'}
+  function answers(){var a={};[].forEach.call($('items').children,function(li){var i=items[li.dataset.i].q,t=li.querySelector('textarea');
+    a[i]=t?t.value:li.querySelector('input').checked;});return a}
+  function change(e){if(e&&e.target.tagName==='TEXTAREA')grow(e.target);
+    if(!vid){vid='（無題）'+new Date().toLocaleDateString('ja-JP');$('vid').value=vid;history.replaceState(null,'',url(kind,vid));}
+    save(kind,vid,{a:answers()});meter();}
+  function meter(){var a=answers(),n=0,k=Object.keys(a);k.forEach(function(i){if(a[i]&&String(a[i]).trim())n++});
+    $('cnt').textContent=n+'/'+k.length;$('fill').style.width=(k.length?n/k.length*100:0)+'%';}
+  // 編集前・サムネ前では、同じ動画の撮影前シートを上に出す
+  function prev(){var src=kind==='shoot'?null:load('shoot',vid);
+    if(!src||!vid){$('prev').hidden=true;return}
+    var rows=Object.keys(src.a).map(function(q){var v=src.a[q];return v&&typeof v==='string'&&v.trim()?'<dt>'+esc(q)+'</dt><dd>'+esc(v)+'</dd>':''}).join('');
+    if(!rows){$('prev').hidden=true;return}
+    $('prevh').textContent='撮影前に書いたこと';$('prevl').innerHTML=rows;$('prev').hidden=false;}
+  function listSaved(){var all=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf(LS)!==0)continue;
+      var p=k.slice(LS.length).split(':'),kk=p.shift(),v=p.join(':');try{var o=JSON.parse(localStorage.getItem(k));all.push({k:kk,v:v,at:o.at||''})}catch(e){}}
+    all.sort(function(a,b){return b.at.localeCompare(a.at)});
+    var names=[];all.forEach(function(x){if(names.indexOf(x.v)<0)names.push(x.v)});
+    $('vids').innerHTML=names.map(function(v){return '<option value="'+esc(v)+'">'}).join('');
+    var show=all.slice(0,12);$('saved').hidden=!show.length;
+    $('savedl').innerHTML=show.map(function(x){return '<a href="'+url(x.k,x.v)+'"><span>'+esc(x.v)+'</span><em>'+((DATA.kinds[x.k]||{}).name||x.k)+' '+x.at.slice(5,10).replace('-','/')+'</em></a>'}).join('');}
+  function text(){var a=answers(),K=DATA.kinds[kind];var out=['【'+K.name+'シート】'+(vid||'')];
+    items.forEach(function(x){var v=a[x.q];out.push(x.type==='check'?(v?'☑ ':'☐ ')+x.q:'■ '+x.q+'\n'+(v||'（未記入）'))});
+    var src=kind!=='shoot'&&load('shoot',vid);if(src){out.push('\n（撮影前シート）');Object.keys(src.a).forEach(function(q){var v=src.a[q];if(v&&typeof v==='string'&&v.trim())out.push('■ '+q+'\n'+v)})}
+    return out.join('\n')}
+
+  $('vid').addEventListener('change',function(){vid=this.value.trim();history.replaceState(null,'',url(kind,vid));draw();});
+  $('newv').onclick=function(){vid='';history.replaceState(null,'',url(kind,''));draw();$('vid').focus();};
+  $('copy').onclick=function(){var t=text();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('コピーしました')},function(){prompt('コピーしてください',t)})};
+  $('ask').onclick=function(){var K=DATA.kinds[kind];
+    var q='私は映像編集者で、なみきゴルフ（ゴルフのYouTube）などの企画・撮影・編集・サムネ制作をしています。これから'+K.name.replace('前','')+'の作業に入ります。毎日の講義（デザインと映像）で学んだことをもとに作った「'+K.name+'シート」を埋めました。狙いがぶれていないか、足りない所や、もっと良くできる所を具体的に指摘してください。\n\n'+text();
+    var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);};
+})();
+</script>
+</body>
+</html>
