@@ -33,6 +33,15 @@ h1 i{font:900 .5em/1 var(--f-en);font-style:normal;color:var(--k);letter-spacing
 .vid{display:flex;gap:8px;align-items:center;border:2px solid var(--ink);padding:8px 10px}
 .vid b{font-size:12px;white-space:nowrap}
 .vid input{flex:1;min-width:0;border:0;font:700 16px/1.5 var(--f-jp);outline:none;background:transparent}
+.pick{margin:10px 0 0}
+.pick .ph{font-size:12px;color:var(--sub);margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
+.pick .ph a{color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1.5px solid var(--ink);background:#fff;font:700 13px/1.4 var(--f-jp);padding:6px 10px;cursor:pointer;text-align:left;color:var(--ink);max-width:100%}
+.chips button small{font:500 11px/1 var(--f-jp);color:var(--sub);margin-left:6px}
+.chips button.on{background:var(--k);border-color:var(--k);color:#fff}.chips button.on small{color:#fff}
+.conn{display:flex;gap:6px;margin-top:6px}.conn input{flex:1;min-width:0;border:1.5px solid var(--rule);font:400 14px/1.6 var(--f-jp);padding:6px 8px}
+.conn button{border:0;background:var(--ink);color:#fff;font:700 13px/1 var(--f-jp);padding:0 12px}
 .meter{display:flex;align-items:center;gap:10px;font:800 12px/1 var(--f-en);letter-spacing:.08em;margin:14px 0 0}
 .meter div{flex:1;height:6px;background:var(--rule)}
 .meter div span{display:block;height:100%;background:var(--k);width:0;transition:width .3s}
@@ -47,6 +56,8 @@ ol.items{list-style:none;margin:8px 0 0;padding:0;counter-reset:q}
 .q{font-weight:700;font-size:16px;line-height:1.6}
 .hint{font-size:12.5px;color:var(--sub);line-height:1.7;margin:4px 0 8px}
 .src{font:700 11px/1 var(--f-jp);color:var(--faint);text-decoration:none;white-space:nowrap;border:1px solid var(--rule);padding:3px 5px 2px;margin-left:4px}
+.askq{border:1px solid var(--ink);background:#fff;font:700 11.5px/1 var(--f-jp);padding:5px 8px 4px;cursor:pointer;color:var(--ink);margin:0 0 8px}
+.items li.check .askq{margin:2px 0 0}
 .new{font:800 10px/1 var(--f-en);background:#F4C744;padding:3px 5px 2px;margin-left:4px;letter-spacing:.08em}
 textarea{width:100%;border:1.5px solid var(--rule);background:#fff;font:500 16px/1.7 var(--f-jp);padding:8px 10px;resize:vertical;min-height:48px;outline:none;border-radius:0;-webkit-appearance:none}
 textarea:focus{border-color:var(--k)}
@@ -73,6 +84,7 @@ textarea:focus{border-color:var(--k)}
   <h1 id="ttl"></h1>
   <p class="lead" id="lead"></p>
   <label class="vid"><b>動画</b><input id="vid" list="vids" placeholder="動画のタイトル（仮でOK）" autocomplete="off"><datalist id="vids"></datalist></label>
+  <div class="pick" id="pick"></div>
   <div class="meter"><span id="cnt">0/0</span><div><span id="fill"></span></div></div>
   <details class="prev" id="prev" hidden><summary id="prevh"></summary><dl id="prevl"></dl></details>
   <ol class="items" id="items"></ol>
@@ -87,7 +99,12 @@ textarea:focus{border-color:var(--k)}
   var P=new URLSearchParams(location.search);
   var kind=P.get('t')||'edit', vid=(P.get('v')||'').trim();
   var DATA, MAX=0, items=[];
-  var LS='sheet:';
+  var LS='sheet:', CFG='sheetcfg:app', APPRE=/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec\?key=/;
+  var PJ=null; // 進捗管理アプリの案件・撮影
+  // 進捗管理アプリから開かれたら、アプリのURL（キー付き）を覚えて、アドレスからは消す
+  if(APPRE.test(P.get('app')||'')){localStorage.setItem(CFG,P.get('app'));history.replaceState(null,'',url(kind,vid));}
+  function loadProjects(){var app=localStorage.getItem(CFG);if(!app){drawPick();return}
+    fetch(app+'&projects=1').then(function(r){return r.json()}).then(function(j){PJ=j;drawPick()}).catch(function(){PJ={err:1};drawPick()});}
   function load(k,v){try{return JSON.parse(localStorage.getItem(LS+k+':'+v)||'null')}catch(e){return null}}
   function save(k,v,o){if(!v)return;o.at=new Date().toISOString();localStorage.setItem(LS+k+':'+v,JSON.stringify(o));listSaved();}
   function toast(t){var e=$('toast');e.textContent=t;e.classList.add('show');setTimeout(function(){e.classList.remove('show')},1600)}
@@ -98,7 +115,7 @@ textarea:focus{border-color:var(--k)}
     fetch('../lessons/index.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return[]})]).then(function(a){
     DATA=a[0]; MAX=(a[1]||[]).reduce(function(m,l){return Math.max(m,l.no||0)},0);
     if(!DATA.kinds[kind])kind='edit';
-    draw();
+    draw(); loadProjects();
   });
 
   function draw(){
@@ -115,16 +132,33 @@ textarea:focus{border-color:var(--k)}
     $('items').innerHTML=items.map(function(x,i){
       var tag='<a class="src" href="../?n='+x.from+'">第'+x.from+'回</a>'+(MAX&&x.from>=MAX-1?'<span class="new">NEW</span>':'');
       var v=st.a[x.q];
-      if(x.type==='check')return '<li class="check'+(v?' done':'')+'" data-i="'+i+'"><input type="checkbox" '+(v?'checked':'')+'><div><div class="qh"><span class="q">'+esc(x.q)+tag+'</span></div><div class="hint">'+esc(x.hint||'')+'</div></div></li>';
-      return '<li data-i="'+i+'"><div class="qh"><span class="q">'+esc(x.q)+tag+'</span></div><div class="hint">'+esc(x.hint||'')+'</div><textarea rows="'+Math.max(2,(x.ph||'').split('\n').length)+'" placeholder="'+esc(x.ph||'')+'">'+esc(v||'')+'</textarea></li>';
+      if(x.type==='check')return '<li class="check'+(v?' done':'')+'" data-i="'+i+'"><input type="checkbox" '+(v?'checked':'')+'><div><div class="qh"><span class="q">'+esc(x.q)+tag+'</span></div><div class="hint">'+esc(x.hint||'')+'</div><button class="askq" data-q="'+i+'">Claudeに聞く</button></div></li>';
+      return '<li data-i="'+i+'"><div class="qh"><span class="q">'+esc(x.q)+tag+'</span></div><div class="hint">'+esc(x.hint||'')+'</div><button class="askq" data-q="'+i+'">Claudeに聞く</button><textarea rows="'+Math.max(2,(x.ph||'').split('\n').length)+'" placeholder="'+esc(x.ph||'')+'">'+esc(v||'')+'</textarea></li>';
     }).join('');
     [].forEach.call($('items').querySelectorAll('textarea'),function(t){t.addEventListener('input',change);grow(t)});
     [].forEach.call($('items').querySelectorAll('li.check'),function(li){
       var cb=li.querySelector('input');
-      li.addEventListener('click',function(e){if(e.target.tagName==='A')return;if(e.target!==cb)cb.checked=!cb.checked;li.classList.toggle('done',cb.checked);change();});
+      li.addEventListener('click',function(e){if(e.target.tagName==='A'||e.target.tagName==='BUTTON')return;if(e.target!==cb)cb.checked=!cb.checked;li.classList.toggle('done',cb.checked);change();});
     });
-    meter(); prev(); listSaved();
+    [].forEach.call($('items').querySelectorAll('.askq'),function(b){b.onclick=function(e){e.stopPropagation();askItem(items[b.dataset.q])}});
+    meter(); prev(); listSaved(); drawPick();
   }
+  // 項目ごとに Claude に聞く：問い・講義の要点・今の答えを添えて claude.ai を開く
+  function askItem(x){var K=DATA.kinds[kind],a=answers()[x.q];
+    var q='私は映像編集者で、なみきゴルフ（ゴルフのYouTube）などの企画・撮影・編集・サムネ制作をしています。毎日の講義（デザインと映像）の第'+x.from+'回で学んだことから作った「'+K.name+'シート」の項目について相談させてください。\n\n動画：'+(vid||'（未定）')+'\n項目：'+x.q+'\n講義の要点：'+(x.hint||'')+'\n'+(x.type==='check'?'今の状態：'+(a?'できている':'まだ'):'今の答え：'+(a&&String(a).trim()?a:'（まだ書いていない）'))+'\n\n'+(x.type==='check'?'この点検をどうやって確かめ、どう直せばいいか、具体的に教えてください。':'この項目をうまく埋める考え方と、この動画に合う答えの例を2〜3個ください。書いてあれば、良い所と直す所も指摘してください。');
+    var u='https://claude.ai/new?q='+encodeURIComponent(q.slice(0,1800));window.open(u,'_blank')||(location.href=u);}
+  function md(d){return d?Number(d.slice(5,7))+'/'+Number(d.slice(8,10)):''}
+  function drawPick(){var el=$('pick');if(!DATA)return;var app=localStorage.getItem(CFG);
+    if(!app){el.innerHTML='<div class="ph"><span>自分の案件から選ぶには、進捗管理アプリとつなぎます</span></div><div class="conn"><input id="appu" placeholder="進捗管理アプリのURL（…/exec?key=… まで）"><button id="appb">つなぐ</button></div>';
+      $('appb').onclick=function(){var v=$('appu').value.trim();if(!APPRE.test(v)){toast('…/exec?key=… の形のURLを貼ってください');return}localStorage.setItem(CFG,v);el.innerHTML='<div class="ph">読み込み中…</div>';loadProjects();};return}
+    if(!PJ){el.innerHTML='<div class="ph">案件を読み込み中…</div>';return}
+    if(PJ.err){el.innerHTML='<div class="ph"><span>案件を読み込めませんでした</span><a href="#" id="reconn">つなぎ直す</a></div>';$('reconn').onclick=function(e){e.preventDefault();localStorage.removeItem(CFG);PJ=null;drawPick()};return}
+    var list=(PJ.projects||[]).map(function(p){return{t:p.title,s:(p.client||'')+(p.deadline?' '+md(p.deadline):'')}});
+    var sh=(PJ.shoots||[]).map(function(x){return{t:x.title,s:'撮影 '+md(x.day)}});
+    list=kind==='shoot'?sh.concat(list):list.concat(sh);
+    if(!list.length){el.innerHTML='<div class="ph">進行中の案件はありません</div>';return}
+    el.innerHTML='<div class="ph"><span>自分の案件から選ぶ</span></div><div class="chips">'+list.map(function(x,i){return '<button data-i="'+i+'" class="'+(x.t===vid?'on':'')+'">'+esc(x.t)+'<small>'+esc(x.s)+'</small></button>'}).join('')+'</div>';
+    [].forEach.call(el.querySelectorAll('button'),function(b){b.onclick=function(){vid=list[b.dataset.i].t;history.replaceState(null,'',url(kind,vid));draw();window.scrollTo({top:$('items').offsetTop-80,behavior:'smooth'})}});}
   function grow(t){t.style.height='auto';t.style.height=Math.max(48,t.scrollHeight+4)+'px'}
   function answers(){var a={};[].forEach.call($('items').children,function(li){var i=items[li.dataset.i].q,t=li.querySelector('textarea');
     a[i]=t?t.value:li.querySelector('input').checked;});return a}
