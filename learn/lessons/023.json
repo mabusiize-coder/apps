@@ -1,0 +1,148 @@
+{
+ "no": 23,
+ "book": "design",
+ "n": 12,
+ "part": "第3部 文字",
+ "date": "2026-12-10",
+ "title": "読める文字組み",
+ "kicker": "読みやすさは、すき間で決まる",
+ "lead": "前の講で、文字の大きさを比率で決める話をした。今日は、大きさが決まった文字を、どう並べるかの話だ。同じ書体、同じ大きさでも、並べ方ひとつで、すらすら読める文にも、読む気が失せる文にもなる。違いを生むのは、文字と文字、行と行のあいだにある、すき間だ。今日は、行間、行の長さ、字間、そして句読点やカッコの扱いという四つのすき間を、数字で整える方法を見ていく。",
+ "review": [
+  {
+   "q": "文字の大きさの段を掛け算で作るとき、文字の多い画面と、見出しで引く画面では、それぞれ何倍から始めるのだったか。",
+   "a": "文字の多い画面は1.25倍、見出しで引く画面は1.5倍から。使う段は3つか4つにしぼる。"
+  },
+  {
+   "q": "グリッドで、揃える縦の線は、たいてい何本にまとめられたか。",
+   "a": "2本か3本。グリッドを壊すのは、ほかが揃っているときの主役の一か所だけ。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "読みやすさは、すき間で決まる",
+   "body": "読みやすい文と、読みにくい文。その差は、たいてい文字そのものではなく、まわりの空きにある。\n文字の並びには、四つのすき間がある。一つ目は、行と行のあいだ、行間。二つ目は、一行の長さ、行長。三つ目は、文字と文字のあいだ、字間。四つ目は、句読点やカッコのまわりの空きだ。句読点やカッコのような記号を、まとめて約物と呼ぶ。今日の話は、すべてこの四つのどれかの話になる。\n道路にたとえると分かりやすいと思う。車線の幅が行間、まっすぐな道の長さが行長、前の車との間隔が字間。約物は、交差点だ。どれか一つ狂うだけで、運転、つまり読むことが、急に疲れるものになる。\n素人は、書体や色に時間をかける。プロは、このすき間に時間をかける。読む人は、すき間に気づかない。気づかないまま、なぜか読みやすい、と感じる。それが目標だ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"60\" y=\"40\" width=\"330\" height=\"250\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"84\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"108\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"132\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"156\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"180\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"204\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"228\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"252\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"276\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"300\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"324\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"348\" y=\"70\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"84\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"108\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"132\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"156\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"180\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"204\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"228\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"252\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"276\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"300\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"324\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"348\" y=\"114\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"84\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"108\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"132\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"156\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"180\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"204\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"228\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"252\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"276\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"300\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"324\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"348\" y=\"158\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"84\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"108\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"132\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"156\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"180\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"204\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"228\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"252\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"276\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"300\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"324\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"348\" y=\"202\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"84\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"108\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"132\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"156\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"180\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"204\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"228\" y=\"246\" width=\"20\" height=\"20\" fill=\"#141414\"/><rect x=\"324\" y=\"114\" width=\"20\" height=\"20\" fill=\"#F4C744\"/><rect x=\"324\" y=\"124\" width=\"8\" height=\"10\" fill=\"#141414\"/><line x1=\"372\" y1=\"90\" x2=\"372\" y2=\"114\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"364\" y1=\"90\" x2=\"380\" y2=\"90\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"364\" y1=\"114\" x2=\"380\" y2=\"114\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"84\" y1=\"280\" x2=\"368\" y2=\"280\" stroke=\"#E8452C\" stroke-width=\"3\"/><polygon points=\"84,280 96,273 96,287\" fill=\"#E8452C\"/><polygon points=\"368,280 356,273 356,287\" fill=\"#E8452C\"/><rect x=\"103\" y=\"66\" width=\"6\" height=\"28\" fill=\"#E8452C\"/><line x1=\"380\" y1=\"102\" x2=\"420\" y2=\"102\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"428\" y=\"108\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\">行間</text><line x1=\"106\" y1=\"66\" x2=\"106\" y2=\"28\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"106\" y1=\"28\" x2=\"420\" y2=\"28\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"428\" y=\"35\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\">字間</text><line x1=\"344\" y1=\"124\" x2=\"420\" y2=\"160\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"428\" y=\"168\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\">約物の空き</text><line x1=\"368\" y1=\"280\" x2=\"420\" y2=\"280\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"428\" y=\"287\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\">行長</text><text x=\"225\" y=\"318\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">黒い四角が文字。赤と黄色がすき間</text></svg>",
+    "cap": "文字の並びには、行間・行長・字間・約物の空きという四つのすき間がある"
+   }
+  },
+  {
+   "h": "行間は、文字の1.5倍から1.8倍",
+   "body": "まず行間。ここで言葉を一つ整理しておく。行と行の空きそのものを行間、一行の頭から次の行の頭までの距離を、行送りと呼ぶ。ウェブで使うラインハイトという値は、この行送りのことだ。\n本文の行送りは、文字の大きさの1.5倍から1.8倍が目安になる。16ピクセルの文字なら、24から29ピクセルくらい。日本語の組み方の決まりをまとめた、W3Cの「日本語組版処理の要件」にも、本文の行間は文字の半分から一文字分にすることが多い、とある。行送りに直すと、1.5倍から2倍だ。ウェブの読みやすさの指針、WCAGも、段落の中の行送りを1.5倍以上にするよう求めている。\nでは、なぜ日本語はこんなに広くとるのか。漢字や仮名は、どの字も四角い枠いっぱいに詰まっている。英語の小文字のような、上下の自然な空きがない。だから行間が狭いと、行どうしがくっついて、目が次の行の頭を探しにくくなる。\n逆に、広すぎてもいけない。2倍を超えると、行がばらばらに見えて、文のつながりが切れる。迷ったら1.7倍。行が長いときほど広め、短いときほど狭めにする。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"40\" width=\"160\" height=\"210\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"55\" y1=\"64\" x2=\"185\" y2=\"64\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"80\" x2=\"185\" y2=\"80\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"96\" x2=\"185\" y2=\"96\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"112\" x2=\"185\" y2=\"112\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"128\" x2=\"185\" y2=\"128\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"144\" x2=\"185\" y2=\"144\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"160\" x2=\"185\" y2=\"160\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"176\" x2=\"185\" y2=\"176\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"192\" x2=\"185\" y2=\"192\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"55\" y1=\"208\" x2=\"135\" y2=\"208\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><text x=\"120\" y=\"284\" font-size=\"22\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">1.2倍</text><text x=\"120\" y=\"310\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">窮屈</text><rect x=\"220\" y=\"40\" width=\"160\" height=\"210\" fill=\"#FFFFFF\" stroke=\"#E8452C\" stroke-width=\"4\"/><line x1=\"235\" y1=\"64\" x2=\"365\" y2=\"64\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"235\" y1=\"87\" x2=\"365\" y2=\"87\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"235\" y1=\"110\" x2=\"365\" y2=\"110\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"235\" y1=\"133\" x2=\"365\" y2=\"133\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"235\" y1=\"156\" x2=\"365\" y2=\"156\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"235\" y1=\"179\" x2=\"365\" y2=\"179\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"235\" y1=\"202\" x2=\"315\" y2=\"202\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><text x=\"300\" y=\"284\" font-size=\"22\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">1.7倍</text><text x=\"300\" y=\"310\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">ちょうどいい</text><rect x=\"400\" y=\"40\" width=\"160\" height=\"210\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"415\" y1=\"64\" x2=\"545\" y2=\"64\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"415\" y1=\"96\" x2=\"545\" y2=\"96\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"415\" y1=\"128\" x2=\"545\" y2=\"128\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"415\" y1=\"160\" x2=\"545\" y2=\"160\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><line x1=\"415\" y1=\"192\" x2=\"495\" y2=\"192\" stroke=\"#141414\" stroke-width=\"9\" stroke-dasharray=\"8 2\"/><text x=\"480\" y=\"284\" font-size=\"22\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">2.4倍</text><text x=\"480\" y=\"310\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">ばらばら</text></svg>",
+    "cap": "同じ文章でも、行送りが狭いと窮屈に、広すぎるとばらばらに見える"
+   }
+  },
+  {
+   "h": "一行は、20字から40字",
+   "body": "次は行長、一行に入る文字の数だ。長すぎる行は、読み終えて次の行の頭へ戻るとき、目が迷う。一行飛ばしたり、同じ行をもう一度読んだりする。短すぎる行は、目が何度も折り返して、文がぶつ切れに感じる。\n横書きの日本語では、一行20字から40字がちょうどいい。さきほどの日本語組版処理の要件は、横組みの一行を40字くらいまでに、としている。WCAGも、日本語や中国語では一行40字以内を求めている。ちなみに英語では、タイポグラファーのロバート・ブリングハーストが、45字から75字、理想は66字と書いている。\nスマホで考えてみよう。画面の幅は、だいたい375ピクセル。左右に16ピクセルずつ余白をとって、16ピクセルの文字を並べると、一行は21字ほど。ちょうど下限だ。だからスマホでは、これ以上文字を小さくして詰めこまない。逆にパソコンの広い画面では、文章の欄の幅を決めて、40字で止める。画面いっぱいに広げると、一行が80字を超えることもある。\n行の長さは、画面が決めるのではなく、読む人の目が決める。そう覚えておくといいと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"50\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">横書きの一行の字数</text><rect x=\"50.0\" y=\"90\" width=\"166.66\" height=\"60\" fill=\"#C9C2B6\"/><rect x=\"216.66\" y=\"90\" width=\"166.66\" height=\"60\" fill=\"#E8452C\"/><rect x=\"383.32\" y=\"90\" width=\"166.66000000000003\" height=\"60\" fill=\"#C9C2B6\"/><text x=\"133.32999999999998\" y=\"127\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\">短すぎ</text><text x=\"299.99\" y=\"127\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ちょうどいい</text><text x=\"466.65\" y=\"127\" font-size=\"17\" fill=\"#141414\" text-anchor=\"middle\">長すぎ</text><line x1=\"50\" y1=\"150\" x2=\"550\" y2=\"150\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"150\" x2=\"50.0\" y2=\"162\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"50.0\" y=\"182\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">0字</text><line x1=\"216.66\" y1=\"150\" x2=\"216.66\" y2=\"162\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"216.66\" y=\"182\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">20字</text><line x1=\"383.32\" y1=\"150\" x2=\"383.32\" y2=\"162\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"383.32\" y=\"182\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">40字</text><line x1=\"549.98\" y1=\"150\" x2=\"549.98\" y2=\"162\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"549.98\" y=\"182\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">60字</text><polygon points=\"224.993,200 216.993,214 232.993,214\" fill=\"#141414\"/><text x=\"224.993\" y=\"238\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">スマホ 約21字</text><polygon points=\"383.32,200 375.32,214 391.32,214\" fill=\"#141414\"/><text x=\"389.32\" y=\"238\" font-size=\"16\" fill=\"#141414\" text-anchor=\"start\">上限 40字</text><text x=\"300\" y=\"300\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">参考：英語は45〜75字、理想は66字</text></svg>",
+    "cap": "横書きの日本語は一行20〜40字。スマホの約21字は、ちょうど下限にあたる"
+   }
+  },
+  {
+   "h": "本文はベタ、約物は詰める",
+   "body": "三つ目は字間。日本語の本文は、ふつう、文字の枠どうしをぴったりつけて並べる。これをベタ組みと言う。本文はベタでいい。下手に広げると、言葉のまとまりが崩れて、かえって読みにくくなる。\n気をつけたいのは約物だ。句読点やカッコは、形としては半分の幅しかない。けれど日本語の組み方では、前か後ろに半分の空きをつけて、一文字分の場所をとらせる。本文の大きさなら、これで整って見える。ところが見出しやサムネイルのように文字を大きくすると、この空きが、ぽっかり開いた穴のように目立つ。カッコと句点が続くところは、とくに広い。\nそこで、大きな文字では約物のまわりを詰める。イラストレーターやフォトショップなら、文字組みの設定で約物を半角にする。ウェブなら、フォントが持っている詰めの情報を使う、パルトという設定がある。\nカタカナにも同じことが言える。「ト」や「ー」は、まわりに空きが多い。見出しでは、カーニングの自動機能を使ったうえで、最後は目で一か所ずつ詰める。全体を一律に縮めるのではなく、空いて見えるところだけを詰める。これが、素人っぽさを消すいちばんの近道だと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"50\" y=\"60\" width=\"27\" height=\"54\" fill=\"#F4C744\"/><rect x=\"50\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><polyline points=\"97,70 85,70 85,90\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"104\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"131\" y=\"104\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ナ</text><rect x=\"158\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"185\" y=\"104\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">イ</text><rect x=\"212\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"239\" y=\"104\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ス</text><rect x=\"293\" y=\"60\" width=\"27\" height=\"54\" fill=\"#F4C744\"/><rect x=\"266\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><polyline points=\"273,84 285,84 285,104\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"320\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"347\" y=\"104\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">と</text><rect x=\"401\" y=\"60\" width=\"27\" height=\"54\" fill=\"#F4C744\"/><rect x=\"374\" y=\"60\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"384\" cy=\"102\" r=\"6\" fill=\"none\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"50\" y=\"190\" width=\"27\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><polyline points=\"70,200 58,200 58,220\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"77\" y=\"190\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"104\" y=\"234\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ナ</text><rect x=\"131\" y=\"190\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"158\" y=\"234\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">イ</text><rect x=\"185\" y=\"190\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"212\" y=\"234\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ス</text><rect x=\"239\" y=\"190\" width=\"27\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><polyline points=\"246,214 258,214 258,234\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"266\" y=\"190\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"293\" y=\"234\" font-size=\"44\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">と</text><rect x=\"320\" y=\"190\" width=\"27\" height=\"54\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"232\" r=\"6\" fill=\"none\" stroke=\"#141414\" stroke-width=\"4\"/><text x=\"452\" y=\"96\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\">詰める前</text><text x=\"452\" y=\"122\" font-size=\"15\" fill=\"#555\">黄色が空き</text><text x=\"452\" y=\"226\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\">約物を詰めた</text><text x=\"452\" y=\"252\" font-size=\"15\" fill=\"#555\">半分の幅に</text><text x=\"300\" y=\"300\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">大きな文字ほど、約物の空きが穴に見える</text></svg>",
+    "cap": "カッコや句点は半分の幅の字。大きな文字では余った空きを詰める"
+   }
+  },
+  {
+   "h": "テロップに当てはめる",
+   "body": "最後に、動画の文字に当てはめてみる。テロップは、本文よりずっと短い時間で読まれる文字だ。\n目安になる数字がある。ネットフリックスの日本語字幕の決まりでは、横書きの字幕は一行13字まで、読む速さは1秒に4字まで、とされている。13字の行なら、3秒と少し画面に出しておく計算だ。バラエティのテロップは字幕とは違うけれど、一行の字数と、出しておく時間を考えるときの、いい物差しになる。\n改行は、意味の切れ目で入れる。「ナイスショットで、パー」を、「ナイスショ」で切ってしまうと、読む人の頭が一瞬止まる。二行の長さをそろえるより、意味で切るほうが先だ。\n行間は、本文ほど広げない。二行が一つのかたまりに見えるくらいまで詰める。大きな文字は詰める、という、さっきの話と同じだ。プレミア・プロのエッセンシャルグラフィックスにも、カーニングとトラッキングの欄がある。映像の本の第11講で話した構図の中に置く前に、まず文字のかたまりそのものを整えておく。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"60\" y=\"30\" width=\"400\" height=\"225\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"120\" y=\"170\" width=\"280\" height=\"26\" fill=\"#141414\"/><rect x=\"150\" y=\"204\" width=\"220\" height=\"26\" fill=\"#141414\"/><rect x=\"140\" y=\"60\" width=\"240\" height=\"90\" fill=\"#C9C2B6\"/><text x=\"260\" y=\"112\" font-size=\"16\" fill=\"#555\" text-anchor=\"middle\">映像</text><line x1=\"120\" y1=\"162\" x2=\"400\" y2=\"162\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"120\" y1=\"156\" x2=\"120\" y2=\"168\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"400\" y1=\"156\" x2=\"400\" y2=\"168\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"480\" y=\"80\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\">1行13字</text><text x=\"480\" y=\"104\" font-size=\"15\" fill=\"#555\">まで</text><text x=\"480\" y=\"150\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\">1秒4字</text><text x=\"480\" y=\"174\" font-size=\"15\" fill=\"#555\">13字で約3秒</text><text x=\"480\" y=\"220\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\">意味で改行</text><text x=\"480\" y=\"244\" font-size=\"15\" fill=\"#555\">二行まで</text><text x=\"260\" y=\"300\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">日本語字幕の決まり（ネットフリックス）より</text></svg>",
+    "cap": "字幕の目安は一行13字・1秒4字。改行は意味の切れ目で入れる"
+   }
+  }
+ ],
+ "keys": [
+  "読みやすさは行間・行長・字間・約物の四つのすき間で決まる。本文の行送りは文字の1.5〜1.8倍",
+  "横書きの一行は20字から40字。スマホは約21字で下限、広い画面では欄の幅を決めて40字で止める",
+  "本文はベタ組み。大きな文字では約物とカナのまわりの空きを、空いて見える所だけ詰める"
+ ],
+ "practice": {
+  "title": "同じ文を、三通りに組む",
+  "body": "Figmaに、自分の動画の概要欄など300字ほどの文章を、16ピクセルの文字で置いてください。まず行送り1.2倍、幅800ピクセルで組みます。次に行送りを1.7倍にして、幅を一行30字ほどまで縮めます。最後に40ピクセルの見出しを一つ足して、カッコや句読点のまわりを目で詰めます。三つを並べてスマホの大きさで見て、どれが一番、読み始めるのが楽か確かめてください。"
+ },
+ "books": [
+  {
+   "title": "ふつうのデザイナーのためのタイポグラフィが上手くなる本",
+   "who": "加納佑輔、佐藤雅尚",
+   "why": "書体選びから文字組みまで、詰めや行間の実践的なコツを作例で学べる"
+  },
+  {
+   "title": "The Elements of Typographic Style",
+   "who": "ロバート・ブリングハースト",
+   "why": "一行45〜75字など、欧文の文字組みの基準を示した古典。読みやすさの理屈の源流"
+  }
+ ],
+ "terms": [
+  {
+   "w": "行送り",
+   "d": "一行の頭から次の行の頭までの距離。ウェブのラインハイトはこれにあたる。行と行の空きそのものは行間と呼んで区別する。"
+  },
+  {
+   "w": "約物",
+   "d": "句読点、カッコ、かぎカッコ、感嘆符など、文字以外の記号の総称。日本語では半分の幅の形に、半分の空きをつけて組むことが多い。"
+  },
+  {
+   "w": "ベタ組み",
+   "d": "文字の枠どうしを、すき間を足しも引きもせず、ぴったりつけて並べる組み方。日本語の本文の基本。"
+  },
+  {
+   "w": "カーニング",
+   "d": "特定の文字の組み合わせごとに、間隔を個別に詰めたり広げたりすること。全体を一律に変えるトラッキングとは区別する。"
+  },
+  {
+   "w": "パルト",
+   "d": "フォントに入っている、文字ごとの幅の情報を使って字間を詰める設定。ウェブでは font-feature-settings で指定する。"
+  }
+ ],
+ "audio": {
+  "src": "023.mp3",
+  "dur": 515.2,
+  "engine": "gemini:Kore",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 38.56,
+    "title": "おさらい"
+   },
+   {
+    "t": 71.2,
+    "title": "読みやすさは、すき間で決まる"
+   },
+   {
+    "t": 131.12,
+    "title": "行間は、文字の1.5倍から1.8倍"
+   },
+   {
+    "t": 220.6,
+    "title": "一行は、20字から40字"
+   },
+   {
+    "t": 301.0,
+    "title": "本文はベタ、約物は詰める"
+   },
+   {
+    "t": 375.53,
+    "title": "テロップに当てはめる"
+   },
+   {
+    "t": 442.17,
+    "title": "今日の要点"
+   },
+   {
+    "t": 473.09,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
