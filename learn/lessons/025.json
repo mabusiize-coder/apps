@@ -1,0 +1,143 @@
+{
+ "no": 25,
+ "book": "design",
+ "n": 13,
+ "part": "第3部 文字",
+ "date": "2026-12-12",
+ "title": "和文と欧文、Webフォント",
+ "kicker": "英数字は、別の書体で迎える",
+ "lead": "日本語の文には、たいてい英字と数字がまじる。ゴルフの動画なら、残り150ヤード、7番アイアン、スコアのマイナス3。この英数字が、なぜか浮いて見える。小さすぎたり、上にずれたり、形が安っぽかったり。今日は、日本語と英数字を一つの行に気持ちよく混ぜる方法と、数字の書体の選び方、そしてWebで日本語の文字を表示するときの実務の話をする。前の二講で決めた大きさと並べ方の上に、最後の仕上げをのせるつもりで聞いてほしい。",
+ "review": [
+  {
+   "q": "横書きの一行の長さは、何字から何字が目安だったか。",
+   "a": "20字から40字。スマホはおよそ21字で下限、広い画面では欄の幅を決めて40字で止める。"
+  },
+  {
+   "q": "外側の余白と内側の余白、広くするのはどちらだったか。",
+   "a": "外側。内側から外へ、8、16、32と広げていく。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "英数字が浮いて見えるわけ",
+   "body": "日本語の文字と、アルファベットは、生まれも育ちも違う。\n日本語の文字は、どの字も同じ大きさの正方形の箱に入っている。漢字も、ひらがなも、カタカナも、箱の真ん中に収まるように作られている。一方、アルファベットは、一本の線の上に乗るように作られている。この線をベースラインという。小文字の高さや、gやyのように線の下へはみ出す部分の長さは、書体ごとに違う。\nつまり、揃え方の考えがそもそも違う二つを、一行に並べているわけだ。正座の人と、椅子に座った人を、同じ写真に収めるのに少し似ている。そのままだと、頭の高さがばらばらになる。\nこれに加えて、日本語の書体に入っている英数字は、多くの場合、おまけに近い。日本語の文字に合わせて作られているので、英字だけを見ると、形が少し窮屈だったり、平凡だったりする。日本語と英数字を混ぜて組むことを、和欧混植という。プロは、この英数字を別の欧文の書体に差しかえて、きちんと迎え入れる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"150\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">和文：正方形の箱</text>\n<g stroke=\"#141414\" stroke-width=\"2\" fill=\"#FFFFFF\"><rect x=\"45\" y=\"80\" width=\"70\" height=\"70\"/><rect x=\"115\" y=\"80\" width=\"70\" height=\"70\"/><rect x=\"185\" y=\"80\" width=\"70\" height=\"70\"/></g>\n<g font-size=\"52\" text-anchor=\"middle\" fill=\"#141414\"><text x=\"80\" y=\"134\">和</text><text x=\"150\" y=\"134\">あ</text><text x=\"220\" y=\"134\">ア</text></g>\n<text x=\"150\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">どの字も同じ大きさの箱に</text>\n<text x=\"150\" y=\"214\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">収まり、中心で揃う</text>\n<line x1=\"300\" y1=\"30\" x2=\"300\" y2=\"226\" stroke=\"#C9C2B6\" stroke-width=\"2\"/>\n<text x=\"450\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">欧文：線の上に乗る</text>\n<g stroke-width=\"2\"><line x1=\"340\" y1=\"88\" x2=\"560\" y2=\"88\" stroke=\"#C9C2B6\"/><line x1=\"340\" y1=\"110\" x2=\"560\" y2=\"110\" stroke=\"#C9C2B6\"/><line x1=\"340\" y1=\"140\" x2=\"560\" y2=\"140\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"340\" y1=\"156\" x2=\"560\" y2=\"156\" stroke=\"#C9C2B6\"/></g>\n<text x=\"450\" y=\"140\" font-size=\"64\" text-anchor=\"middle\" fill=\"#141414\" font-family=\"Georgia,serif\">Agx</text>\n\n<text x=\"450\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">赤い線＝ベースライン</text>\n<text x=\"450\" y=\"214\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">小文字の高さは書体ごとに違う</text>\n<rect x=\"110\" y=\"248\" width=\"380\" height=\"50\" fill=\"#141414\"/>\n<text x=\"300\" y=\"280\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">揃え方が違う二つを、一行に混ぜる</text></svg>",
+    "cap": "和文は正方形の箱で揃い、欧文はベースラインの線に乗って揃う。"
+   }
+  },
+  {
+   "h": "混ぜるときの、三つの調整",
+   "body": "では、どうすればいいのか。手順は三つある。\n一つ目は、仲間を選ぶこと。第10講で、欧文ではセリフが明朝の仲間、サンセリフがゴシックの仲間だと話した。明朝の文にはセリフ体を、ゴシックの文にはサンセリフ体を合わせる。このとき、線の太さもそろえる。太いゴシックに細い英字を入れると、そこだけ色が薄く見えるからだ。\n二つ目は、大きさ。欧文の書体は、同じ文字サイズでも、日本語の横に置くと小さく見えることが多い。そのときは英数字だけを少し大きくする。三つ目は、高さ。大きくすると、英字が上に浮いて見えることがある。そうしたら、ベースラインを少しだけ下げる。どちらも決まった数字はない。書体の組み合わせごとに、目で見て決める。\nイラストレーターやインデザインには、合成フォントという仕組みがある。かな漢字はこの書体、英数字はこの書体、大きさは何パーセント、と一度決めて名前をつけておける。毎回手で直さずにすむので、よく使う組み合わせは作っておくといい。プレミアのテロップでも、文字を選んでその部分だけ書体や大きさを変えられる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><g font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\"><text x=\"105\" y=\"44\">①仲間を選ぶ</text><text x=\"300\" y=\"44\">②大きさ</text><text x=\"495\" y=\"44\">③高さの線</text></g>\n<g fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"><rect x=\"25\" y=\"64\" width=\"160\" height=\"200\"/><rect x=\"220\" y=\"64\" width=\"160\" height=\"200\"/><rect x=\"415\" y=\"64\" width=\"160\" height=\"200\"/></g>\n<g font-size=\"15\" fill=\"#555\" text-anchor=\"middle\"><text x=\"105\" y=\"96\">明朝 ＋ セリフ</text><text x=\"105\" y=\"168\">ゴシック ＋</text><text x=\"105\" y=\"188\">サンセリフ</text><text x=\"105\" y=\"252\">太さも合わせる</text></g>\n<text x=\"105\" y=\"136\" font-size=\"26\" text-anchor=\"middle\" fill=\"#141414\" font-family=\"Noto Serif JP,serif\">文字 <tspan font-family=\"Georgia,serif\">Aa</tspan></text>\n<text x=\"105\" y=\"220\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">文字 Aa</text>\n<line x1=\"235\" y1=\"140\" x2=\"365\" y2=\"140\" stroke=\"#C9C2B6\" stroke-width=\"2\"/>\n<rect x=\"240\" y=\"104\" width=\"34\" height=\"36\" fill=\"#141414\"/><rect x=\"282\" y=\"116\" width=\"24\" height=\"24\" fill=\"#555\"/><rect x=\"314\" y=\"110\" width=\"30\" height=\"30\" fill=\"#1F4FD8\"/>\n<text x=\"257\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">和</text><text x=\"294\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">小</text><text x=\"329\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1F4FD8\">直す</text>\n<text x=\"300\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">欧文が小さく見えたら</text><text x=\"300\" y=\"234\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">少しだけ大きく</text>\n<line x1=\"430\" y1=\"126\" x2=\"560\" y2=\"126\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"430\" y1=\"140\" x2=\"560\" y2=\"140\" stroke=\"#E8452C\" stroke-width=\"3\"/>\n<rect x=\"440\" y=\"100\" width=\"34\" height=\"34\" fill=\"#141414\"/><rect x=\"484\" y=\"96\" width=\"26\" height=\"30\" fill=\"#555\"/><rect x=\"520\" y=\"110\" width=\"26\" height=\"30\" fill=\"#1F4FD8\"/>\n<text x=\"495\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">浮く → 下げる</text>\n<text x=\"495\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">和文の箱の中で</text><text x=\"495\" y=\"234\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">落ち着く高さへ</text>\n<text x=\"300\" y=\"304\" font-size=\"17\" text-anchor=\"middle\" fill=\"#141414\">数字ではなく、最後は目で合わせる</text></svg>",
+    "cap": "書体の仲間と太さを合わせ、大きさと高さを少しずつ整えて、最後は目で決める。"
+   }
+  },
+  {
+   "h": "数字は、主役になる",
+   "body": "英数字の中でも、いちばん目立つのは数字だ。サムネイルの残り距離、スコア、値段。数字は、そこだけで意味が伝わる、強い文字だと思う。\nまず、全角の数字は使わない。全角の数字は日本語の箱に合わせて作られているので、横に間延びして見える。数字は半角で打ち、できれば欧文の書体を当てる。形が引き締まり、同じ大きさでもしっかり見えることが多い。\nもう一つ、数字には幅の違う二つの種類がある。どの数字も同じ幅の、等幅数字。そして、1は細く、0は太いというように、形に合わせて幅が変わるプロポーショナル数字だ。\n使い分けは単純だ。数字が縦に並ぶ表や、時間とともに変わるタイマーやカウントは、等幅数字にする。プロポーショナル数字のままだと、1から2に変わるたびに数字の幅が変わって、右端が左右にぷるぷる揺れる。逆に、見出しやサムネイルの大きな数字のように、一つだけ置く数字は、プロポーショナル数字のほうが字間が締まって美しい。書体によっては、この二つを設定で切りかえられる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"150\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">等幅数字</text><text x=\"450\" y=\"44\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">プロポーショナル数字</text><rect x=\"60\" y=\"70\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"78.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"96\" y=\"70\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"114.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"132\" y=\"70\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"150.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"168\" y=\"70\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"186.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"60\" y=\"140\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"78.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">2</text><rect x=\"96\" y=\"140\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"114.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">8</text><rect x=\"132\" y=\"140\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"150.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">0</text><rect x=\"168\" y=\"140\" width=\"36\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><text x=\"186.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">5</text><rect x=\"370\" y=\"70\" width=\"26\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"383.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"396\" y=\"70\" width=\"26\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"409.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"422\" y=\"70\" width=\"26\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"435.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"448\" y=\"70\" width=\"26\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"461.0\" y=\"108\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">1</text><rect x=\"370\" y=\"140\" width=\"34\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"387.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">2</text><rect x=\"404\" y=\"140\" width=\"34\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"421.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">8</text><rect x=\"438\" y=\"140\" width=\"34\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"455.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">0</text><rect x=\"472\" y=\"140\" width=\"34\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"489.0\" y=\"178\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">5</text><line x1=\"204\" y1=\"62\" x2=\"204\" y2=\"200\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"474\" y1=\"62\" x2=\"474\" y2=\"128\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"506\" y1=\"132\" x2=\"506\" y2=\"200\" stroke=\"#E8452C\" stroke-width=\"3\"/>\n<text x=\"150\" y=\"232\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">どの数字も同じ幅。</text><text x=\"150\" y=\"254\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">右端が動かない</text>\n<text x=\"450\" y=\"232\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">1は細く、幅がばらばら。</text><text x=\"450\" y=\"254\" font-size=\"16\" text-anchor=\"middle\" fill=\"#555\">右端が揺れる</text>\n<rect x=\"40\" y=\"276\" width=\"220\" height=\"40\" fill=\"#1F4FD8\"/><text x=\"150\" y=\"302\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">タイマー・表・スコア</text>\n<rect x=\"340\" y=\"276\" width=\"220\" height=\"40\" fill=\"#141414\"/><text x=\"450\" y=\"302\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">見出し・一つの大きな数字</text></svg>",
+    "cap": "等幅数字は右端が動かない。プロポーショナル数字は幅が変わり、変わる数字だと揺れる。"
+   }
+  },
+  {
+   "h": "Webでは、並べる順で混ぜる",
+   "body": "ここからはWebの話だ。Webには合成フォントのような細かい設定はない。代わりに、使う書体を順番に並べて書く。フォントファミリーという指定だ。\nブラウザは、書かれた順に書体を見ていく。そして、その書体に入っていない字があると、次の書体を探しに行く。ここが要だ。先に欧文の書体を書き、その次に日本語の書体を書く。すると、英字と数字は一番目の欧文の書体で表示される。欧文の書体には、ひらがなや漢字が入っていないので、そこだけ二番目の日本語の書体に回される。これで、和欧混植ができあがる。\n順番を逆にすると、どうなるか。日本語の書体には、おまけの英数字が入っている。だから、英数字も一番目の日本語の書体で表示され、後ろの欧文の書体には出番が回ってこない。順番ひとつで、結果がまるで変わるわけだ。\nついでに一つ。日本語の書体の多くは、かなや約物の幅を詰めるための情報を中に持っている。Webでも、パルトという設定でこれを使える。前の講で話した、見出しのカナまわりの空きを詰める作業を、ある程度まかせられる。本文はベタ組みのままにして、見出しにだけ使うのが安全だと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"40\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">ブラウザは、書いた順に字を探す</text>\n<rect x=\"24\" y=\"64\" width=\"174\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"111\" y=\"101\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">Golf 150 ヤード</text>\n<polygon points=\"200,94 222,84 222,104\" fill=\"#141414\" transform=\"rotate(180 211 94)\"/>\n<rect x=\"232\" y=\"64\" width=\"160\" height=\"60\" fill=\"#E8452C\"/><text x=\"312\" y=\"92\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">1番目：欧文</text><text x=\"312\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#FFFFFF\">英字と数字を担当</text>\n<polygon points=\"402,94 424,84 424,104\" fill=\"#141414\" transform=\"rotate(180 413 94)\"/>\n<rect x=\"434\" y=\"64\" width=\"140\" height=\"60\" fill=\"#141414\"/><text x=\"504\" y=\"92\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">2番目：和文</text><text x=\"504\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#FFFFFF\">残りのかな漢字</text>\n<text x=\"300\" y=\"160\" font-size=\"17\" text-anchor=\"middle\" fill=\"#141414\">→ 英数字は欧文の形、かな漢字は和文の形になる</text>\n<line x1=\"40\" y1=\"186\" x2=\"560\" y2=\"186\" stroke=\"#C9C2B6\" stroke-width=\"2\"/>\n<text x=\"300\" y=\"222\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#555\">逆の順だと</text>\n<rect x=\"100\" y=\"240\" width=\"160\" height=\"50\" fill=\"#141414\"/><text x=\"180\" y=\"271\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">1番目：和文</text>\n<polygon points=\"270,265 292,255 292,275\" fill=\"#555\" transform=\"rotate(180 281 265)\"/>\n<rect x=\"302\" y=\"240\" width=\"200\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"402\" y=\"271\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">欧文の出番が来ない</text>\n<text x=\"300\" y=\"318\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">和文フォントの中のおまけの英数字が使われる</text></svg>",
+    "cap": "欧文の書体を先に書けば英数字は欧文で、残りのかな漢字は和文の書体で表示される。"
+   }
+  },
+  {
+   "h": "Webフォントは、重さで選ぶ",
+   "body": "Webフォントとは、ページを開いたときに、書体のデータをインターネットから読み込んで表示する仕組みだ。どの端末でも同じ書体で見せられる。ただし、日本語では重さが問題になる。\n欧文の書体は、数百字あれば足りる。日本語は違う。常用漢字だけで2,136字。JISの第1水準と第2水準を合わせると、漢字だけで6,355字ある。データはけた違いに大きく、そのまま読み込むと、ページが表示されるまで待たされる。\nそこで、グーグルフォンツは、日本語の書体を細かい束に分けて届けている。何百万ものページで字の使われ方を調べ、よく使う最初の3,000字を、20の束に分けた。ページは、使っている字が入った束だけを読み込む。全部を送るより、データ量はおよそ8割少なくなったという。このページの本文のノトサンズも、この仕組みで届いている。\n選び方の目安は三つある。まず、端末にもともと入っている書体で足りるなら、それが一番軽い。次に、使う太さを、本当に要る数にしぼる。太さごとに別のデータを読み込むからだ。最後に、読み込みを待つあいだ、文字が消えたままにならない設定にしておく。見た目のこだわりより、まず読めること。Webフォントは、その順番で選ぶ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"38\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">和文フォントは、字の数がけた違い</text>\n<g font-size=\"15\" fill=\"#141414\"><text x=\"40\" y=\"80\">欧文</text><text x=\"40\" y=\"120\">常用漢字</text><text x=\"40\" y=\"160\">JIS第1第2水準</text></g>\n<rect x=\"170\" y=\"66\" width=\"18\" height=\"20\" fill=\"#E8452C\"/><text x=\"198\" y=\"82\" font-size=\"14\" fill=\"#555\">数百字</text>\n<rect x=\"170\" y=\"106\" width=\"126\" height=\"20\" fill=\"#E8452C\"/><text x=\"306\" y=\"122\" font-size=\"14\" fill=\"#555\">漢字2,136字</text>\n<rect x=\"170\" y=\"146\" width=\"300\" height=\"20\" fill=\"#E8452C\"/><text x=\"480\" y=\"162\" font-size=\"14\" fill=\"#555\">漢字6,355字</text>\n<line x1=\"40\" y1=\"188\" x2=\"560\" y2=\"188\" stroke=\"#C9C2B6\" stroke-width=\"2\"/>\n<text x=\"300\" y=\"218\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#141414\">よく使う字から束に分け、要る束だけ届ける</text>\n<g stroke=\"#141414\" stroke-width=\"2\"><rect x=\"60\" y=\"236\" width=\"40\" height=\"40\" fill=\"#E8452C\"/><rect x=\"108\" y=\"236\" width=\"40\" height=\"40\" fill=\"#E8452C\"/><rect x=\"156\" y=\"236\" width=\"40\" height=\"40\" fill=\"#E8452C\"/><rect x=\"204\" y=\"236\" width=\"40\" height=\"40\" fill=\"#FFFFFF\"/><rect x=\"252\" y=\"236\" width=\"40\" height=\"40\" fill=\"#FFFFFF\"/><rect x=\"300\" y=\"236\" width=\"40\" height=\"40\" fill=\"#E8452C\"/><rect x=\"348\" y=\"236\" width=\"40\" height=\"40\" fill=\"#FFFFFF\"/><rect x=\"396\" y=\"236\" width=\"40\" height=\"40\" fill=\"#FFFFFF\"/><rect x=\"444\" y=\"236\" width=\"40\" height=\"40\" fill=\"#FFFFFF\"/><rect x=\"492\" y=\"236\" width=\"40\" height=\"40\" fill=\"#FFFFFF\"/></g><text x=\"300\" y=\"306\" font-size=\"15\" text-anchor=\"middle\" fill=\"#555\">赤＝このページで使う字が入った束だけ読み込む</text></svg>",
+    "cap": "和文は字の数がけた違いに多い。よく使う字から束に分け、要る束だけを読み込む。"
+   }
+  }
+ ],
+ "keys": [
+  "和文は箱で、欧文は線で揃う。英数字は欧文の書体に差しかえ、仲間・太さ・大きさ・高さを目で合わせる",
+  "数字は半角で欧文の書体に。表やタイマーなど変わる数字は等幅、一つだけの大きな数字はプロポーショナル",
+  "Webでは欧文の書体を先、和文を後に書く。和文のWebフォントは重いので、太さは要る数にしぼる"
+ ],
+ "practice": {
+  "title": "数字のテロップを三通り",
+  "body": "最近の動画から、数字の入ったテロップかサムネイルを一つ選ぶ。たとえば「残り150ヤード」。これを三通り作る。一つ目は日本語の書体のまま。二つ目は数字だけを欧文の書体に変える。三つ目は、さらに数字の大きさを少し上げ、浮いて見えたら高さを下げる。スマホの大きさで三つを並べ、どれが一番自然に、強く読めるかを確かめる。選んだ書体の組み合わせと大きさは、決めごと表に書いておく。"
+ },
+ "books": [
+  {
+   "title": "欧文書体 基礎知識と使い方",
+   "who": "小林章",
+   "why": "欧文書体の選び方と使い方を書体デザイナーが解説。和文に合わせる英字を選ぶ目が育つ"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ベースライン",
+   "d": "アルファベットが乗っている、見えない基準の線。小文字のgやyは、この線の下へはみ出す。日本語の書体にはこの考えがなく、箱の中心で揃える。"
+  },
+  {
+   "w": "和欧混植",
+   "d": "日本語の文字と、英字や数字を一つの文の中に混ぜて組むこと。英数字に別の欧文の書体を当て、大きさや高さを日本語に合わせて整えるのが基本。"
+  },
+  {
+   "w": "合成フォント",
+   "d": "イラストレーターやインデザインの機能。かな、漢字、英数字などに別々の書体と大きさ、高さを割り当て、一つの書体として名前をつけて使える。"
+  },
+  {
+   "w": "等幅数字",
+   "d": "0から9まで、どの数字も同じ幅で作られた数字。表で桁が縦に揃い、タイマーのように変わる数字でも位置が揺れない。"
+  },
+  {
+   "w": "パルト",
+   "d": "日本語の書体に入っている、文字ごとの幅を詰めた形を使う設定。Webではフォントの機能の指定で使える。かなや約物の空きが詰まり、見出しが締まる。"
+  }
+ ],
+ "audio": {
+  "src": "025.mp3",
+  "dur": 525.7,
+  "engine": "gemini:Kore",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 43.72,
+    "title": "おさらい"
+   },
+   {
+    "t": 70.32,
+    "title": "英数字が浮いて見えるわけ"
+   },
+   {
+    "t": 136.76,
+    "title": "混ぜるときの、三つの調整"
+   },
+   {
+    "t": 212.24,
+    "title": "数字は、主役になる"
+   },
+   {
+    "t": 290.88,
+    "title": "Webでは、並べる順で混ぜる"
+   },
+   {
+    "t": 367.53,
+    "title": "Webフォントは、重さで選ぶ"
+   },
+   {
+    "t": 456.57,
+    "title": "今日の要点"
+   },
+   {
+    "t": 483.61,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
