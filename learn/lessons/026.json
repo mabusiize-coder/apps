@@ -1,0 +1,160 @@
+{
+ "no": 26,
+ "book": "video",
+ "n": 13,
+ "part": "第3部 撮影",
+ "date": "2026-12-13",
+ "title": "カメラワークの意味",
+ "kicker": "動かす前に、動かす理由を一つ",
+ "lead": "前回は、レンズを選ぶことは、見る人をどこに立たせるかを決めることだという話をした。今日は、その立ち位置を動かす話をしたい。カメラワークだ。カメラは、首を振ることも、前に出ることも、横に歩くことも、人の手で揺れることもできる。どれも楽しい。だからつい、意味もなく動かしてしまう。でも、カメラの動きは、見る人の目と気持ちを勝手に連れていく。連れていく先があるときだけ、動かせばいいと思う。",
+ "review": [
+  {
+   "q": "望遠で遠くから撮ると背景が迫って重なって見える。この圧縮の正体は何だったか。",
+   "a": "レンズではなく、カメラと被写体の距離。離れて撮るほど、手前と奥の大きさの差が小さくなる。"
+  },
+  {
+   "q": "撮れ高を三段に分けておくのはなぜか。時間が足りないときは、どこから削るのだったか。",
+   "a": "現場で迷わず削るため。必ず撮る、できれば撮る、余裕があれば撮るに分け、下の段から削る。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "四つの動きと、その気持ち",
+   "body": "まず、言葉をそろえておこう。カメラの位置はそのままで、首を横に振るのがパン。縦に振るのがティルト。カメラそのものが前や後ろに進むのがドリー。横に並んで進むのがトラック。そして、三脚を外して人が持つのが手持ちだ。\nそれぞれに、似合う気持ちがある。パンとティルトは、その場に立ったまま見回す目だ。何かを探す、追いかける、見上げる。ドリーで前に出ると、相手に近づく。気持ちが高まる、大事なことに気づく。後ろに下がると、離れていく。孤独や、結末の余韻になる。トラックは、一緒に歩く感じ。手持ちは、その場にいる誰かの目になる。\nここで一つ、前回の話とつながる。ズームとドリーは、どちらも主役が大きくなるが、別のものだ。ズームは切り取る広さを変えるだけで、立ち位置は変わらない。ドリーは本当に近づくので、手前と奥の見え方が変わる。近づいた気持ちを出したいなら、足で近づくほうが正直だと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">首を振るか、体ごと動くか</text><g><rect x=\"40\" y=\"60\" width=\"250\" height=\"120\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"150\" y=\"115\" width=\"30\" height=\"22\" fill=\"#1F4FD8\"/><polygon points=\"180,120 192,113 192,139 180,132\" fill=\"#1F4FD8\"/><path d=\"M120 105 A 50 50 0 0 1 210 105\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"210,105 198,98 214,92\" fill=\"#141414\"/><text x=\"165\" y=\"165\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">パン・ティルト</text></g><g><rect x=\"310\" y=\"60\" width=\"250\" height=\"120\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"345\" y=\"110\" width=\"30\" height=\"22\" fill=\"#1F4FD8\"/><polygon points=\"375,115 387,108 387,134 375,127\" fill=\"#1F4FD8\"/><line x1=\"395\" y1=\"121\" x2=\"470\" y2=\"121\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"482,121 468,113 468,129\" fill=\"#141414\"/><circle cx=\"515\" cy=\"121\" r=\"14\" fill=\"#141414\"/><text x=\"435\" y=\"165\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ドリー・トラック</text></g><text x=\"165\" y=\"212\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">その場で見回す目</text><text x=\"165\" y=\"236\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">探す・追う・見上げる</text><text x=\"435\" y=\"212\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">近づく・離れる・並ぶ</text><text x=\"435\" y=\"236\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">高まる・余韻・同行</text><rect x=\"40\" y=\"262\" width=\"520\" height=\"50\" fill=\"#1F4FD8\"/><text x=\"300\" y=\"293\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ズームは立ち位置が変わらない。ドリーは本当に近づく</text></svg>",
+    "cap": "パンとティルトは見回す目。ドリーとトラックは体ごと動く"
+   }
+  },
+  {
+   "h": "固定は、いちばん強い",
+   "body": "カメラワークの講なのに、最初に言いたいのは、動かさないことの強さだ。\n画面が止まっていると、見る人は、画面の中で動くものに目を向ける。人の表情、手の震え、転がるボール。動きのすべてが、被写体のものになる。逆にカメラが動いていると、目の半分はカメラの動きに取られる。料理の写真を撮るときに、お皿を揺らさないのと同じだ。\nゴルフの動画で言えば、スイングは三脚で固定して撮るのが基本になる。体の軸、クラブの通り道、フィニッシュの形。見る人が確かめたいのは、そこだからだ。パットの結果を待つ顔も、固定がいい。何も動かない画面に、表情だけが動く。これがいちばん緊張する。\n素人は、画が退屈に見えるのが怖くて、カメラを動かす。プロは、中身が動いているなら、カメラを止める。動かすのは、止めていては伝わらないものがあるときだ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目は、いちばん動くものへ行く</text><rect x=\"40\" y=\"62\" width=\"240\" height=\"160\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"125\" r=\"26\" fill=\"#1F4FD8\"/><rect x=\"134\" y=\"155\" width=\"52\" height=\"60\" fill=\"#1F4FD8\"/><path d=\"M110 112 Q 102 125 110 138\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><path d=\"M210 112 Q 218 125 210 138\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"320\" y=\"62\" width=\"240\" height=\"160\" fill=\"#FFFFFF\" stroke=\"#C9C2B6\" stroke-width=\"3\" transform=\"rotate(-4 440 142)\"/><rect x=\"312\" y=\"70\" width=\"240\" height=\"160\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\" transform=\"rotate(3 432 150)\"/><circle cx=\"440\" cy=\"128\" r=\"26\" fill=\"#C9C2B6\"/><rect x=\"414\" y=\"158\" width=\"52\" height=\"60\" fill=\"#C9C2B6\"/><text x=\"160\" y=\"258\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">固定</text><text x=\"160\" y=\"284\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">表情だけが動く</text><text x=\"440\" y=\"258\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">理由なく動かす</text><text x=\"440\" y=\"284\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">目が枠の動きに取られる</text></svg>",
+    "cap": "止まった画面では、被写体の小さな動きがいちばん目立つ"
+   }
+  },
+  {
+   "h": "動かす理由は、三つある",
+   "body": "では、どんなときに動かせばいいのか。理由は、だいたい三つにまとまると思う。\n一つ目は、追うため。歩く人、走るカート、飛んでいく球。被写体が動くから、カメラがついていく。これがいちばん自然な理由だ。\n二つ目は、見せるため。最初は見えていないものを、動きで明かす。グリーンに向かってティルトアップすると、ピンの位置と、その手前の池が見えてくる。動きの終わりに、答えが待っている。\n三つ目は、気持ちのため。出演者が大事なことを言うとき、ゆっくり前に出る。見る人も、自然に身を乗り出す。\nこの三つのどれにも当てはまらない動きは、たいてい飾りだ。映画の現場では、理由のある動きを、動機のあるカメラワークと呼ぶ。ディレクターは撮る前に、カメラマンに理由を一言で伝えるといい。「ここはピンを見せたいから、下から上へ」。それだけで、動きの速さも、止める場所も決まる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">理由が言えない動きは、飾り</text><rect x=\"40\" y=\"64\" width=\"160\" height=\"170\" fill=\"#1F4FD8\"/><rect x=\"220\" y=\"64\" width=\"160\" height=\"170\" fill=\"#1F4FD8\"/><rect x=\"400\" y=\"64\" width=\"160\" height=\"170\" fill=\"#1F4FD8\"/><text x=\"120\" y=\"112\" font-size=\"26\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">追う</text><text x=\"300\" y=\"112\" font-size=\"26\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">見せる</text><text x=\"480\" y=\"112\" font-size=\"26\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">気持ち</text><text x=\"120\" y=\"160\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\">被写体が動く</text><text x=\"120\" y=\"186\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\">カートや球</text><text x=\"300\" y=\"160\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\">隠れたものを</text><text x=\"300\" y=\"186\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\">ピンと池</text><text x=\"480\" y=\"160\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\">大事な一言で</text><text x=\"480\" y=\"186\" font-size=\"15\" fill=\"#FFFFFF\" text-anchor=\"middle\">ゆっくり寄る</text><rect x=\"40\" y=\"256\" width=\"520\" height=\"54\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"289\" font-size=\"16\" fill=\"#141414\" text-anchor=\"middle\">伝え方の例：ピンを見せたいから、下から上へ</text></svg>",
+    "cap": "追う、見せる、気持ち。三つのどれかが言えるときだけ動かす"
+   }
+  },
+  {
+   "h": "始まりと終わりで止める",
+   "body": "動かすと決めたら、次に大事なのは、動きの前後だ。\n動きは、止まった画から始めて、止まった画で終わる。録画を回したら、まず数秒そのまま待つ。それから、ゆっくり動き出し、ゆっくり速度を落として、止まる。止まったら、また数秒待ってから録画を止める。\nなぜか。編集で使えるからだ。止まった画どうしは、きれいにつながる。動きの途中で切ると、次のカットにつながらず、目が引っかかる。前後に止まりがあれば、編集者は動きを丸ごと使うことも、止まった部分だけ使うこともできる。外注の編集者に素材を渡すなら、これは小さな親切ではなく、仕事の質そのものになる。\n速さにも目安がある。カメラのメーカーのRED社は、一秒に二十四コマ、シャッター角百八十度で撮るなら、画面の幅を横切るのに七秒以上かけるパンをすすめている。これより速いと、画面がカクカクと震えて見えやすい。迷ったら、思っているより、ずっとゆっくり。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">止まる、動く、止まる</text><line x1=\"50\" y1=\"230\" x2=\"550\" y2=\"230\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"60\" y=\"256\" font-size=\"14\" fill=\"#555\">時間</text><path d=\"M50 210 L150 210 C 210 210 220 100 300 100 C 380 100 390 210 450 210 L550 210\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><text x=\"70\" y=\"84\" font-size=\"14\" fill=\"#555\">動きの速さ</text><rect x=\"50\" y=\"268\" width=\"100\" height=\"40\" fill=\"#141414\"/><text x=\"100\" y=\"294\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">数秒待つ</text><rect x=\"160\" y=\"268\" width=\"280\" height=\"40\" fill=\"#1F4FD8\"/><text x=\"300\" y=\"294\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ゆっくり出て、ゆっくり止まる</text><rect x=\"450\" y=\"268\" width=\"100\" height=\"40\" fill=\"#141414\"/><text x=\"500\" y=\"294\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">数秒待つ</text><text x=\"530\" y=\"84\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"end\">パンは画面の幅に7秒以上</text></svg>",
+    "cap": "前後の止まりがあれば、編集で動きを丸ごとでも一部でも使える"
+   }
+  },
+  {
+   "h": "手持ちとジンバル、どちらの目か",
+   "body": "最後に、手持ちの話をしよう。三脚を外すと、画面に人の気配が入る。小さな揺れは、そこに撮っている誰かがいるという合図だ。だから手持ちは、ドキュメンタリーやバラエティの、その場の空気によく合う。出演者が騒いでいる輪の中に、カメラも一緒にいる感じが出る。\n一方、ジンバルという、揺れを打ち消す道具もある。これを使うと、手持ちでもすべるように動ける。人の気配は消え、なめらかで、少しよそ行きの画になる。コースの景色を見せるオープニングには、こちらが似合う。\nどちらが上ということはない。問いは一つ、この場面を、誰の目で見せたいか。輪の中にいる仲間の目なら手持ち。少し上から見守る語り手の目ならジンバルや三脚。一本の動画の中で、場面ごとに目を決めておくと、画に筋が通る。\nそして、どの目を選んでも、水平だけは守る。第11講で話したとおりだ。揺れは味になるが、傾きは、ただの失敗に見える。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">誰の目で見せるか</text><rect x=\"40\" y=\"62\" width=\"250\" height=\"200\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"310\" y=\"62\" width=\"250\" height=\"200\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><polyline points=\"70,160 95,150 120,166 145,152 170,164 195,149 220,163 260,154\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><path d=\"M340 165 C 400 150 470 150 530 158\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><text x=\"165\" y=\"100\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">手持ち</text><text x=\"435\" y=\"100\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ジンバル・三脚</text><text x=\"165\" y=\"220\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">輪の中の仲間</text><text x=\"165\" y=\"244\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">騒ぐ場面に</text><text x=\"435\" y=\"220\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">見守る語り手</text><text x=\"435\" y=\"244\" font-size=\"15\" fill=\"#555\" text-anchor=\"middle\">景色や冒頭に</text><rect x=\"40\" y=\"280\" width=\"520\" height=\"40\" fill=\"#F4C744\"/><text x=\"300\" y=\"306\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">揺れは味。傾きは失敗。水平は守る</text></svg>",
+    "cap": "手持ちは仲間の目、ジンバルや三脚は見守る語り手の目"
+   }
+  },
+  {
+   "h": "一本の中で、動きを配る",
+   "body": "ここまでは一つのカットの話だった。最後に、ディレクターの目で、一本の動画全体を見てみよう。\n動きは、塩のようなものだと思う。どの料理にも少しずつ入れると、全部が同じ味になる。効かせたいところに、効かせたいだけ入れる。\nたとえば、ゴルフの対決企画を一本作るとする。冒頭はジンバルで、コースの景色をすべるように見せる。これから何かが始まる、という期待の画だ。対決の最中は、三脚で固定が中心。スイングと表情を、まっすぐ見せる。外したあとの騒ぎは、手持ちで輪の中に入る。そして最後のパット。カップに入るかどうかの数秒は、固定でじっと待つ。結果が出た瞬間に、初めて少し寄る。\nこうして並べると、動きの少ない時間があるからこそ、最後の小さな寄りが効くのが分かる。香盤表を作るときに、場面ごとのカメラの目を一言ずつ書き添えておくといい。現場で迷う時間が、ぐっと減る。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">動きは、効かせたいところだけ</text><rect x=\"40\" y=\"90\" width=\"110\" height=\"70\" fill=\"#1F4FD8\"/><rect x=\"150\" y=\"90\" width=\"190\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"340\" y=\"90\" width=\"90\" height=\"70\" fill=\"#C9C2B6\"/><rect x=\"430\" y=\"90\" width=\"130\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"520\" y=\"90\" width=\"40\" height=\"70\" fill=\"#F4C744\"/><text x=\"95\" y=\"132\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">冒頭</text><text x=\"245\" y=\"132\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">対決</text><text x=\"385\" y=\"132\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">騒ぎ</text><text x=\"475\" y=\"132\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">パット</text><text x=\"95\" y=\"196\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">ジンバル</text><text x=\"245\" y=\"196\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">三脚で固定</text><text x=\"385\" y=\"196\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">手持ち</text><text x=\"475\" y=\"196\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">固定で待つ</text><text x=\"540\" y=\"230\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">決まって、寄る</text><line x1=\"540\" y1=\"164\" x2=\"540\" y2=\"212\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"40\" y1=\"260\" x2=\"560\" y2=\"260\" stroke=\"#141414\" stroke-width=\"2\"/><polygon points=\"560,260 548,254 548,266\" fill=\"#141414\"/><text x=\"40\" y=\"290\" font-size=\"15\" fill=\"#555\">始まり</text><text x=\"560\" y=\"290\" font-size=\"15\" fill=\"#555\" text-anchor=\"end\">終わり</text></svg>",
+    "cap": "止まる時間が長いほど、最後の小さな寄りが効く"
+   }
+  }
+ ],
+ "keys": [
+  "カメラの動きは見る人の目と気持ちを連れていく。中身が動いているなら、カメラは止める",
+  "動かす理由は、追う、見せる、気持ちの三つ。撮る前に理由を一言でカメラマンに伝える",
+  "動きは止まった画で始めて止まった画で終える。前後で数秒待ち、パンは画面の幅に7秒以上"
+ ],
+ "practice": {
+  "title": "四つの動きを撮り比べる",
+  "body": "スマホで、机の上のボールか小物を一つ撮る。固定、横へのパン、ゆっくり寄るドリー、手持ちで回り込む、の四本を、各十五秒ほど。動く三本は、最初と最後に数秒止める。パンは、画面の幅を七秒かけて横切る速さを数えながら。Premiereに並べ、それぞれの動きの理由を一言で書く。最後に、止まった部分どうしをつないで、きれいにつながるか確かめる。"
+ },
+ "books": [
+  {
+   "title": "Film Directing Shot by Shot",
+   "who": "スティーブン・D・キャッツ",
+   "why": "絵コンテから、カメラをどこに置き、どう動かすかを場面ごとに組み立てる定番の教科書"
+  },
+  {
+   "title": "Grammar of the Shot",
+   "who": "クリストファー・J・ボーエン",
+   "why": "パンやドリーなどの基本の動きと、その前後の止まりの作法を、図で短く押さえられる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ティルト",
+   "d": "カメラの位置はそのままで、上下に首を振る動き。見上げる、見下ろす、上にあるものを明かすときに使う。"
+  },
+  {
+   "w": "ドリー",
+   "d": "カメラそのものを前後に動かすこと。もとは台車の名前。ズームとちがい、近づくと手前と奥の見え方も変わる。"
+  },
+  {
+   "w": "動機のあるカメラワーク",
+   "d": "被写体の動きや、見せたいもの、気持ちの変化など、はっきりした理由から生まれるカメラの動き。理由のない動きは飾りに見える。"
+  },
+  {
+   "w": "ジンバル",
+   "d": "モーターで揺れを打ち消し、カメラを水平に保つ道具。手持ちでもすべるようになめらかに動ける。"
+  },
+  {
+   "w": "シャッター角",
+   "d": "1コマの時間のうち、シャッターが開いている割合を角度で表したもの。180度なら半分で、24コマなら48分の1秒になる。"
+  }
+ ],
+ "audio": {
+  "src": "026.mp3",
+  "dur": 511.6,
+  "engine": "gemini:Charon",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 36.08,
+    "title": "おさらい"
+   },
+   {
+    "t": 68.28,
+    "title": "四つの動きと、その気持ち"
+   },
+   {
+    "t": 128.28,
+    "title": "固定は、いちばん強い"
+   },
+   {
+    "t": 192.72,
+    "title": "動かす理由は、三つある"
+   },
+   {
+    "t": 263.76,
+    "title": "始まりと終わりで止める"
+   },
+   {
+    "t": 323.73,
+    "title": "手持ちとジンバル、どちらの目か"
+   },
+   {
+    "t": 383.21,
+    "title": "一本の中で、動きを配る"
+   },
+   {
+    "t": 446.85,
+    "title": "今日の要点"
+   },
+   {
+    "t": 473.17,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
