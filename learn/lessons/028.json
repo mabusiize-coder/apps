@@ -1,0 +1,144 @@
+{
+ "no": 28,
+ "book": "video",
+ "n": 14,
+ "part": "第3部 撮影",
+ "date": "2026-12-15",
+ "title": "光を読む",
+ "kicker": "明るさより先に、向きと硬さを見る",
+ "lead": "前回は、カメラを動かす理由の話をした。今日は、カメラの前にあるものの話をしたい。光だ。映像は、光を記録する仕事だと言っていい。同じ人を、同じレンズ、同じ構図で撮っても、光が変われば、まるで別の画になる。素人は、明るいかどうかだけを見る。プロは、光がどこから来て、どんな硬さで、顔にどんな影を作っているかを見る。今日は、その見方を三つに分けて話そうと思う。向き、硬さ、そして三点照明だ。",
+ "review": [
+  {
+   "q": "カメラを動かすとき、動きの前と後ろはどうするのだったか。",
+   "a": "止まった画で始めて、止まった画で終える。前後で数秒待っておくと、編集できれいにつながる。"
+  },
+  {
+   "q": "ロケの現場で、天気と光はどれくらいの間隔で確かめるのだったか。",
+   "a": "朝の予報だけで安心せず、雨雲と光の変わり方を一時間に一度は見る。大事な場面は明るいうちに撮れるよう逆算する。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "光の向きは、四つで考える",
+   "body": "まず、光の向きから。カメラから見て、光がどこから来ているか。大きく四つに分けて考えると分かりやすい。\n一つ目は順光。カメラの側から、被写体の正面に当たる光だ。顔は明るく、色もきれいに出る。そのかわり影ができにくく、顔が平らに見える。説明や記録には向いているが、印象には残りにくい。\n二つ目はサイド光。真横や斜め横から当たる光だ。顔の半分が明るく、半分が暗くなる。鼻や頬の形が浮かび上がり、立体感と、少しドラマが生まれる。\n三つ目は逆光。被写体のうしろから来る光だ。髪や肩の輪郭が光り、人が背景から切り離されて見える。そのままだと顔は暗く沈むので、顔を明るくするひと工夫がいる。\n四つ目はトップ光。真上からの光だ。夏の正午の太陽がこれで、目のくぼみが暗くなり、人が疲れて見える。\n現場に立ったら、まず太陽がどこにあるかを見る。これだけで、どこにカメラを置くべきかが半分決まると思う。下見のときに、撮る時刻に太陽がどちらに来るかを、スマホのコンパスで確かめておくと安心だ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"34\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">光の来る向きで、顔はこう変わる</text><rect x=\"30\" y=\"56\" width=\"120\" height=\"230\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"150\" r=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"210\" r=\"11\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"90\" y=\"252\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">順光</text><text x=\"90\" y=\"274\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">前から</text><text x=\"90\" y=\"312\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">平ら・明るい</text><rect x=\"170\" y=\"56\" width=\"120\" height=\"230\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"150\" r=\"26\" fill=\"#555\" stroke=\"#141414\" stroke-width=\"2\"/><path d=\"M230 124 A26 26 0 0 0 230 176 Z\" fill=\"#FFFFFF\"/><circle cx=\"230\" cy=\"150\" r=\"26\" fill=\"none\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"186\" cy=\"150\" r=\"11\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"230\" y=\"252\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">サイド光</text><text x=\"230\" y=\"274\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">横から</text><text x=\"230\" y=\"312\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">立体・ドラマ</text><rect x=\"310\" y=\"56\" width=\"120\" height=\"230\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"370\" cy=\"150\" r=\"26\" fill=\"#555\" stroke=\"#F4C744\" stroke-width=\"5\"/><circle cx=\"400\" cy=\"112\" r=\"11\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"370\" y=\"252\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">逆光</text><text x=\"370\" y=\"274\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">うしろから</text><text x=\"370\" y=\"312\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">輪郭が光る</text><rect x=\"450\" y=\"56\" width=\"120\" height=\"230\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"510\" cy=\"150\" r=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"488\" y=\"140\" width=\"44\" height=\"12\" fill=\"#555\"/><circle cx=\"510\" cy=\"96\" r=\"11\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"510\" y=\"252\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">トップ光</text><text x=\"510\" y=\"274\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">真上から</text><text x=\"510\" y=\"312\" font-size=\"15\" fill=\"#141414\" text-anchor=\"middle\">目元が暗い</text></svg>",
+    "cap": "同じ顔でも、光の向きで平らにも、立体にも、疲れても見える"
+   }
+  },
+  {
+   "h": "硬い光と、柔らかい光",
+   "body": "次は、光の硬さだ。影のふちを見てほしい。ふちがくっきり線になっていれば硬い光。ぼんやりと、なだらかに暗くなっていれば柔らかい光だ。\n硬さを決めるのは、光源の見かけの大きさだ。被写体から見て、光の出口が小さいほど硬く、大きいほど柔らかい。だから、同じライトでも、近づければ柔らかくなり、遠ざければ硬くなる。\n太陽は、とても大きい。でも、とても遠いので、空の上ではほんの小さな点に見える。だから晴れた日の直射は、いちばん硬い光の一つだ。ところが曇ると、空いっぱいの雲が光源になる。巨大な布を通した光のようなもので、影はほとんど消える。\n室内なら、窓がいちばん手軽な柔らかい光だ。直射日光が入らない窓や、薄いカーテン越しの光は、それだけで大きな柔らかい光源になる。窓に近づくほど、光はさらに柔らかくなる。\n柔らかい光は、肌のでこぼこを目立たせず、人をやさしく見せる。硬い光は、形と質感をはっきりさせ、強さや緊張を出す。どちらが正しいということはない。出演者をきれいに見せたいのか、汗をかいた勝負の顔を見せたいのか。そこで選ぶ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"34\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">光の硬さは、光源の見かけの大きさで決まる</text><rect x=\"30\" y=\"56\" width=\"260\" height=\"220\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"90\" r=\"8\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"76\" y1=\"96\" x2=\"150\" y2=\"170\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"185\" r=\"22\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><polygon points=\"176,200 262,250 230,258 152,206\" fill=\"#141414\"/><text x=\"160\" y=\"300\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">小さく遠い＝硬い</text><text x=\"160\" y=\"324\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">影のふちがくっきり</text><rect x=\"310\" y=\"56\" width=\"260\" height=\"220\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"330\" y=\"76\" width=\"22\" height=\"120\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><circle cx=\"440\" cy=\"185\" r=\"22\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><polygon points=\"455,200 545,250 515,258 432,206\" fill=\"#C9C2B6\"/><polygon points=\"461,202 535,248 505,256 438,208\" fill=\"#555\"/><polygon points=\"467,204 525,246 495,254 444,210\" fill=\"#141414\"/><text x=\"440\" y=\"300\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">大きく近い＝柔らかい</text><text x=\"440\" y=\"324\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">影がなだらかに消える</text></svg>",
+    "cap": "小さく遠い光は影がくっきり、大きく近い光は影がなだらかになる"
+   }
+  },
+  {
+   "h": "三点照明という型",
+   "body": "室内でライトを組むときの、いちばん基本の型が三点照明だ。名前のとおり、三つの光を使う。\n一つ目はキーライト。主役の光で、いちばん明るい。カメラの横に置き、被写体から見て斜め四十五度くらいから当てるのが出発点になる。さっきのサイド光と順光の間くらいだ。\n二つ目はフィルライト。キーの反対側から、弱く当てる。キーが作った影を、少しだけ埋める役目だ。ライトでなくても、白い板や白い壁で光を返すだけで足りることも多い。\n三つ目はバックライト。被写体のうしろの高いところから、頭や肩に当てる。輪郭が光って、人が背景から浮かび上がる。\nここで大事なのが、キーとフィルの明るさの比だ。二対一くらいなら、影が浅く、明るい画になる。トーク番組やバラエティの、にぎやかな感じだ。八対一くらいまで差をつけると、顔の半分が沈み、重たいドラマの画になる。比を決めることは、場面の気持ちを決めることだと思う。\nもう一つ。光は、距離が二倍になると、明るさが四分の一に落ちる。明るさを少し変えたいときは、ライトを少し動かすだけで足りる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"34\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">三点照明を、真上から見る</text><circle cx=\"300\" cy=\"140\" r=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"145\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">人</text><rect x=\"282\" y=\"268\" width=\"36\" height=\"26\" fill=\"#1F4FD8\"/><polygon points=\"290,268 310,268 316,254 284,254\" fill=\"#1F4FD8\"/><text x=\"300\" y=\"318\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">カメラ</text><line x1=\"160\" y1=\"220\" x2=\"278\" y2=\"155\" stroke=\"#141414\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"440\" y1=\"220\" x2=\"322\" y2=\"155\" stroke=\"#141414\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"420\" y1=\"72\" x2=\"320\" y2=\"125\" stroke=\"#141414\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><rect x=\"134\" y=\"212\" width=\"32\" height=\"24\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"150\" y=\"258\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">キー</text><text x=\"150\" y=\"278\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">斜め45度・主役</text><rect x=\"434\" y=\"212\" width=\"32\" height=\"24\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"450\" y=\"258\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">フィル</text><text x=\"450\" y=\"278\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">反対側・弱く</text><rect x=\"418\" y=\"54\" width=\"32\" height=\"24\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"434\" y=\"100\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\"></text><text x=\"434\" y=\"120\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\"></text><text x=\"480\" y=\"62\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">バック</text><text x=\"480\" y=\"82\" font-size=\"14\" fill=\"#555\" text-anchor=\"start\">うしろ・輪郭</text><text x=\"70\" y=\"90\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">明るさの比</text><text x=\"70\" y=\"114\" font-size=\"14\" fill=\"#141414\" text-anchor=\"start\">2対1 明るい</text><text x=\"70\" y=\"136\" font-size=\"14\" fill=\"#141414\" text-anchor=\"start\">8対1 重い</text></svg>",
+    "cap": "キーで形を作り、フィルで影を整え、バックで背景から切り離す"
+   }
+  },
+  {
+   "h": "屋外では、太陽がキーになる",
+   "body": "ゴルフの撮影は、ほとんどが屋外だ。そこでは、太陽がキーライトになる。ライトは動かせても、太陽は動かせない。動かすのは、人とカメラのほうだ。\n晴れた日に、太陽を背にして撮ると、出演者は正面から日を浴びる。まぶしくて目を細め、顔は平らになる。そこで、立ち位置をくるりと回して、太陽を出演者のうしろか斜めうしろに置く。逆光になるので、髪と肩が光り、目も自然に開く。暗くなった顔には、白い板で日の光を返す。これがレフ板だ。三点照明で言えば、太陽がバック、レフ板がキーかフィルの役をしていることになる。\nゴルフならではの敵もある。帽子のつばだ。日が高いと、つばの影が目元を隠してしまう。レフ板を下から当てるか、少しだけつばを上げてもらうか、日陰に入って柔らかい光で撮る。インタビューは、木陰を探すだけで、ぐっと良くなることが多い。\nもう一つ。逆光の空を入れると、明るさの差が大きすぎて、空が白く飛ぶか、顔が黒くつぶれる。顔に明るさを合わせ、空はあきらめるか、背景を木や芝に変えるといい。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"34\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">晴れた屋外は、太陽をうしろに回す</text><rect x=\"30\" y=\"56\" width=\"260\" height=\"214\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"240\" r=\"13\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"140\" r=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><path d=\"M148 136 L156 140 M164 140 L172 136\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"92\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">まぶしい</text><text x=\"160\" y=\"200\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">目を細める・影が硬い</text><text x=\"160\" y=\"300\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">太陽が正面</text><rect x=\"310\" y=\"56\" width=\"260\" height=\"214\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"480\" cy=\"92\" r=\"13\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"140\" r=\"26\" fill=\"#C9C2B6\" stroke=\"#F4C744\" stroke-width=\"5\"/><rect x=\"370\" y=\"186\" width=\"54\" height=\"16\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"3\" transform=\"rotate(-25 397 194)\"/><line x1=\"400\" y1=\"186\" x2=\"426\" y2=\"160\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"480\" y=\"214\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">白い板で</text><text x=\"480\" y=\"234\" font-size=\"14\" fill=\"#555\" text-anchor=\"middle\">顔に返す</text><text x=\"440\" y=\"300\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">太陽がうしろ＋レフ板</text></svg>",
+    "cap": "太陽をうしろに回せば、目が開き輪郭が光る。暗い顔はレフ板で返す"
+   }
+  },
+  {
+   "h": "ディレクターは、光で順番を組む",
+   "body": "最後に、ディレクターの目で光を見てみよう。\n光は、一日の中で変わり続ける。日の出のあとと、日の入りの前のおよそ一時間は、太陽が低く、光が金色で、影が長く伸びる。マジックアワーと呼ばれることもある時間だ。人の顔に横から柔らかく当たり、何を撮っても絵になる。昼に近づくほど、光は高く、白く、硬くなる。\n冬は、これが早い。東京の十二月なら、日の入りは四時半ごろだ。三時を過ぎると、光は目に見えて黄色く、低くなっていく。前に話した関所の考え方を、光にも使いたい。結果発表や締めのトークのように、顔をしっかり見せたい場面を、どの時刻に、どちらを向いて撮るか。それを香盤表に書いておく。\nもう一つ、つながりにも気を配る。同じ場面の中で、片方のカットは晴れ、片方は曇りだと、編集でつないだときに違和感が出る。雲が太陽にかかりそうなら、少し待つ。その数十秒の判断が、外注の編集者を、あとで助けることになる。\n光は、待てば向こうから来てくれる。読めれば、味方になる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"34\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">冬のゴルフ場、光の一日</text><line x1=\"50\" y1=\"230\" x2=\"550\" y2=\"230\" stroke=\"#141414\" stroke-width=\"3\"/><polyline points=\"70,215 170,160 300,120 430,165 530,218\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"215\" r=\"12\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"70\" y=\"256\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">7時</text><circle cx=\"170\" cy=\"160\" r=\"12\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"170\" y=\"256\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">9時</text><circle cx=\"300\" cy=\"120\" r=\"12\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"256\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">12時</text><circle cx=\"430\" cy=\"165\" r=\"12\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"430\" y=\"256\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">15時</text><circle cx=\"530\" cy=\"218\" r=\"12\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"530\" y=\"256\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">16時半</text><rect x=\"50\" y=\"276\" width=\"110\" height=\"34\" fill=\"#F4C744\"/><text x=\"105\" y=\"299\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">金色・長い影</text><rect x=\"200\" y=\"276\" width=\"200\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"299\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">高く硬い・帽子の影</text><rect x=\"440\" y=\"276\" width=\"110\" height=\"34\" fill=\"#F4C744\"/><text x=\"495\" y=\"299\" font-size=\"14\" fill=\"#141414\" text-anchor=\"middle\">早く傾く</text><text x=\"300\" y=\"78\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">大事な場面は、光の向きから順番を決める</text></svg>",
+    "cap": "朝夕は低く柔らかく、昼は高く硬い。冬は三時過ぎから一気に傾く"
+   }
+  }
+ ],
+ "keys": [
+  "光は向きで見る。順光は平ら、サイド光は立体、逆光は輪郭が光り、真上からは目元が暗くなる",
+  "硬さは光源の見かけの大きさで決まる。小さく遠いと硬く、大きく近いと柔らかい。曇りは巨大な柔らかい光",
+  "三点照明はキー、フィル、バック。屋外は太陽をうしろに回し、レフ板で顔に返す"
+ ],
+ "practice": {
+  "title": "窓ひとつで四つの光",
+  "body": "昼間の窓辺で、家族か自分の顔をスマホで撮る。窓に向かって座る順光、窓を真横にするサイド光、窓を背にする逆光の三枚。次に、逆光のまま、白い紙か白いタオルを顔の下に構えて光を返した四枚目を撮る。四枚を並べて、どれが立体的か、どれが一番やさしく見えるかを比べる。最後に、影のふちが硬いか柔らかいかを見て、窓が光源として大きいことを確かめる。"
+ },
+ "books": [
+  {
+   "title": "Motion Picture and Video Lighting",
+   "who": "ブレイン・ブラウン",
+   "why": "光の向き、硬さ、三点照明から現場の段取りまで、映像の照明を基礎から体系的に学べる定番の教科書"
+  },
+  {
+   "title": "Painting with Light",
+   "who": "ジョン・オルトン",
+   "why": "1949年に撮影監督が書いた照明の古典。光で気持ちを描くという考え方の原点にふれられる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "三点照明",
+   "d": "キーライト、フィルライト、バックライトの三つで被写体を照らす基本の型。形、影の深さ、背景からの分離をそれぞれ受け持つ。"
+  },
+  {
+   "w": "レフ板",
+   "d": "光を反射して被写体に返す板。白や銀の面で、逆光で暗くなった顔を明るくする。白い紙や布でも代わりになる。"
+  },
+  {
+   "w": "マジックアワー",
+   "d": "日の出の後や日の入りの前の、太陽が低い時間帯。光が柔らかく暖かい色になり、影が長く伸びる。ゴールデンアワーとも呼ばれる。"
+  },
+  {
+   "w": "キーライト",
+   "d": "画面の主役になる、いちばん明るい光。どこから当てるかで、顔の形と場面の気持ちが決まる。"
+  }
+ ],
+ "audio": {
+  "src": "028.mp3",
+  "dur": 513.7,
+  "engine": "gemini:Charon",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 43.0,
+    "title": "おさらい"
+   },
+   {
+    "t": 69.92,
+    "title": "光の向きは、四つで考える"
+   },
+   {
+    "t": 140.32,
+    "title": "硬い光と、柔らかい光"
+   },
+   {
+    "t": 217.12,
+    "title": "三点照明という型"
+   },
+   {
+    "t": 296.8,
+    "title": "屋外では、太陽がキーになる"
+   },
+   {
+    "t": 376.73,
+    "title": "ディレクターは、光で順番を組む"
+   },
+   {
+    "t": 444.01,
+    "title": "今日の要点"
+   },
+   {
+    "t": 473.61,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
