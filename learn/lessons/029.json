@@ -1,0 +1,152 @@
+{
+ "no": 29,
+ "book": "design",
+ "n": 15,
+ "part": "第4部 色",
+ "date": "2026-12-16",
+ "title": "色はトーンで考える",
+ "kicker": "赤か青かより、どんな調子の赤か",
+ "lead": "今日から、色の話に入る。色を選ぶとき、たいていの人は「何色にしよう」と考える。赤にするか、青にするか。けれど、配色がうまい人は、少し違うところを見ている。その色が明るいか暗いか、鮮やかかくすんでいるか。つまり、色の調子だ。この調子のことをトーンという。名前で言えば同じ赤でも、調子が違えば、まるで別の顔になる。今日は、色を形づくる三つの物差しと、トーンで配色を組み立てるやり方、そして白と灰色と黒の使い方を見ていく。",
+ "review": [
+  {
+   "q": "大きな見出しの字間は、何が揃って見えるまで詰めるのだったか。",
+   "a": "字と字のあいだの、白い空きの量。距離の数字ではなく、目で見た面積で揃える。"
+  },
+  {
+   "q": "文字の多いページでは、目はどんな形に動きやすかったか。",
+   "a": "F型。だから大事なことは、左上と上の行に置く。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "色は、三つの物差しでできている",
+   "body": "色は、三つの物差しで言い表せる。色相、明度、彩度だ。これを色の三属性という。\n色相は、色味の種類のこと。赤、黄、緑、青、紫と、虹のように並び、ぐるりと輪にできる。明度は、明るさ。白に近いほど高く、黒に近いほど低い。彩度は、鮮やかさ。高いほど、その色らしくはっきりしていて、低いほど灰色に近づく。\nたとえば、同じ赤でも、苺の赤と、レンガの赤と、桜の淡いピンクは違う。色相はほとんど同じだ。違うのは、明るさと鮮やかさのほうだと思う。\nアメリカの画家マンセルが考えた表し方も、日本の工業規格の色の決め方も、この三つを土台にしている。フォトショップやフィグマの色を選ぶ画面も、よく見ると、色相の帯と、明るさと鮮やかさの四角い面に分かれている。あれも同じ三つの目盛りだ。まず、色は一つの点ではなく、三つの目盛りの組み合わせだ、と覚えておいてほしい。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><circle cx=\"110\" cy=\"88\" r=\"22\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"119\" r=\"22\" fill=\"#F08A24\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"181\" r=\"22\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"212\" r=\"22\" fill=\"#3FA34D\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"181\" r=\"22\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"119\" r=\"22\" fill=\"#7A3FB5\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"110\" y=\"260\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色相</text><text x=\"110\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">色味の種類</text><rect x=\"270\" y=\"60\" width=\"60\" height=\"36\" fill=\"#FBE3DD\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"270\" y=\"96\" width=\"60\" height=\"36\" fill=\"#F2A595\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"270\" y=\"132\" width=\"60\" height=\"36\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"270\" y=\"168\" width=\"60\" height=\"36\" fill=\"#A3281A\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"270\" y=\"204\" width=\"60\" height=\"36\" fill=\"#4E120B\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"345\" y=\"74\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">明るい</text><text x=\"345\" y=\"236\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">暗い</text><text x=\"300\" y=\"260\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">明度</text><text x=\"300\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">明るさ</text><rect x=\"420\" y=\"130\" width=\"30\" height=\"60\" fill=\"#9A8F8C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"450\" y=\"130\" width=\"30\" height=\"60\" fill=\"#B07A70\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"480\" y=\"130\" width=\"30\" height=\"60\" fill=\"#C76452\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"510\" y=\"130\" width=\"30\" height=\"60\" fill=\"#D85440\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"540\" y=\"130\" width=\"30\" height=\"60\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"420\" y=\"116\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">くすむ</text><text x=\"570\" y=\"116\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"end\">鮮やか</text><text x=\"495\" y=\"260\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">彩度</text><text x=\"495\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">鮮やかさ</text></svg>",
+    "cap": "色は、色味の種類・明るさ・鮮やかさの三つの目盛りで決まる"
+   }
+  },
+  {
+   "h": "明るさと鮮やかさを、まとめて見る",
+   "body": "三つの物差しのうち、明度と彩度を一つにまとめて考えたのが、トーンだ。日本では、日本色彩研究所が1964年に発表した、ピーシーシーエスという体系がよく使われる。\nこの体系では、色のある色を十二のトーンに分ける。淡いペール。明るいライト。鮮やかなビビッド。くすんだダル。暗いダーク。ほかに、ソフト、ストロング、ディープ、グレイッシュなどがある。ほかに、白から黒までの無彩色が五つある。名前を全部覚えなくていい。縦に明るさ、横に鮮やかさをとった地図の上に、色の調子が並んでいる、と思えば足りる。\n面白いのは、トーンが同じ色どうしは、色相が違っても似た印象を持つことだ。ペールの色は、ピンクでも水色でも、やさしく軽い。ダルの色は、赤でも緑でも、落ち着いて大人っぽい。ビビッドの色は、どの色相でも元気で子どもっぽく、声が大きい。印象を決めているのは、色相より、むしろトーンのほうなのだ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><line x1=\"70\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"30\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"560\" y=\"326\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">鮮やか →</text><text x=\"44\" y=\"160\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\" transform=\"rotate(-90 44 160)\">← 暗い　明るい →</text><text x=\"80\" y=\"326\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">無彩色</text><rect x=\"92\" y=\"46\" width=\"30\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"92\" y=\"94\" width=\"30\" height=\"40\" fill=\"#D9D4CC\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"92\" y=\"142\" width=\"30\" height=\"40\" fill=\"#9C968D\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"92\" y=\"190\" width=\"30\" height=\"40\" fill=\"#5E5953\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"92\" y=\"238\" width=\"30\" height=\"40\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"70\" r=\"15\" fill=\"#F7D3CB\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"230\" y=\"50\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ペール</text><circle cx=\"350\" cy=\"100\" r=\"15\" fill=\"#F3A090\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"350\" y=\"80\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ライト</text><circle cx=\"460\" cy=\"120\" r=\"15\" fill=\"#EE7B62\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"460\" y=\"100\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ブライト</text><circle cx=\"230\" cy=\"150\" r=\"15\" fill=\"#C9AFA9\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"230\" y=\"130\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ライトグレイッシュ</text><circle cx=\"350\" cy=\"170\" r=\"15\" fill=\"#C98577\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"350\" y=\"150\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ソフト</text><circle cx=\"230\" cy=\"230\" r=\"15\" fill=\"#7E6A66\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"230\" y=\"210\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">グレイッシュ</text><circle cx=\"350\" cy=\"230\" r=\"15\" fill=\"#A65D50\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"350\" y=\"210\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ダル</text><circle cx=\"460\" cy=\"200\" r=\"15\" fill=\"#D44A33\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"460\" y=\"180\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ストロング</text><circle cx=\"540\" cy=\"160\" r=\"15\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"540\" y=\"140\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ビビッド</text><circle cx=\"230\" cy=\"280\" r=\"15\" fill=\"#3E302E\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"230\" y=\"260\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ダークグレイッシュ</text><circle cx=\"350\" cy=\"280\" r=\"15\" fill=\"#6B2A20\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"350\" y=\"260\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ダーク</text><circle cx=\"460\" cy=\"270\" r=\"15\" fill=\"#9E2716\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"460\" y=\"250\" font-size=\"14\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">ディープ</text></svg>",
+    "cap": "トーンは明るさと鮮やかさの組み合わせ。赤でも十二の調子がある"
+   }
+  },
+  {
+   "h": "色相で選ばず、トーンで揃える",
+   "body": "では、配色はどうすればいいのか。\n素人は、色相で選ぶ。ここは赤、ここは水色、ここは黄緑と、好きな色を一つずつ置いていく。すると、鮮やかな赤の隣に淡い水色、その隣に暗い茶色、というふうにトーンがばらばらになる。一つ一つの色は悪くないのに、並べるとまとまらない。服で言えば、蛍光色のシャツに、くすんだ色のズボンと、パステルの靴を合わせるようなものだ。\nプロは、先にトーンを決める。この作品は落ち着いた調子でいく、と決めたら、使う色を同じトーンか、隣のトーンから選ぶ。色相が違っても、調子が揃っているので、仲間に見える。\nそのうえで、一か所だけトーンを外す。くすんだ色の中に、ビビッドな色を一つ。これが主役になる。まわりが静かなので、その一色が、少ない量でもよく効く。第9講で、1位にだけ強く回すと話した。色でも同じことをするわけだ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"40\" width=\"240\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"60\" width=\"96\" height=\"70\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"164\" y=\"60\" width=\"96\" height=\"70\" fill=\"#BFD8F2\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"60\" y=\"140\" width=\"96\" height=\"70\" fill=\"#6B5A1E\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"164\" y=\"140\" width=\"96\" height=\"70\" fill=\"#7FE0A8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"160\" y=\"268\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色相だけで選ぶ</text><text x=\"160\" y=\"294\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">トーンがばらばら</text><rect x=\"320\" y=\"40\" width=\"240\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"340\" y=\"60\" width=\"96\" height=\"70\" fill=\"#C98577\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"444\" y=\"60\" width=\"96\" height=\"70\" fill=\"#8FA3C2\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"340\" y=\"140\" width=\"96\" height=\"70\" fill=\"#C2B27A\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"444\" y=\"140\" width=\"96\" height=\"70\" fill=\"#8DB39A\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"440\" y=\"268\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">トーンを揃える</text><text x=\"440\" y=\"294\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">色が違っても仲間に</text></svg>",
+    "cap": "色相がばらばらでも、トーンを揃えると一つのまとまりに見える"
+   }
+  },
+  {
+   "h": "同じトーンでも、明るさは違う",
+   "body": "ただし、一つ落とし穴がある。同じトーンでも、色相によって明るさが違うのだ。\nたとえば、ビビッドの黄色と、ビビッドの青紫。どちらも一番鮮やかな色だが、黄色はとても明るく、青紫はかなり暗い。白黒の写真にすると、黄色は白に近い灰色、青紫は黒に近い灰色になる。\nこれは、うまく使えば武器になる。黒い背景に黄色の文字が、遠くからでもよく読めるのはこのためだ。逆に、青紫の文字を黒に近い背景に置くと、色は違うのに読めなくなる。赤い文字を緑の芝生の上に置いたときも、鮮やかさが近いと、白黒では同じ灰色に溶けてしまうことがある。\nだから、配色を決めたら、一度白黒にして見る。第8講と第14講で、主役を浮かせるのは色の差より明るさの差だ、と話した。トーンで印象を揃え、白黒で明るさの差を確かめる。この二つを組にすると、きれいで、しかも読める配色になると思う。"
+  },
+  {
+   "h": "白と灰色と黒は、一番の脇役",
+   "body": "白、灰色、黒のように、色味のない色を無彩色という。無彩色には、色相も彩度もない。あるのは明るさだけだ。ピーシーシーエスでも、白から黒までを五段階の灰色として、色のある色とは別に扱っている。\n無彩色は、どんな色とも喧嘩しない。そして、隣にある色を引き立てる。同じ赤でも、緑や黄色に囲まれると埋もれてしまうが、灰色や白に囲まれると、赤だけがぱっと立つ。宝石店が、指輪を黒や白のビロードの上に置くのと同じだと思う。\n使い方の目安を一つ。背景や本文の文字は、まず無彩色で組む。真っ黒より、ほんの少し明るい黒や、わずかに色味を含んだ灰色を使うと、画面がやわらかくなる。そして、色のある色は、伝えたい所にだけ使う。ゴルフのサムネイルなら、写真と文字の大部分は落ち着かせ、スコアの数字一つだけに鮮やかな色を置く、という具合だ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"40\" width=\"240\" height=\"190\" fill=\"#3FA34D\"/><rect x=\"40\" y=\"40\" width=\"120\" height=\"95\" fill=\"#F4C744\"/><rect x=\"160\" y=\"135\" width=\"120\" height=\"95\" fill=\"#1F4FD8\"/><rect x=\"110\" y=\"95\" width=\"100\" height=\"80\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"320\" y=\"40\" width=\"240\" height=\"190\" fill=\"#C9C2B6\"/><rect x=\"320\" y=\"40\" width=\"120\" height=\"95\" fill=\"#FFFFFF\"/><rect x=\"440\" y=\"135\" width=\"120\" height=\"95\" fill=\"#555555\"/><rect x=\"390\" y=\"95\" width=\"100\" height=\"80\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"160\" y=\"268\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">まわりも有彩色</text><text x=\"160\" y=\"294\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">赤が埋もれる</text><text x=\"440\" y=\"268\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">まわりは無彩色</text><text x=\"440\" y=\"294\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">赤だけが立つ</text></svg>",
+    "cap": "同じ赤でも、まわりを無彩色にすると、赤だけが目に入る"
+   }
+  },
+  {
+   "h": "色は、最後に少しだけ",
+   "body": "最後に、色をつける順番をまとめておく。\n一つ目。まず白黒だけで組む。文字の大きさ、余白、並べ方。ここまでで、見る順番ができていればいい。第4講で話した決めごとも、この段階で整える。白黒で伝わらないものは、色をつけても伝わらない。\n二つ目。主役の色を一つ決める。一番目立たせたい所に、鮮やかなトーンの色を置く。量は少なくていい。\n三つ目。ほかの色は、主役より落ち着いたトーンで揃えるか、無彩色にする。色を足したくなったら、新しい色相を持ちこむ前に、同じ色の明るいトーンや暗いトーンで足りないか考える。\n最後に、もう一度白黒にして、主役がいちばん先に目に入るかを確かめる。\nこの順番だと、色に迷う時間がぐっと減る。色は料理の最後に振るスパイスのようなもので、素材と火の通し方ができてから、はじめて効いてくるのだと思う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"40\" y=\"70\" width=\"165\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"122\" y=\"140\" font-size=\"48\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">1</text><text x=\"122\" y=\"258\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">白黒で組む</text><polygon points=\"208,137 221,145 208,153\" fill=\"#141414\"/><rect x=\"225\" y=\"70\" width=\"165\" height=\"150\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"307\" y=\"140\" font-size=\"48\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">2</text><text x=\"307\" y=\"258\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">主役の色を1つ</text><polygon points=\"393,137 406,145 393,153\" fill=\"#141414\"/><rect x=\"410\" y=\"70\" width=\"165\" height=\"150\" fill=\"#C98577\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"492\" y=\"140\" font-size=\"48\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">3</text><text x=\"492\" y=\"258\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">他はトーンを合わせる</text><text x=\"300\" y=\"300\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">色は最後に、少しだけ</text></svg>",
+    "cap": "白黒で順番を作り、主役に一色、残りはトーンを合わせる"
+   }
+  }
+ ],
+ "keys": [
+  "色は、色相・明度・彩度の三つで決まる。明度と彩度をまとめた調子がトーン",
+  "色相で一つずつ選ばず、先にトーンを決めて揃える。主役の一か所だけトーンを外す",
+  "無彩色は色を引き立てる脇役。白黒で組んでから色を足し、最後に白黒で明るさの差を確かめる"
+ ],
+ "practice": {
+  "title": "サムネを白黒からやり直す",
+  "body": "最近作ったサムネイルを一枚選び、複製して白黒にする。主役が背景から浮いているかを見る。次に、使っている色を全部書き出し、それぞれ明るいか暗いか、鮮やかかくすんでいるかを分けてみる。トーンがばらばらなら、主役以外の色を同じ落ち着いた調子に揃え、主役だけ鮮やかに残して作り直す。元の一枚とスマホの大きさで並べ、どちらが先に目に入るか比べる。"
+ },
+ "books": [
+  {
+   "title": "配色の設計 色の知覚と相互作用",
+   "who": "ジョセフ・アルバース",
+   "why": "同じ色がまわりの色で違って見えることを、手を動かして学ぶ色彩の古典"
+  },
+  {
+   "title": "配色アイデア手帖",
+   "who": "桜井輝子",
+   "why": "テーマごとの配色見本が多く、トーンを揃える感覚を目で覚えるのに向く"
+  }
+ ],
+ "terms": [
+  {
+   "w": "色の三属性",
+   "d": "色を言い表す三つの物差し。色味の種類の色相、明るさの明度、鮮やかさの彩度。どの色も、この三つの組み合わせで決まる。"
+  },
+  {
+   "w": "トーン",
+   "d": "明度と彩度をまとめた、色の調子。ペール、ビビッド、ダル、ダークなどに分ける。トーンが同じ色は、色相が違っても似た印象になる。"
+  },
+  {
+   "w": "ピーシーシーエス",
+   "d": "日本色彩研究所が1964年に発表した配色の体系。日本色研配色体系とも。24の色相と12のトーン、5段階の無彩色で色を整理する。"
+  },
+  {
+   "w": "無彩色",
+   "d": "白・灰色・黒のように色味のない色。明るさだけを持つ。色味のある色は有彩色という。"
+  }
+ ],
+ "audio": {
+  "src": "029.mp3",
+  "dur": 552.0,
+  "engine": "gemini:Kore",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 43.64,
+    "title": "おさらい"
+   },
+   {
+    "t": 65.76,
+    "title": "色は、三つの物差しでできている"
+   },
+   {
+    "t": 146.24,
+    "title": "明るさと鮮やかさを、まとめて見る"
+   },
+   {
+    "t": 216.16,
+    "title": "色相で選ばず、トーンで揃える"
+   },
+   {
+    "t": 284.56,
+    "title": "同じトーンでも、明るさは違う"
+   },
+   {
+    "t": 354.57,
+    "title": "白と灰色と黒は、一番の脇役"
+   },
+   {
+    "t": 422.81,
+    "title": "色は、最後に少しだけ"
+   },
+   {
+    "t": 482.37,
+    "title": "今日の要点"
+   },
+   {
+    "t": 508.89,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
