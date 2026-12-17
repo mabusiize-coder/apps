@@ -3,7 +3,7 @@
 
 usage: python3 build_page.py magazine.html video.json data.json OUT.html [feature1.json feature2.json ...] [cover.json]
   magazine.html : ページの雛形（tools/magazine.html。旧来の朝のニュースHTMLも可）
-  video.json : make_news_video.py が出力した章と時刻
+  video.json : make_news_video.py が出力した章と時刻。「-」なら音声なし（聞く帯とプレイヤーを外す）
   data.json  : 当日の朝のニュースのJSON（news-data を差し替える）
 """
 import json, re, sys
@@ -11,7 +11,8 @@ import json, re, sys
 src, vj, dj, out = sys.argv[1:5]
 feature_paths = sys.argv[5:]
 h = open(src, encoding="utf-8").read()
-V = json.load(open(vj, encoding="utf-8"))
+NO_AUDIO = vj == "-"
+V = {"duration": 0, "chapters": []} if NO_AUDIO else json.load(open(vj, encoding="utf-8"))
 D = json.load(open(dj, encoding="utf-8"))
 feats = []
 for fp in feature_paths:
@@ -59,6 +60,14 @@ else:
               if "speechSynthesis" in x.group(0)]
     assert speech, "読み上げスクリプトが見つかりません"
     m = speech[-1]
+if NO_AUDIO:
+    assert m is None, "音声なしは雑誌風テンプレートのみ対応"
+    h = re.sub(r'<section class="lsn" id="lsn".*?</section>\n*', '', h, count=1, flags=re.S)
+    h = re.sub(r'<div class="player" id="player" hidden>.*?</div></div>\n*', '', h, count=1, flags=re.S)
+    h = h.replace("<!--PLAYER-->", "", 1)
+    open(out, "w", encoding="utf-8").write(h)
+    print("ok (no audio)", out, len(h))
+    sys.exit(0)
 chap = [{"sec": c.get("sec") or "", "secName": c.get("secName") or "", "title": c.get("title") or "",
          "start": c.get("start", 0)} for c in V["chapters"]]
 PLAYER = r"""<script>
