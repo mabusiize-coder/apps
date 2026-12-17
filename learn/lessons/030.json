@@ -1,0 +1,148 @@
+{
+ "no": 30,
+ "book": "video",
+ "n": 15,
+ "part": "第3部 撮影",
+ "date": "2026-12-17",
+ "title": "色温度と露出の決め方",
+ "kicker": "白を決めて、顔で測る",
+ "lead": "前回は、光の向きと硬さの話をした。今日は、その光をカメラがどう受け取るかの話をしたい。二つある。光の色と、光の量だ。色はホワイトバランス、量は露出で決まる。どちらもカメラに任せれば、それなりに写る。でも、それなりでは困る場面がある。カットごとに顔の色が変わる。空は白く飛び、帽子の下の顔は暗く沈む。こうした失敗は、撮ったあとではほとんど直せない。今日は、撮る前に数字で決めて、画面で確かめる方法を話そうと思う。",
+ "review": [
+  {
+   "q": "光の硬さは、何で決まるのだったか。",
+   "a": "光源の見かけの大きさで決まる。小さく遠いと硬く、大きく近いと柔らかい。"
+  },
+  {
+   "q": "シャッタースピードの目安は。晴れの屋外で明るすぎるときは、どうするのだったか。",
+   "a": "フレームレートの倍が目安。晴れの日はNDフィルターで光を減らして、シャッターを守る。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "光には、色がある",
+   "body": "白い紙を、昼の窓辺と、夜の電球の下で見比べてみる。私たちの目には、どちらも白く見える。脳が勝手に補正してくれるからだ。でもカメラは、正直に写す。電球の下ではオレンジに、曇りの日の日陰では青っぽく写る。\nこの光の色を表す物差しが、色温度だ。単位はケルビン。少しややこしいのは、数字が小さいほど赤く、大きいほど青くなることだ。ろうそくの炎や日の入りは千八百ケルビンくらい。映像用の電球の照明は三千二百ケルビン。昼の太陽光は五千五百から六千ケルビン。曇りの日は六千五百ケルビンくらいになる。\n現場の基準は、三千二百と五千六百の二つだと覚えておけばいい。室内の電球なら三千二百、屋外の日中なら五千六百。ここから、その場の光に合わせて少しずつ動かす。\nホワイトバランスとは、カメラに、この色が白ですよと教えることだ。教え方を間違えると、白いシャツが黄色くなる。白さえ正しければ、ほかの色も正しくなると思っていい。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"48\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">数字が大きいほど、青い</text><rect x=\"50\" y=\"120\" width=\"100\" height=\"56\" fill=\"#F4C744\"/><rect x=\"150\" y=\"120\" width=\"115\" height=\"56\" fill=\"#F4E3A8\"/><rect x=\"265\" y=\"120\" width=\"146\" height=\"56\" fill=\"#FFFFFF\"/><rect x=\"412\" y=\"120\" width=\"77\" height=\"56\" fill=\"#BFD0F5\"/><rect x=\"488\" y=\"120\" width=\"62\" height=\"56\" fill=\"#1F4FD8\"/><rect x=\"50\" y=\"120\" width=\"500\" height=\"56\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"77\" y1=\"108\" x2=\"77\" y2=\"190\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"76.92307692307692\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ろうそく</text><text x=\"76.92307692307692\" y=\"212\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">1850K</text><line x1=\"181\" y1=\"108\" x2=\"181\" y2=\"190\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"180.76923076923077\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">電球</text><text x=\"180.76923076923077\" y=\"212\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">3200K</text><line x1=\"365\" y1=\"108\" x2=\"365\" y2=\"190\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"365.38461538461536\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">太陽光</text><text x=\"365.38461538461536\" y=\"212\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">5600K</text><line x1=\"435\" y1=\"108\" x2=\"435\" y2=\"190\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"434.61538461538464\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">曇り</text><text x=\"434.61538461538464\" y=\"212\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">6500K</text><text x=\"80\" y=\"262\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">オレンジ</text><text x=\"520\" y=\"262\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"end\">青</text><text x=\"300\" y=\"300\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">映像の現場の基準は、3200Kと5600Kの二つ</text></svg>",
+    "cap": "数字が小さいほどオレンジ、大きいほど青。基準は3200Kと5600K"
+   }
+  },
+  {
+   "h": "オートに任せない理由",
+   "body": "今のカメラは、オートのホワイトバランスがよくできている。では、なぜ任せてはいけないのか。\n答えは、オートは毎秒、考え直すからだ。画面に何が映っているかを見て、白を推測し直す。ゴルフ場を思い浮かべてほしい。出演者の顔から、芝生へ、空へとパンしていく。芝の緑が画面を埋めると、カメラはそれを打ち消そうとして、色を少しずつ動かす。一回のパンの中で、顔の色が変わってしまう。\nカットをつないだときも同じだ。同じ人なのに、カットごとに顔色が微妙に違う。見る人は理由は分からないまま、なんとなく落ち着かない。\nだから、プロはホワイトバランスを数字で固定する。屋外なら五千六百ケルビンから始める。迷ったら、白い紙かグレーのカードを出演者の顔の位置に持ってもらい、それを白と教える。そして、その白を数秒だけ録画しておく。あとで色を直すとき、編集者が基準にできるからだ。\nもう一つ、窓の光と部屋の電球が混ざる場所には気をつけたい。顔の半分が青く、半分がオレンジになる。どちらか一つに寄せる。電球を消すか、窓を背にするかだ。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"40\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じ一回のパンでも、オートは色が揺れる</text><rect x=\"150\" y=\"80\" width=\"90\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"195\" y=\"122\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><rect x=\"150\" y=\"200\" width=\"90\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"195\" y=\"242\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><rect x=\"255\" y=\"80\" width=\"90\" height=\"70\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"122\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">芝</text><rect x=\"255\" y=\"200\" width=\"90\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"300\" y=\"242\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">芝</text><rect x=\"360\" y=\"80\" width=\"90\" height=\"70\" fill=\"#F4E3A8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"405\" y=\"122\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">空</text><rect x=\"360\" y=\"200\" width=\"90\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"405\" y=\"242\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">空</text><rect x=\"465\" y=\"80\" width=\"90\" height=\"70\" fill=\"#BFD0F5\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"510\" y=\"122\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><rect x=\"465\" y=\"200\" width=\"90\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"510\" y=\"242\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><text x=\"60\" y=\"122\" font-size=\"18\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">オート</text><text x=\"60\" y=\"236\" font-size=\"18\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">固定</text><text x=\"60\" y=\"258\" font-size=\"14\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">5600K</text><text x=\"300\" y=\"186\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">最初と最後の顔の色が違う</text><text x=\"300\" y=\"305\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">数字で決めれば、カットをまたいでも同じ白</text></svg>",
+    "cap": "オートは映るものにつられて色が揺れる。数字で固定すれば白は変わらない"
+   }
+  },
+  {
+   "h": "ゼブラは、明るすぎる所に縞を出す",
+   "body": "次は、光の量。露出の話だ。第10講で、明るさはシャッター、絞り、感度の三つで決まると話した。今日は、その明るさが合っているかを、どう確かめるかだ。\nカメラの小さな画面は、当てにならない。晴れた屋外では、画面そのものが見えにくい。画面の明るさの設定でも、見え方は変わる。目で見て、ちょうどいいと思っても、あとで大きな画面で見ると暗いことがよくある。\nそこで使うのが、ゼブラだ。決めた明るさを超えた所に、しま模様を出してくれる機能だ。シマウマの縞なので、ゼブラと呼ぶ。\n使い方は二つある。一つは、ゼブラを百に設定すること。縞が出た所は、白く飛んで、もう何も残っていない。空や白いシャツに縞が出たら、絞るか、NDフィルターで光を減らす。\nもう一つは、肌の明るさを測ること。キヤノンの解説では、ゼブラを七十にして、顔にうっすら縞が出始める所まで明るさを合わせる方法を紹介している。オートの露出は、画面全体の平均で明るさを決めてしまう。ゼブラなら、いちばん大事な顔で決められる。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"40\" font-size=\"19\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ゼブラは、決めた明るさを超えた所に縞が出る</text><circle cx=\"150\" cy=\"170\" r=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"126\" cy=\"158\" r=\"6\" fill=\"#141414\"/><circle cx=\"174\" cy=\"158\" r=\"6\" fill=\"#141414\"/><path d=\"M128 198 Q150 212 172 198\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"98\" y1=\"190\" x2=\"114\" y2=\"164\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"107\" y1=\"190\" x2=\"123\" y2=\"164\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"116\" y1=\"190\" x2=\"132\" y2=\"164\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"125\" y1=\"190\" x2=\"141\" y2=\"164\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"134\" y1=\"190\" x2=\"150\" y2=\"164\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"150\" y=\"276\" font-size=\"18\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">ゼブラ70</text><text x=\"150\" y=\"300\" font-size=\"15\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">頬にうっすら縞＝肌の目安</text><rect x=\"370\" y=\"100\" width=\"180\" height=\"140\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"372\" y1=\"158\" x2=\"402\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"388\" y1=\"158\" x2=\"418\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"404\" y1=\"158\" x2=\"434\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"420\" y1=\"158\" x2=\"450\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"436\" y1=\"158\" x2=\"466\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"452\" y1=\"158\" x2=\"482\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"468\" y1=\"158\" x2=\"498\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"484\" y1=\"158\" x2=\"514\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"500\" y1=\"158\" x2=\"530\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"516\" y1=\"158\" x2=\"546\" y2=\"102\" stroke=\"#E8452C\" stroke-width=\"3\"/><rect x=\"370\" y=\"160\" width=\"180\" height=\"80\" fill=\"#C9C2B6\"/><rect x=\"370\" y=\"100\" width=\"180\" height=\"140\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"460\" y=\"208\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">コース</text><text x=\"460\" y=\"276\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">ゼブラ100</text><text x=\"460\" y=\"300\" font-size=\"15\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">空に縞＝白く飛んでいる</text></svg>",
+    "cap": "70の縞は顔の明るさの目安。100の縞は、白く飛んだ印"
+   }
+  },
+  {
+   "h": "波形モニターで、画面全体を読む",
+   "body": "ゼブラは、ある明るさを超えたかどうかだけを教えてくれる。画面全体の明るさを一度に見たいときは、波形モニターを使う。\n波形は、最初は心電図のように見えて、とっつきにくい。でも、読み方は単純だ。横の位置は、画面の左右の位置そのまま。縦の高さが明るさだ。いちばん下が真っ黒のゼロ、いちばん上が真っ白の百。画面の左に明るい空があれば、波形の左上が高く盛り上がる。\nキヤノンの解説が示す目安では、白い雲や光を返す面が九十から百。肌は、明るい肌で六十から七十、中くらいから濃い肌で四十から六十あたりになる。百に張り付いて平らになった所は、白く飛んでいる。ゼロに張り付いた所は、黒くつぶれている。\nゴルフ場の晴れの日は、空と、帽子の下の顔の差がとても大きい。両方を収めるのは難しい。そのときは、まず顔を守る。顔を目安の高さに置いて、空が少し飛ぶのは受け入れる。前回の話のように、太陽をうしろに回し、レフ板で顔を明るくすれば、差そのものを縮められる。Premiereにも、ルメトリスコープという同じ波形の画面がある。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"36\" font-size=\"19\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">波形は、画面の明るさを縦に並べた地図</text><rect x=\"40\" y=\"70\" width=\"220\" height=\"80\" fill=\"#FFFFFF\"/><rect x=\"40\" y=\"150\" width=\"220\" height=\"100\" fill=\"#555\"/><circle cx=\"150\" cy=\"150\" r=\"26\" fill=\"#F4E3A8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"40\" y=\"70\" width=\"220\" height=\"180\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"80\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">空</text><text x=\"150\" y=\"155\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><text x=\"80\" y=\"222\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">芝</text><text x=\"150\" y=\"280\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">撮っている画</text><rect x=\"330\" y=\"70\" width=\"230\" height=\"180\" fill=\"#141414\"/><line x1=\"330\" y1=\"250\" x2=\"560\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"320\" y=\"255.0\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">0</text><line x1=\"330\" y1=\"178\" x2=\"560\" y2=\"178\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"320\" y=\"183.0\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">40</text><line x1=\"330\" y1=\"142\" x2=\"560\" y2=\"142\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"320\" y=\"147.0\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">60</text><line x1=\"330\" y1=\"124\" x2=\"560\" y2=\"124\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"320\" y=\"129.0\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">70</text><line x1=\"330\" y1=\"70\" x2=\"560\" y2=\"70\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"320\" y=\"75.0\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">100</text><rect x=\"334\" y=\"70\" width=\"222\" height=\"8\" fill=\"#FFFFFF\"/><rect x=\"420\" y=\"124\" width=\"56\" height=\"18\" fill=\"#F4C744\"/><rect x=\"334\" y=\"210\" width=\"222\" height=\"16\" fill=\"#555\"/><text x=\"445\" y=\"280\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">波形モニター</text><text x=\"448\" y=\"138.0\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><text x=\"300\" y=\"318\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">左右は画面の位置のまま、高さが明るさ。100で頭打ち</text></svg>",
+    "cap": "縦が明るさ、横は画面の位置。空は上に、顔は中ほど、芝は下に並ぶ"
+   }
+  },
+  {
+   "h": "ディレクターは、顔の明るさをそろえる",
+   "body": "最後に、ディレクターの目で見てみよう。\n一本の動画で大事なのは、一つ一つのカットの美しさより、つながりだと思う。出演者の顔の明るさと色が、カットごとにそろっていること。見る人が何も気にせず、中身に集中できることだ。\nそのために、ロケの朝、撮り始める前に四つだけ確かめる。一つ目、色温度を数字で決める。二つ目、白いものを数秒撮っておく。三つ目、ゼブラ七十で、主役の顔の明るさを合わせる。四つ目、ゼブラ百か波形で、空や白い服が頭打ちになっていないかを見る。\nカメラが二台あるときは、二台とも同じ色温度にして、同じ顔が同じ明るさになるように合わせる。カメラマンに任せるなら、数字で伝えるといい。いい感じに、では人によって違う。屋外は五千六百、顔はゼブラ七十。一行で済む。\nこれは、外注の編集者への贈り物でもある。そろった素材は、色を整える時間が短くて済む。直す時間が減った分、面白さを磨く時間に回せる。撮影の数分が、編集の何時間を救うことになる。\nちなみに、ログという、あとで色を作る前提の撮り方では、ここで話した数字がそのまま使えない。メーカーが示す別の目安に従う。",
+   "fig": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"40\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">撮り始める前の四つの確認</text><rect x=\"40\" y=\"90\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"125\" r=\"20\" fill=\"#1F4FD8\"/><text x=\"100\" y=\"132\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">1</text><text x=\"100\" y=\"182\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色温度を</text><text x=\"100\" y=\"206\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">数字で決める</text><polyline points=\"162,165 173,165\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><rect x=\"175\" y=\"90\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"235\" cy=\"125\" r=\"20\" fill=\"#1F4FD8\"/><text x=\"235\" y=\"132\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">2</text><text x=\"235\" y=\"182\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">白を</text><text x=\"235\" y=\"206\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">数秒撮る</text><polyline points=\"297,165 308,165\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><rect x=\"310\" y=\"90\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"370\" cy=\"125\" r=\"20\" fill=\"#1F4FD8\"/><text x=\"370\" y=\"132\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">3</text><text x=\"370\" y=\"182\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ゼブラ70で</text><text x=\"370\" y=\"206\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔を合わせる</text><polyline points=\"432,165 443,165\" stroke=\"#141414\" stroke-width=\"3\" fill=\"none\"/><rect x=\"445\" y=\"90\" width=\"120\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"505\" cy=\"125\" r=\"20\" fill=\"#1F4FD8\"/><text x=\"505\" y=\"132\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">4</text><text x=\"505\" y=\"182\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">空や白い服の</text><text x=\"505\" y=\"206\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">頭打ちを見る</text><text x=\"300\" y=\"290\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カメラが二台なら、同じ数字と同じ顔の明るさに</text></svg>",
+    "cap": "色を決め、白を撮り、顔で合わせ、飛びを見る。二台なら数字をそろえる"
+   }
+  }
+ ],
+ "keys": [
+  "色温度は数字が大きいほど青い。基準は室内3200K、屋外5600K。オートに任せず数字で固定する",
+  "ゼブラ100で白飛びを見つけ、ゼブラ70で顔の明るさを合わせる。オートは画面の平均で決めてしまう",
+  "波形は縦が明るさ。明るい肌は60から70が目安。晴れのゴルフ場はまず顔を守り、カットごとにそろえる"
+ ],
+ "practice": {
+  "title": "自分の素材の顔を測る",
+  "body": "Premiereで最近の動画を開き、ルメトリスコープを出して波形を表示する。同じ出演者が映る別々のカットを三つ選び、顔の部分が波形のどの高さにあるかをメモする。三つの差が十以上あれば、どのカットがずれているかと、その原因が光か設定かを考える。最後に、次の撮影でカメラマンに渡す一行を書く。例：屋外は五千六百、顔はゼブラ七十。"
+ },
+ "books": [
+  {
+   "title": "Cinematography: Theory and Practice",
+   "who": "ブレイン・ブラウン",
+   "why": "色温度、露出、ゼブラや波形の読み方まで、撮影の技術と考え方を体系的にまとめた定番の教科書"
+  },
+  {
+   "title": "Color Correction Handbook",
+   "who": "アレクシス・ヴァン・ハークマン",
+   "why": "波形モニターの読み方と、カットごとに肌の色と明るさをそろえる手順を詳しく学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ケルビン",
+   "d": "色温度の単位。数字が小さいほど赤っぽく、大きいほど青っぽい光になる。電球は約3200K、昼の太陽光は約5600Kが映像の基準。"
+  },
+  {
+   "w": "ゼブラ",
+   "d": "設定した明るさを超えた部分に、しま模様を重ねて表示するカメラの機能。録画には写らない。白飛びや顔の明るさを確かめるのに使う。"
+  },
+  {
+   "w": "波形モニター",
+   "d": "画面の明るさを、横は画面の位置のまま、縦を明るさにして表したグラフ。0が黒、100が白。全体の明るさを一目で読める。"
+  },
+  {
+   "w": "ルメトリスコープ",
+   "d": "Premiere Proで映像の明るさや色をグラフで見る画面。波形やベクトルスコープを表示でき、色補正の基準になる。"
+  },
+  {
+   "w": "ログ",
+   "d": "明るさの幅を広く残すため、わざと眠い色で記録する撮り方。あとで色を作る前提で、露出の目安もメーカーごとに変わる。"
+  }
+ ],
+ "audio": {
+  "src": "030.mp3",
+  "dur": 526.3,
+  "engine": "gemini:Charon",
+  "chapters": [
+   {
+    "t": 0.0,
+    "title": "はじめに"
+   },
+   {
+    "t": 40.4,
+    "title": "おさらい"
+   },
+   {
+    "t": 65.72,
+    "title": "光には、色がある"
+   },
+   {
+    "t": 138.28,
+    "title": "オートに任せない理由"
+   },
+   {
+    "t": 214.84,
+    "title": "ゼブラは、明るすぎる所に縞を出す"
+   },
+   {
+    "t": 298.8,
+    "title": "波形モニターで、画面全体を読む"
+   },
+   {
+    "t": 374.77,
+    "title": "ディレクターは、顔の明るさをそろえる"
+   },
+   {
+    "t": 456.45,
+    "title": "今日の要点"
+   },
+   {
+    "t": 487.49,
+    "title": "今日の課題"
+   }
+  ]
+ }
+}
