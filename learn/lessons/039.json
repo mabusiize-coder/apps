@@ -1,0 +1,97 @@
+{
+ "no": 39,
+ "book": "design",
+ "n": 20,
+ "part": "第5部 写真と図",
+ "date": "2026-12-17",
+ "title": "図解と情報デザイン",
+ "kicker": "説明を、一枚の絵にたたむ",
+ "lead": "前回は、写真を選んで切る話をした。今日は、もう一つの絵、図解の話だ。この講義でも、毎回、図を添えてきた。図は、長い説明を一枚にたたんで、ひと目で分からせる道具だ。けれど、図を作るとかえって分かりにくくなることもある。矢印が四方に飛び、色が六つも使われ、何を言いたいのか分からない図。今日は、伝えたいことの形に合わせて図の型を選ぶこと、一つの図で言うことは一つにすること、そしてアイコンを揃えることを話す。",
+ "review": [
+  {
+   "q": "写真を選ぶ順番は、どうだったか。",
+   "a": "表情や瞬間、主役がはっきりしているか、画質の順。伝えたいことが写った一枚を選ぶ。"
+  },
+  {
+   "q": "見出しやサムネで、絵として見せる言葉はいくつに決めるのだったか。",
+   "a": "一つだけ。その一語を脇役の数倍、はみ出すほど大きくする。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "言いたいことの形に、図を合わせる",
+   "body": "図を作る前に、まず問う。伝えたいことは、どんな形をしているか。\n情報の形は、だいたい四つに分けられる。一つ目は、比べるもの。AとB、使う前と使った後、良い例と悪い例。これは、左右に並べるのがいちばん分かりやすい。二つ目は、流れるもの。手順、時間の順番、原因と結果。これは、左から右へ、矢印でつなぐ。三つ目は、組み立てられたもの。全体と部分、親と子、重なり。これは、入れ子の箱や、木の枝分かれで描く。四つ目は、量。大きい小さい、増えた減った。これは、棒の長さや、線の高さで見せる。\n素人は、先に絵を描き始める。とりあえず丸を並べ、矢印でつなぎ、あとから意味を考える。プロは、先に形を決める。これは比べる話か、流れる話か。形が決まれば、図の型は自然に決まる。\nこの講義の図も、ほとんどがこの四つのどれかでできている。悪い例と良い例の比較。手順の流れ。役割の構造。数値の棒。型は少ないほど、見る人は迷わない。",
+   "fig": {
+    "cap": "比べる・流れる・組み立て・量。形が決まれば図の型も決まる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">情報の四つの形</text><rect x=\"40\" y=\"80\" width=\"120\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"100\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">比べる</text><rect x=\"175\" y=\"80\" width=\"120\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"235\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">流れる</text><rect x=\"310\" y=\"80\" width=\"120\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"370\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">組み立て</text><rect x=\"445\" y=\"80\" width=\"120\" height=\"90\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"505\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">量</text><rect x=\"60\" y=\"200\" width=\"35\" height=\"50\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"105\" y=\"200\" width=\"35\" height=\"50\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"185\" y=\"215\" width=\"26\" height=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"213\" y1=\"228\" x2=\"226\" y2=\"228\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"232,228 222.996,232.35 222.996,223.65\" fill=\"#141414\"/><rect x=\"234\" y=\"215\" width=\"26\" height=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"262\" y1=\"228\" x2=\"275\" y2=\"228\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"281,228 271.996,232.35 271.996,223.65\" fill=\"#141414\"/><rect x=\"330\" y=\"196\" width=\"80\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"342\" y=\"214\" width=\"24\" height=\"34\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"374\" y=\"214\" width=\"24\" height=\"34\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"462\" y=\"226\" width=\"20\" height=\"30\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"492\" y=\"212\" width=\"20\" height=\"44\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"522\" y=\"196\" width=\"20\" height=\"60\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"100\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">左右に並べる</text><text x=\"235\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">矢印でつなぐ</text><text x=\"370\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">入れ子・枝</text><text x=\"505\" y=\"286\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">長さ・高さ</text></svg>"
+   }
+  },
+  {
+   "h": "一つの図で、言うことは一つ",
+   "body": "図の失敗でいちばん多いのは、一枚に言いたいことを詰め込みすぎることだ。\nせっかく図にするのだから、あれも描こう、これも書き添えよう。気持ちはよく分かる。でも、言いたいことが三つある図は、見る人には、どれも言っていない図に見える。第1講で、1位はひとつだけ、と話した。図も同じで、一枚の図には、言いたいことを一つだけ持たせる。\n確かめ方は簡単だ。図の言いたいことを、一文で書いてみる。書けなければ、図がまだ決まっていない。二文になるなら、図を二枚に分ける。この講義の図の下にある一行の説明は、まさにその一文だ。\nもう一つのコツは、その一文を、図の見出しにしてしまうことだ。売上の推移、と書くより、売上は三年で二倍になった、と書く。見る人は、見出しで結論を知り、図でそれを確かめる。読む順番がはっきりする。\nそして、結論に関係する所にだけ、色をつける。たとえば棒グラフなら、言いたい一本だけを赤くして、ほかは灰色にする。第16講のアクセントの話を、図の上でやるわけだ。",
+   "fig": {
+    "cap": "見出しに結論を書き、言いたい一本にだけ色をつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"82\" font-size=\"20\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">登録者は1年で3倍に</text><line x1=\"100\" y1=\"270\" x2=\"520\" y2=\"270\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"130\" y=\"220\" width=\"60\" height=\"50\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"225\" y=\"200\" width=\"60\" height=\"70\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"320\" y=\"175\" width=\"60\" height=\"95\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"415\" y=\"120\" width=\"60\" height=\"150\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"160\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">1月</text><text x=\"255\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">4月</text><text x=\"350\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">7月</text><text x=\"445\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">12月</text><text x=\"470\" y=\"110\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">結論だけ赤</text></svg>"
+   }
+  },
+  {
+   "h": "飾りを、引き算する",
+   "body": "アメリカの統計学者、エドワード・タフトは、図のインクには二種類あると言った。データを伝えるインクと、それ以外のインクだ。そして、データを伝えないインクは、できるだけ消せ、と説いた。\n身の回りのグラフを見ると、伝えないインクがたくさんある。立体の棒、影、模様のついた背景、太い枠線、細かすぎる目盛りの線。どれも、見栄えをよくしようとして足されたものだ。でも、立体の棒は、どこが高さなのか分かりにくくする。影は、棒の端を曖昧にする。目盛りの線は、肝心の棒の邪魔をする。\nだから、図ができたら、一つずつ消してみる。この線を消して、意味は減ったか。減らなければ、消したままにする。枠線、背景の色、凡例、目盛り。驚くほど多くのものが、消しても困らない。\n凡例は、とくに見直したい。色の意味を、図の外の小さな箱で説明するより、線や棒のすぐ横に、直接名前を書いたほうが、目の往復が減る。前回までに話した、色だけに頼らない工夫にもなる。",
+   "fig": {
+    "cap": "立体・影・枠・凡例を消し、名前は線のすぐ横に書く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">伝えないインクを消す</text><rect x=\"40\" y=\"72\" width=\"250\" height=\"44\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">飾りが多い</text><rect x=\"40\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"60\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">立体の棒・影</text><text x=\"60\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">太い枠と模様の背景</text><text x=\"60\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">離れた所に凡例</text><rect x=\"310\" y=\"72\" width=\"250\" height=\"44\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">引き算した</text><rect x=\"310\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"330\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">平らな棒</text><text x=\"330\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">枠と背景を消す</text><text x=\"330\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">名前を直接書く</text><line x1=\"296\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,94 304.996,98.3497 304.996,89.6503\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "アイコンは、家族のように揃える",
+   "body": "図解には、アイコンもよく使う。人の形、カメラ、時計、矢印。小さな絵で、言葉をひと目にする道具だ。\nアイコンでありがちな失敗は、あちこちから集めてきて、絵柄がばらばらになることだ。線の太いもの、細いもの、塗りつぶしたもの、線だけのもの、角の丸いもの、とがったもの。一つ一つは分かりやすくても、並べると落ち着かない。第2講で話した、ずれと数の多さが、ここでも素人っぽさを生む。\n揃えるべきものは四つある。線の太さ。塗りか線か。角の丸み。そして、大きさの枠だ。Webの世界では、二十四ピクセル四方の枠の中に描く、といった決まりで揃えたアイコンの集まりが、無料でたくさん公開されている。一つの集まりの中から選べば、四つは最初から揃っている。\nそれから、アイコンの数を欲張らない。説明のたびにアイコンを添えると、画面がにぎやかになるだけで、かえって大事な所が埋もれる。アイコンは、言葉だけでは見つけにくい所、たとえば見出しの目印や、操作のボタンにしぼって使うといいと思う。",
+   "fig": {
+    "cap": "線の太さ・塗りか線か・角の丸み・大きさの枠の四つを揃える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">アイコンを揃える</text><text x=\"80\" y=\"96\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">ばらばら</text><circle cx=\"220\" cy=\"92\" r=\"20\" fill=\"#141414\"/><rect x=\"270\" y=\"72\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"370\" cy=\"92\" r=\"14\" fill=\"none\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"420\" y=\"74\" width=\"36\" height=\"36\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\" rx=\"12\"/><text x=\"80\" y=\"196\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">揃える</text><rect x=\"200\" y=\"172\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\" rx=\"6\"/><rect x=\"280\" y=\"172\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\" rx=\"6\"/><rect x=\"360\" y=\"172\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\" rx=\"6\"/><rect x=\"440\" y=\"172\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\" rx=\"6\"/><text x=\"220\" y=\"264\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">線の太さ</text><text x=\"300\" y=\"264\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">塗りか線</text><text x=\"380\" y=\"264\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">角の丸み</text><text x=\"460\" y=\"264\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">枠の大きさ</text></svg>"
+   }
+  },
+  {
+   "h": "YouTubeの中の図解",
+   "body": "最後に、翔太さんの仕事に引き寄せてみる。\nゴルフの動画にも、図解の出番は多い。コースの形とボールの落ちた位置。三人のスコアの比較。ルールの説明。こうした所で、言葉だけで説明すると長くなるし、見ている人は途中で迷う。そこで、画面に簡単な図を出す。\n動画の図は、紙やWebの図より、もっと単純でなければならない。見ている時間が数秒しかなく、読み返すこともできないからだ。目安として、一枚の図に入れる要素は、三つから五つまで。文字は、テロップと同じ大きさ以上。そして、図は一度に全部出さず、話に合わせて一つずつ出していく。説明している所だけが見えていれば、目が迷わない。\nスコアの比較なら、棒グラフにして、勝った人の棒だけに色をつける。コースの説明なら、真上から見た簡単な形に、ボールの軌跡を一本の線で描く。凝った立体の地図より、そのほうがずっと伝わる。\n図は、見る人の頭の中の地図だ。描き込むほど親切になるとは限らない。迷わずに済む最小の地図を目指したいと思う。",
+   "fig": {
+    "cap": "動画の図は要素を少なく、話に合わせて一つずつ出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><line x1=\"80\" y1=\"270\" x2=\"520\" y2=\"270\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"120\" y=\"90\" width=\"80\" height=\"180\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"260\" y=\"122\" width=\"80\" height=\"148\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"400\" y=\"166\" width=\"80\" height=\"104\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"160\" y=\"82\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">85</text><text x=\"300\" y=\"114\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">81</text><text x=\"440\" y=\"158\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">76</text><text x=\"160\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">Aさん</text><text x=\"300\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">Bさん</text><text x=\"440\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">Cさん</text><text x=\"300\" y=\"52\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">少ない打数で勝った人にだけ色</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "情報の形は比べる・流れる・組み立て・量の四つ。形を先に決めれば、図の型は決まる",
+  "一つの図で言うことは一つ。結論を見出しに書き、言いたい所にだけ色をつけ、飾りは消す",
+  "アイコンは線・塗り・角・枠の四つを揃え、数をしぼる。動画の図は要素を少なく一つずつ出す"
+ ],
+ "practice": {
+  "title": "説明を一枚の図にする",
+  "body": "自分の動画で、言葉で長く説明していた場面を一つ選ぶ。たとえばルールやスコアの比較。その説明を一文の結論にまとめ、情報の形が四つのどれかを決める。手書きでいいので、要素を五つ以内にした図を描き、結論を見出しに書く。描けたら、線や枠を一つずつ消し、意味が減らないものは消したままにする。"
+ },
+ "books": [
+  {
+   "title": "The Visual Display of Quantitative Information",
+   "who": "エドワード・タフト",
+   "why": "データを伝えないインクを減らすという考え方の出どころ。図を引き算する目が育つ"
+  },
+  {
+   "title": "伝わるデザインの基本 増補改訂版",
+   "who": "高橋佑磨、片山なつ",
+   "why": "グラフや図解を見やすくする具体的なルールが、悪い例と良い例で並べてある"
+  }
+ ],
+ "terms": [
+  {
+   "w": "エドワード・タフト",
+   "d": "アメリカの統計学者。データを分かりやすく見せる図のあり方を説き、情報デザインの古典を書いた。"
+  },
+  {
+   "w": "凡例",
+   "d": "グラフや地図で、色や記号が何を表すかを説明した小さな表示。線のそばに直接名前を書けば省けることが多い。"
+  },
+  {
+   "w": "アイコン",
+   "d": "意味を小さな絵で表した記号。線の太さや角の丸みなどを揃えると、まとまって見える。"
+  }
+ ]
+}

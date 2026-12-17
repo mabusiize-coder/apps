@@ -1,0 +1,101 @@
+{
+ "no": 42,
+ "book": "video",
+ "n": 21,
+ "part": "第4部 編集の基本",
+ "date": "2026-12-17",
+ "title": "音でつなぐ：J・Lカット",
+ "kicker": "画より先に、音を動かす",
+ "lead": "これまでのカットの話では、画と音は同じ所で切れていた。画が変わる瞬間に、音も変わる。でも、上手な編集をよく聞いてみると、画と音は、少しずれて切り替わっていることが多い。次の場面の音が、画より一歩先に聞こえてくる。あるいは、画が変わっても、前の人の声がそのまま続いている。この小さなずれが、つなぎ目を消し、場面と場面を一本の流れにする。今日は、JカットとLカット、そしてそれを会話の編集にどう使うかを話す。",
+ "review": [
+  {
+   "q": "リアクションの顔は、何秒くらい見せると、見る人の気持ちが追いつくのだったか。",
+   "a": "一秒から二秒ほど。半秒で切ると、見る人はまだ笑い始めてもいない。"
+  },
+  {
+   "q": "撮影の現場で、誰も話していない環境音を三十秒録っておくのは、なぜだったか。",
+   "a": "編集で間を詰めたり言葉を差し替えたりしたとき、下に敷いてつなぎ目を目立たなくするため。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "画と音を、ずらして切る",
+   "body": "編集ソフトの画面を思い浮かべてほしい。上の段に映像、下の段に音声が並んでいる。ふつうにカットすると、二つは同じ縦の線で切れる。これを、ストレートカットという。\nこれに対して、画と音の切れ目をずらす方法がある。音が先に次の場面へ入り、画があとから追いかけるもの。画が先に次の場面へ移り、音があとから追いかけるもの。前者をJカット、後者をLカットと呼ぶ。編集の画面で見ると、切れ目の形が、それぞれアルファベットのJとLに似ているからだ。\nなぜずらすと自然になるのか。私たちの耳と目は、ふだんから、ずれて働いているからだと思う。後ろから名前を呼ばれると、まず声が聞こえて、それから振り向いて顔を見る。これはJカットそのものだ。人の話を聞きながら、ふと別のものに目をやっても、声は耳に入り続ける。これはLカットだ。\nストレートカットは、画と音が同時にぱちんと切り替わるので、場面の区切りがはっきりする。それはそれで役に立つ。でも、流れを止めたくない所では、ずらしたほうが、見る人は切れ目に気づかない。",
+   "fig": {
+    "cap": "音が先に入るのがJカット、画が先に移って音が残るのがLカット",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"160\" y=\"80\" font-size=\"20\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">Jカット</text><rect x=\"40\" y=\"100\" width=\"130\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"170\" y=\"100\" width=\"110\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"40\" y=\"146\" width=\"80\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"120\" y=\"146\" width=\"160\" height=\"36\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"80\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">画A</text><text x=\"230\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">画B</text><text x=\"70\" y=\"170\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音A</text><text x=\"210\" y=\"170\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音B</text><line x1=\"120\" y1=\"96\" x2=\"120\" y2=\"190\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"170\" y1=\"96\" x2=\"170\" y2=\"190\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"160\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">音が先に、次へ</text><text x=\"160\" y=\"250\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">呼ばれて、振り向く</text><text x=\"445\" y=\"80\" font-size=\"20\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">Lカット</text><rect x=\"320\" y=\"100\" width=\"80\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"400\" y=\"100\" width=\"160\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"320\" y=\"146\" width=\"130\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"450\" y=\"146\" width=\"110\" height=\"36\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"350\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">画A</text><text x=\"490\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">画B</text><text x=\"360\" y=\"170\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音A</text><text x=\"510\" y=\"170\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音B</text><line x1=\"400\" y1=\"96\" x2=\"400\" y2=\"190\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"450\" y1=\"96\" x2=\"450\" y2=\"190\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"445\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">画が先に、次へ</text><text x=\"445\" y=\"250\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">話を聞きながら目をやる</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ずらすと、切れ目に気づかれない</text></svg>"
+   }
+  },
+  {
+   "h": "Jカットで、次の場面を呼び込む",
+   "body": "Jカットは、次の場面への期待を作る。\nたとえば、クラブハウスで談笑している場面から、一番ホールのティーショットへ移るとする。ストレートカットなら、笑い声がぷつりと止まり、いきなりコースの画になる。Jカットにすると、まだ談笑の画が映っているうちに、風の音と、鳥の声と、素振りのひゅっという音が聞こえてくる。見る人は、あ、外に出るんだな、と体で感じる。そこで画が切り替わると、もう心の準備ができているので、移動がなめらかに感じられる。\nもっと短い単位でも使える。誰かがボールを打つ音を、打つ人の画より少しだけ先に聞かせる。カキン、という音に、見る人の注意が引き寄せられたところで、画を打つ人へ切り替える。\nJカットのずらし幅は、場面の変わり目なら一秒前後、会話の中なら数コマから半秒くらいが、よく使われる目安だ。ただし、決まった数字はない。前回の話のように、通して再生して、自分の呼吸に合うかで決める。音が早すぎると、見る人は、何の音だろう、と画を探して迷う。",
+   "fig": {
+    "cap": "次の場面の音を先に聞かせると、見る人の心の準備ができる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">場面の変わり目のJカット</text><rect x=\"50\" y=\"110\" width=\"280\" height=\"56\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"330\" y=\"110\" width=\"220\" height=\"56\" fill=\"#7FA86A\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"144\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">クラブハウスで談笑</text><text x=\"440\" y=\"144\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">一番ホール</text><rect x=\"50\" y=\"186\" width=\"200\" height=\"56\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"250\" y=\"186\" width=\"300\" height=\"56\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">笑い声</text><text x=\"445\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">風・鳥・素振りの音</text><line x1=\"250\" y1=\"100\" x2=\"250\" y2=\"250\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"330\" y1=\"100\" x2=\"330\" y2=\"250\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"290\" y=\"278\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">約1秒</text><text x=\"30\" y=\"144\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">画</text><text x=\"30\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">音</text></svg>"
+   }
+  },
+  {
+   "h": "Lカットで、気持ちを残す",
+   "body": "Lカットは、気持ちを残す。\nいちばんよく使うのは、会話の場面だ。Aさんが話している。話の途中で、画だけを聞いているBさんの顔に切り替える。Aさんの声は、そのまま続いている。見る人は、Aさんの話を聞きながら、それがBさんにどう届いているかを、表情で見ることになる。話の中身と、受け取る気持ちが、同時に伝わる。\nゴルフの動画なら、こうだ。出演者が、さっきのパットの悔しさを語っている。その声を残したまま、画を、カップの縁で止まったボールのリプレイに切り替える。言葉と画が重なると、悔しさは何倍にも伝わる。\nLカットには、もう一つの使い道がある。場面の終わりに、前の場面の声や音楽を少しだけ残したまま、画を次へ進めることだ。余韻を引きずりながら、次へ移れる。第19講で話した感情の基準で言えば、気持ちが高まった場面ほど、その気持ちを、ぷつりと切らずに、次の画の上まで運んであげたい。Lカットは、そのための橋だと思う。",
+   "fig": {
+    "cap": "声を残したまま聞く人の顔へ。話と気持ちが同時に伝わる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">会話のLカット</text><rect x=\"50\" y=\"110\" width=\"200\" height=\"56\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"250\" y=\"110\" width=\"300\" height=\"56\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"144\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">Aさん（話す）</text><text x=\"400\" y=\"144\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">Bさんの顔（聞く）</text><rect x=\"50\" y=\"186\" width=\"400\" height=\"56\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"450\" y=\"186\" width=\"100\" height=\"56\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"350\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">Aさんの声は続く</text><text x=\"500\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">次</text><line x1=\"250\" y1=\"100\" x2=\"250\" y2=\"250\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"30\" y=\"144\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">画</text><text x=\"30\" y=\"220\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">音</text><text x=\"300\" y=\"286\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">話の中身と、受け取る気持ちを同時に</text></svg>"
+   }
+  },
+  {
+   "h": "会話の編集は、音から組む",
+   "body": "JカットとLカットを使いこなすと、会話の編集のやり方そのものが変わる。画からではなく、音から組むようになる。\n手順はこうだ。まず、画のことはいったん忘れて、音だけで会話を組み立てる。言いよどみを切り、間を整え、話の順番を決める。目を閉じて聞いて、ラジオとして気持ちよく聞ければ、土台はできている。\n次に、その音の上に、画を乗せていく。話している人の顔を基本にしつつ、聞いている人の反応、手元のインサート、場所の引きの画を、音の切れ目とずらして差し込む。第17講で撮っておいた、聞いている顔の十秒が、ここで生きてくる。\nこの順番には、大きな利点がある。音の切れ目を画で隠せることだ。言葉を詰めた所は、そのままではジャンプカットになる。でも、そこにちょうど聞いている人の顔を重ねれば、見る人には、ただ相手の顔に切り替わっただけに見える。音はきれいにつながっていて、画も自然。会話の編集の多くは、この技でできている。",
+   "fig": {
+    "cap": "先に音で会話を組み、詰めた所を聞く人の顔で隠す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">会話は、音から組む</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音だけで</text><text x=\"118\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">会話を組む</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ラジオとして聞けるか</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">画を</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">乗せる</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">話す人の顔が基本</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">切れ目を</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">顔で隠す</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">詰めた所に反応の画</text></svg>"
+   }
+  },
+  {
+   "h": "音のつなぎ目を、きれいにする",
+   "body": "最後に、音をずらしたときの仕上げの話をしておく。\n音を途中で切ると、切れ目でぷつっという小さな雑音が出ることがある。これを防ぐには、切れ目に、ごく短いクロスフェードをかける。前の音が消えていくのと、次の音が入ってくるのを、数コマだけ重ねる方法だ。編集ソフトには、音の切れ目にまとめてクロスフェードをかける機能がある。\nそれから、場面によって、背景の音の質が変わることがある。風の強さ、空調の音、遠くの車の音。人の声だけをつないでも、後ろの音が切れ目でがらりと変わると、見る人はなんとなく違和感を覚える。そこで、第16講で録っておいた環境音を、場面の下にずっと敷いておく。後ろの音が一定になり、切れ目が溶ける。\nPremiereでは、映像と音声のつながりを一時的に外して、音だけを伸ばしたり縮めたりすれば、JカットもLカットも作れる。最初は少し面倒に感じるかもしれない。でも、慣れてしまうと、ストレートカットだけの編集には戻れなくなると思う。",
+   "fig": {
+    "cap": "切れ目には短いクロスフェード、下には環境音を敷く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音の仕上げ</text><rect x=\"60\" y=\"110\" width=\"250\" height=\"46\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"290\" y=\"110\" width=\"250\" height=\"46\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"3\"/><polyline points=\"270,110 330,156\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"3\"/><polyline points=\"270,156 330,110\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"185\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">声A</text><text x=\"415\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">声B</text><text x=\"300\" y=\"96\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">数コマ重ねる</text><rect x=\"60\" y=\"176\" width=\"480\" height=\"40\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"202\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">環境音を下にずっと敷く</text><text x=\"300\" y=\"268\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">後ろの音が一定なら、切れ目は溶ける</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "音が先に入るのがJカット、画が先に移って音が残るのがLカット。ずらすと切れ目に気づかれない",
+  "Jカットは次の場面への期待を作り、Lカットは気持ちを次の画まで運ぶ。幅は通して見て決める",
+  "会話は音だけで先に組み、詰めた所を聞く人の顔で隠す。切れ目には短いクロスフェードと環境音"
+ ],
+ "practice": {
+  "title": "一場面をJとLで組み直す",
+  "body": "自分の動画から、二人以上が話す場面を一分選ぶ。まず画を見ずに音だけで聞き、言いよどみと間を整える。次に、聞いている人の顔か手元の画を、Lカットで二か所に重ねる。場面の入りか出口に一か所、Jカットで次の場面の音を先に入れる。最後に、切れ目にクロスフェードをかけ、元の編集と見比べて、どちらが流れて見えるかを確かめる。"
+ },
+ "books": [
+  {
+   "title": "The Eye Is Quicker",
+   "who": "リチャード・ペパーマン",
+   "why": "JカットやLカットを含む、つなぎの技法を多くの映画の実例で解説した編集の手引き"
+  },
+  {
+   "title": "Audio Post Production for Television and Film",
+   "who": "ヒラリー・ワイアット、ティム・エイミス",
+   "why": "会話の編集、環境音の敷き方など、音の仕上げの実務を体系的に学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "Jカット",
+   "d": "次の場面の音を、画より先に聞かせるつなぎ方。編集画面で切れ目がJの形に見える。期待を作り、場面をなめらかにつなぐ。"
+  },
+  {
+   "w": "Lカット",
+   "d": "画を次へ切り替えても、前の場面の音を残すつなぎ方。切れ目がLの形に見える。会話や余韻に使う。"
+  },
+  {
+   "w": "ストレートカット",
+   "d": "画と音を同じ位置で切り替える、もっとも基本的なつなぎ方。区切りがはっきりする。"
+  },
+  {
+   "w": "クロスフェード",
+   "d": "前の音を小さくしながら次の音を大きくして、二つを短く重ねること。切れ目の雑音を防ぐ。"
+  }
+ ]
+}

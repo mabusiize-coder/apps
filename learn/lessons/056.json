@@ -1,0 +1,97 @@
+{
+ "no": 56,
+ "book": "video",
+ "n": 28,
+ "part": "第5部 YouTubeと実践",
+ "date": "2026-12-17",
+ "title": "素材から物語を見つける",
+ "kicker": "撮ったものの中から、一本の線を引く",
+ "lead": "撮影が終わると、手元には何時間もの素材が残る。その中には、一本の動画に使える数分間と、使わない何時間とが混ざっている。今日は、その山の中から物語を見つける方法を話す。まず全部の素材を見ること。次に、紙の上で構成を先に決める、ペーパー編集。そして、いちばん難しい、捨てる判断だ。ここができると、編集ソフトの前で迷う時間が、ぐっと減る。",
+ "review": [
+  {
+   "q": "動画の冒頭で約束をするとき、大きく分けてどんな二つの形があったか。",
+   "a": "結論を先に出す形と、謎を先に出す形。どちらも約束は必ず回収する。"
+  },
+  {
+   "q": "ジャンプカットでテンポを作るとき、詰める所と残す所は、何で分けるのだったか。",
+   "a": "情報だけの所は詰め、気持ちが動いている所や、見る人が受け取る時間が要る所は、間を残す。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "まず、全部見る",
+   "body": "編集の最初の仕事は、切ることではない。撮ったものを、全部見ることだ。\n面倒に思えるかもしれない。三時間の素材を全部見るには、三時間かかる。早送りしたくなる。でも、ここを飛ばすと、あとで必ず困る。いちばん良い一言が、カメラを止める直前の、何気ない場面に眠っていることは、珍しくないからだ。第17講で、録画を止めるのを少し待つと、素の一言が残る、と話した。その一言は、全部見た人にしか見つけられない。\n見るときは、メモを取る。何時何分何秒に、何が起きたか。誰が、どんな一言を言ったか。見ていて、心が動いた所には、印をつける。笑った、驚いた、胸が熱くなった。その印が、あとで物語の柱になる。\n編集ソフトには、素材にマーカーやメモをつける機能がある。それを使ってもいいし、紙に書いてもいい。大事なのは、見ながら、自分の心が動いた瞬間を、逃さず記録することだ。\nもう一つ、文字起こしも役に立つ。話が中心の素材なら、編集ソフトの文字起こし機能で、話した言葉を文字にしておくと、あとで言葉から場面を探せる。",
+   "fig": {
+    "cap": "全部見て、時刻と出来事を記録し、心が動いた所に印をつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">全部見て、記録する</text><rect x=\"60\" y=\"80\" width=\"480\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"100\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"140\" y=\"80\" width=\"40\" height=\"44\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"180\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"220\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"260\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"300\" y=\"80\" width=\"40\" height=\"44\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"340\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"380\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"420\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"460\" y=\"80\" width=\"40\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"500\" y=\"80\" width=\"40\" height=\"44\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"1\"/><text x=\"160\" y=\"160\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">12:05 打つ前の独り言</text><text x=\"160\" y=\"190\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">34:40 池ポチャ、絶叫</text><text x=\"160\" y=\"220\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">1:58:10 帰り道の本音</text><circle cx=\"140\" cy=\"155\" r=\"9\" fill=\"#E8452C\"/><circle cx=\"140\" cy=\"185\" r=\"9\" fill=\"#F4C744\"/><circle cx=\"140\" cy=\"215\" r=\"9\" fill=\"#E8452C\"/><text x=\"300\" y=\"272\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">心が動いた所が、物語の柱になる</text></svg>"
+   }
+  },
+  {
+   "h": "紙の上で、構成を決める",
+   "body": "全部見て、印がつけられたら、すぐに編集ソフトで組み始めたくなる。でも、その前に、紙の上で構成を決める。これを、ペーパー編集と呼ぶ。\nやり方は簡単だ。印をつけた場面を、一つずつ短い言葉にして、カードや付箋に書く。池ポチャで絶叫、帰り道の本音、というように。そして、そのカードを机の上に並べて、順番を考える。\n第3講で、構成の型を話した。始まりで問いを立て、途中で山と谷を作り、最後に答えを出す。カードを、その型にあてはめていく。どのカードが問いになるか。どれが山か。どれが答えか。\n紙の上なら、順番の入れ替えは一瞬だ。編集ソフトの上で同じことをすると、一回の入れ替えに何分もかかる。考えることと、作業することを分けるのが、ペーパー編集のいちばんの利点だ。\n並べてみると、足りないものも見えてくる。問いはあるのに、答えのカードがない。山が三つ続いて、谷がない。そういう穴は、素材のメモから探して埋めるか、ナレーションやテロップで補うかを決める。ここまで決めてから、編集ソフトを開く。",
+   "fig": {
+    "cap": "場面をカードにして、問い・山と谷・答えの型に並べる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ペーパー編集</text><rect x=\"40\" y=\"110\" width=\"118\" height=\"80\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"99\" y=\"155.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">池ポチャ</text><rect x=\"174\" y=\"110\" width=\"118\" height=\"80\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"233\" y=\"144.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">打つ前の</text><text x=\"233\" y=\"166.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">独り言</text><rect x=\"308\" y=\"110\" width=\"118\" height=\"80\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"367\" y=\"144.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">前半の</text><text x=\"367\" y=\"166.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">好スコア</text><rect x=\"442\" y=\"110\" width=\"118\" height=\"80\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"501\" y=\"144.96\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">帰り道の</text><text x=\"501\" y=\"166.56\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">本音</text><text x=\"99\" y=\"86\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">問い</text><text x=\"233\" y=\"86\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">山</text><text x=\"367\" y=\"86\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">谷</text><text x=\"501\" y=\"86\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">答え</text><text x=\"300\" y=\"262\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">考えることと、作業することを分ける</text></svg>"
+   }
+  },
+  {
+   "h": "物語の線を、一本引く",
+   "body": "カードを並べるとき、いちばん大事なのは、この動画は何の話か、を一行で言えることだ。\n素材が多いと、どれも面白く見えてくる。あの場面も、この場面も入れたい。でも、全部入れると、見る人は、結局何の話だったのか分からなくなる。だから、一本の線を引く。\nたとえば、ゴルフの一日を撮った素材があるとする。その中から引ける線は、いくつもある。初めて百を切るまでの話。新しいクラブを試す話。二人の友情の話。どれも素材の中にある。でも、一本の動画で選ぶのは、一つだけだ。\n線を決める手がかりは、二つある。一つは、撮る前の企画だ。第5講で決めた切り口を思い出す。もう一つは、全部見たときの、自分の心の動きだ。企画とは違うけれど、もっと強い線が、撮れていることがある。そのときは、迷わず線を引き直す。ドキュメンタリーの編集者は、よく、物語は撮影の現場ではなく、編集室で見つかる、と言う。\n線が決まったら、一行で書いて、机の前に貼っておく。迷ったときは、その一行に戻る。",
+   "fig": {
+    "cap": "素材の中に線は何本もある。一本の動画では、一本だけを選ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">物語の線を引く</text><circle cx=\"90\" cy=\"100\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"187\" cy=\"153\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"284\" cy=\"206\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"381\" cy=\"109\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"478\" cy=\"162\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"155\" cy=\"215\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"252\" cy=\"118\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"349\" cy=\"171\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"446\" cy=\"224\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"123\" cy=\"127\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"220\" cy=\"180\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"317\" cy=\"233\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"414\" cy=\"136\" r=\"10\" fill=\"#C9C2B6\"/><circle cx=\"91\" cy=\"189\" r=\"10\" fill=\"#C9C2B6\"/><polyline points=\"70,230 170,190 260,150 360,170 450,110 530,90\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"5\"/><polyline points=\"70,120 200,140 330,220 530,240\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><polyline points=\"70,170 250,110 400,250 530,170\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><text x=\"530\" y=\"76\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"end\">選んだ一本</text><text x=\"300\" y=\"290\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">何の話かを、一行で言えるか</text></svg>"
+   }
+  },
+  {
+   "h": "捨てる、という判断",
+   "body": "線が決まると、いちばん難しい仕事がやってくる。捨てることだ。\n線に関係しない場面は、どんなに面白くても、この動画からは外す。苦労して撮った場面、出演者が頑張ってくれた場面ほど、捨てるのはつらい。でも、見る人は、撮影の苦労を知らない。画面の中で、物語が進んでいるかどうかだけを感じている。\n捨てるかどうか迷ったら、二つのことを自分に聞く。この場面がなくなったら、物語は分からなくなるか。この場面は、線の上で、気持ちを一段動かしているか。どちらも違うなら、外す。\n同じ内容の場面が二つあるなら、強いほうだけを残す。良いショットが三回続いたら、二回目と三回目は、一回目の力を弱めてしまう。第20講で話した、密度の考え方だ。\nそして、捨てた場面は、消さずに別の箱に入れておく。その中から、ショート動画や、次の動画のちら見せ、おまけ映像が生まれることがある。この本の第30講で話すショート動画は、本編で捨てた一瞬が、主役になることも多い。捨てるのは、この一本からであって、世界からではない。",
+   "fig": {
+    "cap": "線に関係しない場面は外す。でも消さずに、別の箱へ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">捨てる判断</text><rect x=\"60\" y=\"90\" width=\"250\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"185\" y=\"80\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">この一本</text><rect x=\"80\" y=\"150\" width=\"44\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"136\" y=\"150\" width=\"44\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"192\" y=\"150\" width=\"44\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"248\" y=\"150\" width=\"44\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"320\" y1=\"165\" x2=\"364\" y2=\"165\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"370,165 360.996,169.35 360.996,160.65\" fill=\"#141414\"/><rect x=\"380\" y=\"90\" width=\"170\" height=\"150\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"465\" y=\"80\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">別の箱</text><rect x=\"398\" y=\"118\" width=\"38\" height=\"32\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"118\" width=\"38\" height=\"32\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"494\" y=\"118\" width=\"38\" height=\"32\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"398\" y=\"174\" width=\"38\" height=\"32\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"174\" width=\"38\" height=\"32\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"465\" y=\"268\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ショートやおまけに</text><text x=\"185\" y=\"268\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">線の上の場面だけ</text></svg>"
+   }
+  },
+  {
+   "h": "荒く、早く、最後まで",
+   "body": "ペーパー編集ができたら、編集ソフトで組み始める。ここでも、順番が大事だ。\n最初は、荒く、早く、最後までつなぐ。この最初の版を、ラフカットや、荒つなぎと呼ぶ。細かい間の調整も、テロップも、音楽も、まだ入れない。カードの順に、場面をつないでいくだけだ。\nなぜ最後まで急ぐのか。物語は、最後まで通して見ないと、良いかどうか分からないからだ。冒頭の三十秒を一日かけて磨いても、後半とつないだら、まるごと要らなくなることがある。映像の本の第27講で、冒頭は最後に作る、と話したのも同じ理由だ。\n荒つなぎができたら、通して見る。長すぎるのは当たり前だ。多くの場合、最初の版は、完成の一・五倍から二倍の長さになる。そこから、線に関係の薄い所を、さらに削っていく。\n通して見るときは、ペーパー編集のときに書いた一行を、もう一度確かめる。この動画は、その一行の話になっているか。なっていなければ、カードの順番に戻る。紙と画面を行き来しながら、物語を太くしていく。",
+   "fig": {
+    "cap": "細部の前に、最後までつなぐ。通して見て、一行に戻りながら削る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">素材から完成まで</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">全部見る</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><text x=\"95.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">印をつける</text><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ペーパー</text><text x=\"231.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">編集</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><text x=\"231.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">一行と型</text><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">荒く</text><text x=\"368.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">最後まで</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><text x=\"368.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ラフカット</text><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">通して見て</text><text x=\"504.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">削る</text><text x=\"504.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">一行に戻る</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "編集の最初の仕事は全部見ること。時刻と出来事を記録し、心が動いた所に印をつける",
+  "印をつけた場面をカードにして紙の上で構成を決める。何の話かを一行で言える一本の線を引く",
+  "線に関係しない場面は外して別の箱へ。荒く早く最後までつなぎ、通して見て一行に戻りながら削る"
+ ],
+ "practice": {
+  "title": "カード十枚で構成する",
+  "body": "手元の撮影素材を一本分選び、全部を見ながら、心が動いた場面を十か所メモする。それぞれを一言で付箋やカードに書き、机の上に並べて、問い・山と谷・答えの順に組んでみる。この動画は何の話かを一行で書き、その一行に関係しないカードを外す。外したカードの数と、残った順番を写真に撮って残しておく。"
+ },
+ "books": [
+  {
+   "title": "Documentary Storytelling",
+   "who": "シーラ・カラン・バーナード",
+   "why": "撮った素材から物語の線を見つけ、構成を組み立てる方法を、ドキュメンタリーの実例で学べる"
+  },
+  {
+   "title": "Cut by Cut",
+   "who": "ゲイル・チャンドラー",
+   "why": "素材の整理からラフカット、仕上げまで、編集の作業の流れを順を追って解説している"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ペーパー編集",
+   "d": "編集ソフトで組む前に、使う場面を紙やカードに書き出し、並べて構成を決める方法。"
+  },
+  {
+   "w": "ラフカット",
+   "d": "細部の調整をせずに、最後まで荒くつないだ最初の版。荒つなぎとも呼ぶ。"
+  },
+  {
+   "w": "文字起こし",
+   "d": "話した言葉を文字にしたもの。編集ソフトの機能で作れ、言葉から場面を探すのに使える。"
+  }
+ ]
+}

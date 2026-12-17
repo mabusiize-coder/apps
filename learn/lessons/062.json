@@ -1,0 +1,101 @@
+{
+ "no": 62,
+ "book": "video",
+ "n": 32,
+ "part": "第5部 YouTubeと実践",
+ "date": "2026-12-17",
+ "title": "編集を速くする仕組み",
+ "kicker": "考える時間を残すために、作業の時間を減らす",
+ "lead": "編集の時間の多くは、実は考えている時間ではない。素材を探す、同じ操作を繰り返す、前と同じテロップをもう一度作る。こうした作業の時間だ。今日は、その時間を減らす仕組みの話をする。決まったフォルダの形、手を止めないショートカット、そして、よく使うものを型にするテンプレートだ。速くなるのは、手を抜くためではない。浮いた時間を、考えることに使うためだ。",
+ "review": [
+  {
+   "q": "テロップが現れる動きには、三つのイージングのうちどれが向いていたか。",
+   "a": "イーズアウト。速く動き始めて、ゆっくり止まる。"
+  },
+  {
+   "q": "色の作業で、カットどうしを揃えるときは、どこから始めるのだったか。",
+   "a": "基準のカットを一つ決めて先に仕上げ、ほかのカットをそれに合わせる。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "フォルダの形を、決めておく",
+   "body": "編集を速くする最初の一歩は、編集ソフトを開く前にある。素材をどこに、どう置くかだ。\n撮影から帰ってきて、素材をパソコンのどこかに適当にコピーする。これを続けていると、三か月後には、あの動画の素材はどこだったか、探すだけで何十分もかかるようになる。\nだから、フォルダの形を一つ決めて、毎回同じように作る。たとえば、案件ごとに一つのフォルダを作り、その中を、撮影素材、音声、音楽と効果音、画像、編集データ、書き出し、の六つに分ける。名前の頭には、日付と案件名をつける。二〇二六年十二月十七日、チャンネル名、第三十回、のように。日付を頭にすると、並べたときに、自然と時間の順になる。\n撮影素材の中は、カメラごと、撮影日ごとに分ける。ファイルの名前は、カメラがつけた名前のまま変えない。編集ソフトとのつながりが切れるのを防ぐためだ。\nこの形を、空のフォルダのひな形として一つ保存しておく。新しい案件のたびに、それを複製して名前を変えるだけにする。考えなくても、毎回同じ場所に同じものが入る。",
+   "fig": {
+    "cap": "案件ごとに同じ形のフォルダを作る。ひな形を複製するだけにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">決まったフォルダの形</text><rect x=\"50\" y=\"74\" width=\"250\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"175\" y=\"99.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">20261217_案件名</text><text x=\"90\" y=\"140\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">01_撮影素材</text><text x=\"90\" y=\"168\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">02_音声</text><text x=\"90\" y=\"196\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">03_音楽と効果音</text><text x=\"90\" y=\"224\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">04_画像</text><text x=\"90\" y=\"252\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">05_編集データ</text><text x=\"90\" y=\"280\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">06_書き出し</text><line x1=\"70\" y1=\"114\" x2=\"70\" y2=\"280\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"70\" y1=\"135\" x2=\"84\" y2=\"135\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"70\" y1=\"163\" x2=\"84\" y2=\"163\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"70\" y1=\"191\" x2=\"84\" y2=\"191\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"70\" y1=\"219\" x2=\"84\" y2=\"219\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"70\" y1=\"247\" x2=\"84\" y2=\"247\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"70\" y1=\"275\" x2=\"84\" y2=\"275\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"360\" y=\"120\" width=\"190\" height=\"70\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"455\" y=\"149.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">空のひな形を</text><text x=\"455\" y=\"171.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">複製するだけ</text><line x1=\"355\" y1=\"155\" x2=\"306\" y2=\"155\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"300,155 309.004,150.65 309.004,159.35\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "手を、キーボードに置いたまま",
+   "body": "次は、編集ソフトの中での速さだ。いちばん効くのは、ショートカットを覚えることだ。\nマウスでメニューを開き、項目を選ぶ。一回あたりは数秒でも、一本の編集の中で、同じ操作を何百回も繰り返す。ショートカットにすると、その数秒が一瞬になり、何より、考えの流れが途切れない。\nまず覚えたいのは、再生の三つのキーだ。多くの編集ソフトで、Lで再生、Kで停止、Jで逆再生になっている。Lを二回押すと倍の速さ、三回押すとさらに速く進む。Kを押しながらJやLを押すと、一コマずつ動く。この三つで、素材を見る速さが、ぐっと上がる。\n次に、使う範囲を決めるキー。多くのソフトで、Iで始まりの点、Oで終わりの点を打てる。そして、カットを入れる、前後を詰める、といったよく使う操作のキーを、少しずつ足していく。\n一度に全部覚えようとしない。今週は三つ、と決めて、マウスに手が伸びそうになったら、キーで同じことができないか調べる。それを繰り返すと、一か月後には、手がほとんどキーボードから離れなくなる。",
+   "fig": {
+    "cap": "J・K・Lで素材を見る速さが変わる。IとOで範囲を決める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">まず覚えたいキー</text><rect x=\"110\" y=\"90\" width=\"74\" height=\"74\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"147\" y=\"136.36\" font-size=\"26\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">J</text><rect x=\"200\" y=\"90\" width=\"74\" height=\"74\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"237\" y=\"136.36\" font-size=\"26\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">K</text><rect x=\"290\" y=\"90\" width=\"74\" height=\"74\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"327\" y=\"136.36\" font-size=\"26\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">L</text><text x=\"147\" y=\"190\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">逆再生</text><text x=\"237\" y=\"190\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">停止</text><text x=\"327\" y=\"190\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">再生</text><rect x=\"110\" y=\"226\" width=\"74\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"147\" y=\"261.92\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">I</text><rect x=\"200\" y=\"226\" width=\"74\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"237\" y=\"261.92\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">O</text><text x=\"300\" y=\"260\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">始まりと終わりの点</text><text x=\"460\" y=\"128\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">二回で倍速</text></svg>"
+   }
+  },
+  {
+   "h": "よく使うものを、型にする",
+   "body": "三つ目は、テンプレートだ。毎回同じように作っているものは、型にして保存しておく。\nたとえば、テロップ。チャンネルごとに、書体、大きさ、色、ふちどり、出方の動きは、だいたい決まっているはずだ。それを毎回一から作るのは、時間の無駄であるうえに、少しずつずれていく原因にもなる。一度、きちんと作ったテロップを、テンプレートとして保存する。次からは、それを呼び出して文字を打ち替えるだけにする。第31講で決めた、テロップの動きの型も、ここに入れておく。\n編集データそのものを、型にすることもできる。オープニング、エンディング、よく使う効果音、音の大きさを整える設定。これらを入れた、空の編集データを一つ作っておき、新しい案件はそれを複製して始める。\nデザインの本の第25講で、Figmaのコンポーネントの話をした。一度作った部品を、何度も使い回す考え方だ。テンプレートは、映像の編集におけるコンポーネントだと言える。型があると、速くなるだけでなく、どの動画も同じ質で揃う。外注の編集者に頼むときも、型を渡せば、チャンネルの見た目を揃えてもらえる。",
+   "fig": {
+    "cap": "テロップ、オープニング、音の設定を型にして、呼び出して使う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">型にする</text><rect x=\"60\" y=\"90\" width=\"200\" height=\"150\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"160\" y=\"172.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">テンプレート</text><rect x=\"330\" y=\"80\" width=\"220\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"440\" y=\"107.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">テロップの型</text><rect x=\"330\" y=\"136\" width=\"220\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"440\" y=\"163.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">オープニング・エンディング</text><rect x=\"330\" y=\"192\" width=\"220\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"440\" y=\"219.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音の大きさの設定</text><line x1=\"266\" y1=\"165\" x2=\"319.936\" y2=\"106.414\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"324,102 321.101,111.571 314.701,105.679\" fill=\"#141414\"/><line x1=\"266\" y1=\"165\" x2=\"318.043\" y2=\"158.719\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"324,158 315.582,163.397 314.539,154.761\" fill=\"#141414\"/><line x1=\"266\" y1=\"165\" x2=\"319.417\" y2=\"210.128\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"324,214 314.315,211.512 319.929,204.866\" fill=\"#141414\"/><text x=\"300\" y=\"290\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">速くなり、どの動画も同じ質で揃う</text></svg>"
+   }
+  },
+  {
+   "h": "重い素材は、軽くして扱う",
+   "body": "編集が遅くなるもう一つの原因は、パソコンの重さだ。高画質の素材をそのまま編集すると、再生がかくかく止まり、そのたびに考えが途切れる。\nそこで使うのが、プロキシだ。プロキシとは、元の素材から作った、軽い代わりのファイルのことだ。編集のあいだは、この軽いファイルで作業し、書き出すときだけ、元の高画質の素材に戻す。多くの編集ソフトに、プロキシを自動で作り、切り替える機能がある。素材を読み込んだら、まずプロキシを作り始めて、その間に、素材を見る作業を進めるといい。\nもう一つ、大事な仕組みがある。バックアップだ。素材が一か所にしかないと、ディスクが壊れた瞬間に、撮影がまるごと消える。撮り直しのきかない撮影ほど、怖いことはない。\nよく言われる目安に、三、二、一の決まりがある。データを三つ持ち、そのうち二つは別の種類の記録先に置き、一つは別の場所に置く。たとえば、パソコンの中、外付けのディスク、そしてクラウド。撮影から帰ったら、まずこの三つにコピーしてから、カードを消す。この順番を、毎回同じにしておく。",
+   "fig": {
+    "cap": "編集は軽いプロキシで、書き出しは元の素材で。データは三つ、二種類、一つは別の場所",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">重さと、もしもに備える</text><rect x=\"50\" y=\"80\" width=\"160\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"130\" y=\"116.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">元の素材</text><line x1=\"216\" y1=\"110\" x2=\"258\" y2=\"110\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"264,110 254.996,114.35 254.996,105.65\" fill=\"#141414\"/><rect x=\"270\" y=\"80\" width=\"160\" height=\"60\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"350\" y=\"116.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">プロキシ</text><text x=\"500\" y=\"116\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">軽く編集</text><rect x=\"50\" y=\"200\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"125\" y=\"233.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">パソコン</text><rect x=\"230\" y=\"200\" width=\"150\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"305\" y=\"233.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">外付けディスク</text><rect x=\"410\" y=\"200\" width=\"150\" height=\"56\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"485\" y=\"233.76\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">クラウド</text><text x=\"300\" y=\"186\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">三つ・二種類・一つは別の場所</text></svg>"
+   }
+  },
+  {
+   "h": "速さは、考える時間のために",
+   "body": "最後に、なぜ速さを求めるのか、をもう一度確かめておく。\n編集の質を決めるのは、作業の速さではない。どこで切るか、何を残すか、どう並べるか。第19講で話したカットの判断や、第28講で話した物語の線を引く判断だ。こうした判断には、時間がかかる。何度も見返して、迷って、試して、また見返す時間だ。\nフォルダの形、ショートカット、テンプレート、プロキシ。今日話した仕組みはすべて、その考える時間を残すためのものだ。素材探しに三十分かかっていたのが一分になれば、二十九分を、冒頭の一案を増やすことに使える。\n仕組みは、一度に全部作らなくていい。次の一本で、困った所を一つだけ仕組みにする。素材を探して困ったら、フォルダの形を決める。同じテロップを三回作ったら、テンプレートにする。そうやって、一本ごとに一つずつ、仕組みを足していく。\n一年後には、自分だけの、速くて迷わない編集の流れができているはずだ。その流れの上でこそ、考える時間が、作品の質に変わっていく。",
+   "fig": {
+    "cap": "作業の時間を減らし、浮いた時間を判断に使う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">速さの使い道</text><text x=\"110\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">前</text><rect x=\"150\" y=\"80\" width=\"300\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"450\" y=\"80\" width=\"90\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"104\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作業</text><text x=\"495\" y=\"104\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">判断</text><text x=\"110\" y=\"180\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">後</text><rect x=\"150\" y=\"160\" width=\"110\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"260\" y=\"160\" width=\"280\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"205\" y=\"184\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作業</text><text x=\"400\" y=\"184\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">判断（考える時間）</text><text x=\"300\" y=\"256\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">困った所を、一本ごとに一つずつ仕組みにする</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "案件ごとに同じ形のフォルダを、ひな形の複製で作る。日付を頭にした名前で、素材の名前は変えない",
+  "J・K・L、I・Oなどのショートカットを週に三つずつ覚える。テロップや編集データはテンプレートにする",
+  "重い素材はプロキシで編集し、データは三・二・一でバックアップ。浮いた時間を判断に使う"
+ ],
+ "practice": {
+  "title": "自分のひな形を一つ作る",
+  "body": "今日、二つのひな形を作る。一つは、六つに分けた空の案件フォルダ。もう一つは、いちばんよく使うテロップを一つ、テンプレートとして編集ソフトに保存する。あわせて、まだ使っていないショートカットを三つ選んで紙に書き、モニターの横に貼る。次の編集でマウスに手が伸びたら、その紙を見る。"
+ },
+ "books": [
+  {
+   "title": "The Art of the Cut",
+   "who": "スティーブ・ハルフィッシュ",
+   "why": "第一線の編集者たちが、素材の整理や作業の進め方、判断の仕方を語ったインタビュー集"
+  },
+  {
+   "title": "はじめてのGTD ストレスフリーの整理術",
+   "who": "デビッド・アレン",
+   "why": "頭の中の作業を仕組みに預けて、考えることに集中するための整理の方法を学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ショートカット",
+   "d": "メニューを開かずに、キーを押すだけで操作を実行する方法。"
+  },
+  {
+   "w": "テンプレート",
+   "d": "よく使うテロップや編集データを、型として保存したもの。呼び出して使い回す。"
+  },
+  {
+   "w": "プロキシ",
+   "d": "元の素材から作った、軽い代わりのファイル。編集中だけ使い、書き出しでは元に戻す。"
+  },
+  {
+   "w": "バックアップ",
+   "d": "データが失われたときのために、別の場所に写しを持っておくこと。"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "no": 33,
+ "book": "design",
+ "n": 17,
+ "part": "第4部 色",
+ "date": "2026-12-17",
+ "title": "色の意味とブランド",
+ "kicker": "色は、言葉より先に話しかける",
+ "lead": "ここまで、色を調子と量で考えてきた。今日は、色が持つ意味の話をしたい。赤を見ると、人は何かを感じる。急ぎ、熱、危険、食欲。青を見ると、落ち着きや信頼を感じる。こうした連想は、見る人が文字を読むより先に、そっと心に届く。だから、色を選ぶことは、言葉を選ぶことに近い。ただし、色の意味は世界共通の辞書ではない。国や業界、そしてその会社の歴史によって変わる。今日は、色の連想、文脈、そしてブランドの色の三つを順に見ていく。",
+ "review": [
+  {
+   "q": "配色の三つの役割と、その量の目安は。",
+   "a": "ベース・メイン・アクセントで、およそ70・25・5。アクセントは一色だけにする。"
+  },
+  {
+   "q": "余白の量に迷ったときの目安は。余白が多いと、どんな印象になるのだったか。",
+   "a": "迷ったら1.5倍。余白が多いほど落ち着いて、高級に見える。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "色には、連想がついてくる",
+   "body": "色には、多くの人が共通して思い浮かべるものがある。これを色の連想という。\n赤は、火や血の色だ。熱さ、情熱、興奮、そして危険や禁止を連想させる。食べ物の看板に赤や橙が多いのは、食欲を思わせるからだと言われる。青は、空や水の色。冷静、清潔、信頼、誠実。銀行や保険、病院のロゴに青が多いのは偶然ではないと思う。緑は、木や草の色で、自然、安全、健康、安心。非常口の案内が緑なのも、その連想を使っている。黄色は、光の色で、明るさ、楽しさ、そして注意。踏切や工事の看板が黄色と黒なのは、遠くからでも目に入り、注意を引くからだ。黒は、重さ、強さ、高級感。白は、清潔、始まり、何もないこと。\nこうした連想は、見る人が一秒も考えないうちに届く。言い換えると、色を選び間違えると、言葉では明るいことを言っているのに、色が暗い声で話してしまう。内容と色の声が合っているかを、まず確かめたい。",
+   "fig": {
+    "cap": "色はそれぞれ、見る人が考える前に、ある気分を連れてくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色の連想</text><rect x=\"40\" y=\"90\" width=\"96\" height=\"96\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"88\" y=\"144.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">赤</text><rect x=\"146\" y=\"90\" width=\"96\" height=\"96\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"194\" y=\"144.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">青</text><rect x=\"252\" y=\"90\" width=\"96\" height=\"96\" fill=\"#2E7D4F\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"144.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">緑</text><rect x=\"358\" y=\"90\" width=\"96\" height=\"96\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"406\" y=\"144.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">黄</text><rect x=\"464\" y=\"90\" width=\"96\" height=\"96\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"512\" y=\"144.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">黒</text><text x=\"88\" y=\"218\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">熱・急ぎ</text><text x=\"194\" y=\"218\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">信頼・冷静</text><text x=\"300\" y=\"218\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">自然・安全</text><text x=\"406\" y=\"218\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">注意・明るい</text><text x=\"512\" y=\"218\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">強さ・高級</text><text x=\"88\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">食欲・危険</text><text x=\"194\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">清潔</text><text x=\"300\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">安心・健康</text><text x=\"406\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">楽しさ</text><text x=\"512\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">重さ</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">内容と、色の声が合っているか</text></svg>"
+   }
+  },
+  {
+   "h": "同じ色でも、場所で意味が変わる",
+   "body": "ただし、連想は、いつでもどこでも同じではない。\nたとえば白。日本や西洋では、花嫁の色であり、清らかさの色だ。一方で、東アジアの一部では、伝統的に喪の色としても使われてきた。赤は、中国では祝いと幸運の色として特に好まれる。同じ色が、国が変われば、まったく違う顔を見せる。\n業界の中でも、色の意味は育っていく。金融の世界の青、環境や健康の分野の緑、安売りの店の赤と黄色。長い年月のあいだに、多くの会社が同じような色を使ったので、見る人の頭に、この業界ならこの色、という地図ができている。\nこの地図は、二通りに使える。一つは、地図に合わせること。ひと目でその業界らしく見え、安心してもらえる。もう一つは、わざと外すこと。みんなが青い業界で、あえて橙を選ぶと、それだけで目立つ。ただし、外すなら、なぜ外すのかを言えるようにしておく。理由のない外し方は、ただの間違いに見えてしまう。",
+   "fig": {
+    "cap": "業界の色の地図に合わせると安心、外すと目立つ。外すなら理由を",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">文脈で、意味が変わる</text><text x=\"300\" y=\"90\" font-size=\"18\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">みんなが青い業界で</text><circle cx=\"120\" cy=\"160\" r=\"24\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"160\" r=\"24\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"160\" r=\"24\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"160\" r=\"24\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"160\" r=\"24\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"470\" cy=\"160\" r=\"24\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"400\" y=\"218\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">外すと、目立つ</text><rect x=\"110\" y=\"244\" width=\"180\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"200\" y=\"274.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">合わせる＝安心</text><rect x=\"310\" y=\"244\" width=\"180\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"400\" y=\"274.12\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">外す＝理由が要る</text></svg>"
+   }
+  },
+  {
+   "h": "ゴルフの画面は、もともと緑と青",
+   "body": "翔太さんの仕事に近い例で考えてみる。ゴルフの動画は、画面のほとんどが芝の緑と空の青だ。つまり、ゴルフという業界の色の地図は、最初から緑と青で塗られている。\nここで、サムネイルの文字や帯にも緑を使うと、どうなるか。写真と溶けて、目に入らない。しかも、ほかのゴルフの動画も同じように緑だらけなので、一覧の中で埋もれる。\nだから、ゴルフの動画では、緑や青から離れた色が効く。赤、黄色、橙、あるいは白と黒の強い組み合わせ。前回話した補色の考え方で言えば、緑の向かい側にある赤や赤紫は、芝の上で特によく立つ。\nただ、ここで一つ気をつけたい。赤は、危険や失敗の連想も持っている。スコアが悪かった回、池に落ちた回のように、悔しさを出したい場面では赤が合う。一方で、明るく楽しい回なら、黄色や橙のほうが気分に合うかもしれない。目立つかどうかと、気分が合うかどうか。この二つを両方見て、色を選ぶのがいいと思う。",
+   "fig": {
+    "cap": "芝と空の上では、緑や青から離れた色が立つ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ゴルフの画面で、色を選ぶ</text><rect x=\"60\" y=\"80\" width=\"480\" height=\"170\" fill=\"#7FA86A\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"80\" width=\"480\" height=\"62\" fill=\"#A9C6E8\"/><rect x=\"60\" y=\"80\" width=\"480\" height=\"170\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"90\" y=\"170\" width=\"170\" height=\"52\" fill=\"#3E8A4F\"/><text x=\"175\" y=\"203.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ナイスイン</text><rect x=\"330\" y=\"170\" width=\"170\" height=\"52\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"415\" y=\"203.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ナイスイン</text><text x=\"175\" y=\"280\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">緑の文字は溶ける</text><text x=\"415\" y=\"280\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">離れた色が立つ</text></svg>"
+   }
+  },
+  {
+   "h": "ブランドの色は、育てるもの",
+   "body": "会社やチャンネルが、いつも同じ色を使い続けると、その色はやがて名前の代わりになる。赤い缶を見ただけで、ある飲み物を思い出す。水色の小さな箱を見ただけで、ある宝石店を思い出す。これがブランドカラーだ。\n日本でも、二〇一五年から、色そのものを商標として登録できるようになった。色が、それだけで誰の物かを示す力を持ちうる、ということだ。\nブランドの色は、一日ではできない。何度も同じ色に出会ううちに、見る人の頭の中で、色と名前が結びついていく。第5講で話した反復が、ここでいちばん大きな力になる。\nだから、ブランドの色は、決めたら簡単に変えない。サムネイルを作るたびに、今回は紫、次は緑、と変えていると、何年続けても色は育たない。逆に、同じ黄色を三年使い続けたチャンネルは、一覧に並んだときに、それだけで見つけてもらえる。\n決めるときは、三つを見る。内容の気分に合うか。業界の中で埋もれないか。そして、何年使っても飽きないか。",
+   "fig": {
+    "cap": "同じ色に何度も出会うと、色が名前の代わりになる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ブランドカラーの育ち方</text><rect x=\"70\" y=\"110\" width=\"80\" height=\"46\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"165\" y=\"110\" width=\"80\" height=\"46\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"260\" y=\"110\" width=\"80\" height=\"46\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"355\" y=\"110\" width=\"80\" height=\"46\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"450\" y=\"110\" width=\"80\" height=\"46\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"110\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">#1</text><text x=\"205\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">#2</text><text x=\"300\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">#3</text><text x=\"395\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">#4</text><text x=\"490\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">#5</text><line x1=\"70\" y1=\"190\" x2=\"524\" y2=\"190\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"530,190 520.996,194.35 520.996,185.65\" fill=\"#141414\"/><text x=\"300\" y=\"222\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じ色を、何本も、何年も</text><text x=\"300\" y=\"266\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">決める基準：気分に合う・埋もれない・飽きない</text></svg>"
+   }
+  },
+  {
+   "h": "色の意味を、言葉で書いておく",
+   "body": "最後に、実務のやり方を一つ。ブランドの色を決めたら、その色を何に使い、何に使わないかを、言葉で書いておく。\nたとえば、こうだ。チャンネルの色は黄色。サムネイルのいちばん大事な一語と、動画の中の強調の文字にだけ使う。悲しい場面や、謝罪の場面には使わない。赤は、ミスや失敗の場面だけ。青は使わない。芝と空に溶けるから。\nこう書いておくと、三つのいいことがある。一つ目、自分が迷わない。二つ目、外注の編集者やデザイナーに、そのまま渡せる。第7講で話した決めごと表に、一行足すだけでいい。三つ目、色の意味が、見る人の中で混ざらない。黄色が出たら大事な所、赤が出たら失敗だ、と見る人が自然に覚えてくれる。\n色の連想は、世の中が作ったものだ。でも、ブランドの色の意味は、自分で作れる。毎回同じ意味で使い続けると、色はそのチャンネルだけの言葉になっていくのだと思う。",
+   "fig": {
+    "cap": "色ごとに、使う場面と使わない場面を言葉で決める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色の決めごと表</text><rect x=\"50\" y=\"80\" width=\"110\" height=\"56\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"105\" y=\"115.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">黄</text><text x=\"180\" y=\"104\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">使う：大事な一語・強調</text><text x=\"180\" y=\"128\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">使わない：悲しい場面</text><rect x=\"50\" y=\"156\" width=\"110\" height=\"56\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"105\" y=\"191.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">赤</text><text x=\"180\" y=\"180\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">使う：ミス・失敗の場面</text><text x=\"180\" y=\"204\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"start\">使わない：ふつうの強調</text><rect x=\"50\" y=\"232\" width=\"110\" height=\"56\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"105\" y=\"267.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">青</text><text x=\"180\" y=\"256\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">使わない：芝と空に溶ける</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "色には連想がある。赤は熱と危険、青は信頼、緑は安心、黄は注意。内容の気分と色の声を合わせる",
+  "色の意味は国と業界の文脈で変わる。地図に合わせれば安心、外せば目立つ。外すなら理由を持つ",
+  "ブランドの色は同じ意味で使い続けて育てる。何に使い、何に使わないかを言葉で書いておく"
+ ],
+ "practice": {
+  "title": "チャンネルの色の決めごと",
+  "body": "自分が関わるチャンネルのサムネイルを十枚並べ、使われている色を書き出す。いちばん多く使われている色が、内容の気分に合っているか、芝と空の中で埋もれていないかを見る。そのうえで、チャンネルの色を一つ決め、使う場面と使わない場面を三行ずつ書く。書いたものを、外注の編集者に渡せる形でメモに残す。"
+ },
+ "books": [
+  {
+   "title": "色の知識 名画の色・歴史の色・国の色",
+   "who": "城一夫",
+   "why": "色が国や時代によって違う意味を持ってきたことを、豊富な図版でたどれる"
+  },
+  {
+   "title": "Designing Brand Identity",
+   "who": "アリーナ・ウィーラー",
+   "why": "ブランドの色をどう決め、どう使い続けるかを、多くの実例とともに解説した定番"
+  }
+ ],
+ "terms": [
+  {
+   "w": "色の連想",
+   "d": "ある色を見たときに、多くの人が共通して思い浮かべるもの。赤なら火や情熱、青なら空や信頼など。"
+  },
+  {
+   "w": "ブランドカラー",
+   "d": "会社や商品、チャンネルを表す決まった色。使い続けると、色を見ただけで名前を思い出してもらえる。"
+  },
+  {
+   "w": "商標",
+   "d": "自分の商品やサービスを、ほかと区別するための目印。名前やロゴのほか、日本では2015年から色や音も登録できる。"
+  }
+ ]
+}

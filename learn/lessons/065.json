@@ -1,0 +1,93 @@
+{
+ "no": 65,
+ "book": "video",
+ "n": 35,
+ "part": "第6部 プロとして",
+ "date": "2026-12-17",
+ "title": "名作から学ぶ分析法",
+ "kicker": "楽しむ目から、分解する目へ",
+ "lead": "映像がうまくなるいちばんの近道の一つは、優れた映像を、たくさん、深く見ることだ。でも、ただ楽しんで見ているだけでは、技は自分の中に入ってこない。今日は、映画やCM、好きなYouTubeの動画を分解して、自分の技にする方法を話す。音を消して見ること、カットを数えること、ショットを書き出すこと、そして一つの場面を自分で再現することだ。デザインの本の第3講で話した、分解して盗む、の映像版だ。",
+ "review": [
+  {
+   "q": "修正の指示を受け取ったら、直し始める前に何をするのだったか。",
+   "a": "すべての指示を時刻つきで一つの表にまとめ、必ず直す・提案・相談に分ける。"
+  },
+  {
+   "q": "ショート動画のループとは、どんな作り方だったか。",
+   "a": "最後のコマが最初のコマに自然につながるように作り、くり返し見てもらう。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "一回目は楽しみ、二回目から分解する",
+   "body": "分析する、というと、最初から身構えて見たくなる。でも、一回目は、ただ楽しんで見るのがいい。\n理由は、一回目にしか分からないことがあるからだ。どこで笑ったか。どこで息をのんだか。どこで、少し退屈したか。初めて見る人としての心の動きは、二回目には、もう戻ってこない。だから、一回目は楽しみながら、見終わったら、心が動いた所だけをメモしておく。第28講で、素材を全部見て、心が動いた所に印をつける、と話した。それと同じだ。\n二回目からが、分解の時間だ。今度は、心が動いた所を中心に、なぜ動いたのかを探しにいく。何が、どの順番で、どれくらいの長さで見せられていたのか。音は何が鳴っていたのか。\n分析する作品は、自分が好きなものを選ぶといい。好きなものなら、何度見ても飽きない。そして、自分が作りたい方向に近いものを選ぶ。ゴルフの動画を作りたいなら、スポーツ中継、スポーツのドキュメンタリー、人気のゴルフチャンネル。ジャンルの外からも、一本は選ぶ。映画やCMの技が、思いがけない新しさを運んでくれる。",
+   "fig": {
+    "cap": "一回目は楽しんで心の動きを記録し、二回目からその理由を探す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見る順番</text><rect x=\"60\" y=\"90\" width=\"220\" height=\"100\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"134.33\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一回目</text><text x=\"170\" y=\"158.63\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">楽しんで見る</text><line x1=\"286\" y1=\"140\" x2=\"308\" y2=\"140\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,140 304.996,144.35 304.996,135.65\" fill=\"#141414\"/><rect x=\"320\" y=\"90\" width=\"220\" height=\"100\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"134.33\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">二回目から</text><text x=\"430\" y=\"158.63\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">分解する</text><text x=\"170\" y=\"220\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">心が動いた所をメモ</text><text x=\"430\" y=\"220\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">なぜ動いたのかを探す</text><text x=\"300\" y=\"278\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">好きなもの、作りたい方向のもの、ジャンルの外を一本</text></svg>"
+   }
+  },
+  {
+   "h": "音を消して見る",
+   "body": "分解の最初の方法は、音を消して見ることだ。\n音があると、私たちは、話の内容や音楽に引っぱられて、画をよく見ていない。音を消すと、急に、画が語っていることが見えてくる。人物はどこに置かれているか。カメラは寄っているか、引いているか。動いているか、止まっているか。光はどちらから来ているか。\n第11講の構図、第12講のレンズと画角、第13講のカメラワーク、第14講の光。この本で学んだ言葉を使って、一つ一つの画を説明してみる。たとえば、この場面では、主人公はずっと画面の左端に置かれ、右側に大きな空きがある。孤独を感じさせるためかもしれない。そんなふうに、画の判断と、その意味を言葉にする。\n逆に、画を消して、音だけを聞くのも効く。第33講で、自分の作品を音だけで確かめる、と話した。名作の音だけを聞くと、音楽が入る瞬間、消える瞬間、効果音の置き方、静けさの使い方が、はっきり分かる。\n音と画を分けると、一つの場面が、どれほど多くの判断でできているかに驚くはずだ。その判断の一つ一つが、盗める技だ。",
+   "fig": {
+    "cap": "音を消すと画の判断が、画を消すと音の判断が見えてくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">分けて見る</text><rect x=\"60\" y=\"86\" width=\"220\" height=\"70\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"127.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">音を消して見る</text><rect x=\"320\" y=\"86\" width=\"220\" height=\"70\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"127.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">画を消して聞く</text><text x=\"170\" y=\"188\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">構図・画角</text><text x=\"170\" y=\"214\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">カメラの動き</text><text x=\"170\" y=\"240\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">光の向き</text><text x=\"430\" y=\"188\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">音楽の入りと抜け</text><text x=\"430\" y=\"214\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">効果音の置き方</text><text x=\"430\" y=\"240\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">静けさの使い方</text><text x=\"300\" y=\"296\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">判断の一つ一つが、盗める技</text></svg>"
+   }
+  },
+  {
+   "h": "カットを、数える",
+   "body": "次の方法は、カットを数えることだ。\nやり方は簡単だ。一分間を決めて、その間に何回カットが変わるかを数える。指を折るか、紙に線を引く。六十秒を、カットの数で割ると、一つのカットの平均の長さが出る。これを平均ショット長と呼ぶ。\nこれを、いくつかの場面でやってみる。すると、同じ作品の中でも、カットの長さが大きく変わることが分かる。追いかける場面では、一つのカットが一、二秒と短い。静かに話す場面では、十秒を超えることもある。第20講で、テンポとは密度の配り方だ、と話した。カットの長さを数えると、その配り方が、数字として見える。\n数えた結果を、時間の順に並べて、簡単なグラフにしてみるといい。作品全体のテンポの波が見えてくる。山と谷が、どこにどう置かれているか。第3講で話した構成の型と、重ねて見ることもできる。\nそして、自分の動画でも、同じように数えてみる。名作と比べて、自分の動画は、どこが単調で、どこが速すぎるのか。数字で比べると、感覚だけでは気づけなかった違いが見えてくる。",
+   "fig": {
+    "cap": "一分間のカットの数を数え、場面ごとに並べるとテンポの波が見える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一分間のカットの数（例）</text><text x=\"150\" y=\"106\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">追いかける</text><rect x=\"160\" y=\"80\" width=\"370\" height=\"40\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"538\" y=\"106\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">30回</text><text x=\"150\" y=\"158\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">会話</text><rect x=\"160\" y=\"132\" width=\"98.6667\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"266.667\" y=\"158\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">8回</text><text x=\"150\" y=\"210\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">静かな場面</text><rect x=\"160\" y=\"184\" width=\"49.3333\" height=\"40\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"217.333\" y=\"210\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">4回</text><text x=\"150\" y=\"262\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">山場</text><rect x=\"160\" y=\"236\" width=\"271.333\" height=\"40\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"439.333\" y=\"262\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">22回</text></svg>"
+   }
+  },
+  {
+   "h": "ショットを、書き出す",
+   "body": "もう一歩深く分解するなら、一つの場面のショットを、すべて書き出す。\n一分か二分ほどの、心が動いた場面を選ぶ。そして、一つのカットごとに、止めながら、次のことを書いていく。何秒から何秒か。何が写っているか。ショットの大きさは、引きか、寄りか。カメラは動いているか。音は何が鳴っているか。\n書き出してみると、驚くことが多い。一つの何気ない会話の場面に、二十以上のカットが使われていた。いちばん大事な台詞の瞬間だけ、カメラが話す人ではなく、聞く人に向いていた。音楽は、台詞の直前に、すっと消えていた。\n第29講で、出来事より反応の顔が感情を決める、と話した。書き出すと、名作の編集者が、どこで反応を見せ、どこで出来事を見せているかが、手に取るように分かる。第21講のJカット、Lカットも、書き出すとたくさん見つかる。\n書き出したものは、捨てずにとっておく。十本分たまると、それは、自分だけの編集の教科書になる。CMは、十五秒や三十秒の中に判断が詰まっているので、書き出しの練習にとくに向いている。",
+   "fig": {
+    "cap": "カットごとに、時刻・写っているもの・大きさ・動き・音を書く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ショットの書き出し</text><rect x=\"50\" y=\"74\" width=\"500\" height=\"36\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"100\" y=\"98\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">時刻</text><text x=\"220\" y=\"98\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">写っているもの</text><text x=\"350\" y=\"98\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">大きさ</text><text x=\"420\" y=\"98\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">動き</text><text x=\"495\" y=\"98\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">音</text><rect x=\"50\" y=\"110\" width=\"500\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"100\" y=\"136\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">0:00</text><text x=\"220\" y=\"136\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">二人が座る</text><text x=\"350\" y=\"136\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"420\" y=\"136\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">なし</text><text x=\"495\" y=\"136\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">雨</text><rect x=\"50\" y=\"150\" width=\"500\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"100\" y=\"176\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">0:04</text><text x=\"220\" y=\"176\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">話す人</text><text x=\"350\" y=\"176\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">寄り</text><text x=\"420\" y=\"176\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">なし</text><text x=\"495\" y=\"176\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">声</text><rect x=\"50\" y=\"190\" width=\"500\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"100\" y=\"216\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">0:07</text><text x=\"220\" y=\"216\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">聞く人</text><text x=\"350\" y=\"216\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">寄り</text><text x=\"420\" y=\"216\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">なし</text><text x=\"495\" y=\"216\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">声</text><rect x=\"50\" y=\"230\" width=\"500\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"100\" y=\"256\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">0:11</text><text x=\"220\" y=\"256\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">手元</text><text x=\"350\" y=\"256\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">寄り</text><text x=\"420\" y=\"256\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">少し</text><text x=\"495\" y=\"256\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">静か</text><text x=\"300\" y=\"300\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">十本たまると、自分だけの教科書になる</text></svg>"
+   }
+  },
+  {
+   "h": "一つの場面を、再現する",
+   "body": "分析のいちばん深い方法は、一つの場面を、自分で再現してみることだ。\nデザインの本で、模写が手を育てる、と話した。映像の模写が、再現だ。書き出したショットの表をもとに、同じ構図、同じ長さ、同じ順番で、自分で撮って、つないでみる。人物も場所も、身近なもので構わない。家族に座ってもらう、近所の公園で撮る。\n再現してみると、見ているだけでは分からなかったことが、次々に出てくる。この寄りのショットは、思ったよりカメラを近づけないと撮れない。この会話のリズムは、間を一コマずらすだけで崩れる。名作の判断が、どれほど細かいかを、体で知ることになる。\nそして、再現したものと、元の場面を並べて見比べる。どこが違うか。なぜ、自分のほうは弱いのか。その違いが、次に学ぶべきことだ。\n再現は、長い場面でなくていい。三十秒の場面一つで十分だ。月に一つ再現するだけでも、一年で十二の名場面の技が、自分の手に入る。名作は、映像の先生だ。授業料は、見る時間と、試してみる手間だけだ。",
+   "fig": {
+    "cap": "書き出しをもとに再現し、元の場面と並べて違いを探す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">再現の手順</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">書き出す</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><text x=\"95.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ショットの表</text><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じように</text><text x=\"231.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">撮る</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><text x=\"231.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">身近な人と場所</text><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じように</text><text x=\"368.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">つなぐ</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><text x=\"368.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">長さと順番</text><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">並べて</text><text x=\"504.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">比べる</text><text x=\"504.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">違いが次の課題</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "一回目は楽しんで心の動きを記録し、二回目から分解する。好きなもの、作りたい方向のものを選ぶ",
+  "音を消して画の判断を、画を消して音の判断を見る。一分間のカットを数えてテンポの波を数字にする",
+  "心が動いた場面のショットを書き出し、同じように撮ってつないで再現し、元と並べて違いを探す"
+ ],
+ "practice": {
+  "title": "三十秒を書き出す",
+  "body": "好きな映画、CM、YouTubeの動画から、心が動いた三十秒の場面を一つ選ぶ。まず音を消して一度見て、気づいた画の判断を三つメモする。次に、カットごとに、時刻・写っているもの・大きさ・動き・音の五つを表に書き出す。カットの数と、一つあたりの平均の長さを計算し、自分の最近の動画の同じくらいの場面と比べる。"
+ },
+ "books": [
+  {
+   "title": "フィルム・アート 映画芸術入門",
+   "who": "デヴィッド・ボードウェル、クリスティン・トンプソン",
+   "why": "構図、編集、音など、映画がどう組み立てられているかを分解して見るための言葉と方法を、体系的に学べる"
+  },
+  {
+   "title": "映画術 ヒッチコック／トリュフォー",
+   "who": "フランソワ・トリュフォー",
+   "why": "名監督が自作の場面を一つずつ、なぜそう撮りそうつないだのかを語っている。分解の手本になる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ショット",
+   "d": "カメラが回り始めてから止まるまで、または編集で切ってからつなぐまでの、一続きの画。"
+  },
+  {
+   "w": "平均ショット長",
+   "d": "ある時間を、その中のカットの数で割った、一つのショットの平均の長さ。テンポを比べる目安になる。"
+  }
+ ]
+}

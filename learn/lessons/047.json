@@ -1,0 +1,101 @@
+{
+ "no": 47,
+ "book": "design",
+ "n": 24,
+ "part": "第6部 Webデザイン",
+ "date": "2026-12-17",
+ "title": "UXと情報設計",
+ "kicker": "迷わせない地図を、先に描く",
+ "lead": "Webのデザインというと、画面の見た目を思い浮かべる人が多い。けれど、使いやすいサイトの多くは、見た目を作る前に、もう一つの設計を終えている。どんな情報を、どうまとめ、どの順番で、どの道を通って見せるか。いわば、建物の間取りだ。間取りが悪い家は、どんなに壁紙がきれいでも住みにくい。今日は、使う人の目的から始めること、迷わないナビゲーション、そしてフォームの減らし方を話す。",
+ "review": [
+  {
+   "q": "ブレイクポイントは、何を見て決めるのがいいのだったか。",
+   "a": "機種の画面幅ではなく中身。広げていって、間延びしたり一行が長くなりすぎたりした所で組み替える。"
+  },
+  {
+   "q": "色の見え方の違いに備えて、グラフなどで何をするのだったか。",
+   "a": "色だけで区別させず、線の形や記号やラベルなど、もう一つの手がかりを足す。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "使う人の目的から、始める",
+   "body": "サイトを作るとき、作る側はつい、自分たちが伝えたいことから並べ始める。会社の紹介、理念、歴史、そしてようやくサービスの話。でも、使う人は、会社の歴史を知りたくて来たわけではない。料金を知りたい、予約したい、問い合わせたい。何かの用事を済ませに来ている。\nだから、設計は、使う人の目的を書き出すことから始める。このサイトに来る人は、誰で、何をしに来るのか。たとえば、ゴルフの撮影を請け負う会社のサイトなら、こうなる。料金の目安を知りたい人。過去の作品を見たい人。撮影を相談したい人。すでに依頼していて、日程を確かめたい人。\n書き出したら、多い順、大事な順に並べる。いちばん多い目的が、いちばん少ない手間で済むようにする。トップページから、料金にも、作品にも、相談にも、一回か二回押せばたどり着けるか。\n第1講で、作る前に、誰に、何を伝えて、どうしてほしいかを一行で書く、と話した。サイトでは、それが使う人の人数分ある。その一行一行が、間取りの設計図になる。",
+   "fig": {
+    "cap": "作る側の言いたい順ではなく、使う人の目的の多い順に道を作る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目的から始める</text><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">作る側の順</text><rect x=\"70\" y=\"100\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"124.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">会社紹介</text><rect x=\"70\" y=\"146\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"170.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">理念・歴史</text><rect x=\"70\" y=\"192\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"216.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サービス</text><rect x=\"70\" y=\"238\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"262.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">料金</text><text x=\"450\" y=\"84\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">使う人の目的の順</text><rect x=\"370\" y=\"100\" width=\"160\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"124.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">料金を知りたい</text><rect x=\"370\" y=\"146\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"170.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作品を見たい</text><rect x=\"370\" y=\"192\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"216.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">相談したい</text><rect x=\"370\" y=\"238\" width=\"160\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"262.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">日程を確かめる</text><line x1=\"250\" y1=\"170\" x2=\"344\" y2=\"170\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"350,170 340.996,174.35 340.996,165.65\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "情報を、まとめて名前をつける",
+   "body": "目的が分かったら、次は、情報をまとめる。ページがたくさんあるとき、それをいくつかの箱に分けて、箱に名前をつける作業だ。これを情報設計という。\nまとめ方のこつは、作る側の組織の分け方ではなく、使う人の頭の中の分け方に合わせることだ。会社の中では、撮影部と編集部が別でも、使う人にとっては、どちらも、頼めること、という一つの箱かもしれない。\n使う人の頭の中を知る方法に、カード分類という簡単なやり方がある。ページの名前を一枚ずつカードに書き、何人かに、似たものどうしをまとめてもらう。そして、そのまとまりに、自分で名前をつけてもらう。人によって分け方が違えば、それも大事な手がかりになる。\n箱の名前、つまりメニューの言葉も大切だ。ソリューション、サービス案内、というような、どこにでも当てはまる言葉は、中に何があるか想像できない。料金、作品、相談する、のように、押したら何が出てくるかが分かる言葉を選ぶ。第22講で話した、流し読みする人は、ラベルの一語で判断している。",
+   "fig": {
+    "cap": "組織の分け方ではなく、使う人の頭の中の分け方でまとめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カード分類</text><rect x=\"60\" y=\"96\" width=\"50\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"118\" y=\"96\" width=\"50\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"176\" y=\"96\" width=\"50\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"60\" y=\"140\" width=\"50\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"118\" y=\"140\" width=\"50\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"176\" y=\"140\" width=\"50\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"150\" y=\"226\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">ページのカード</text><line x1=\"250\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"300,150 290.996,154.35 290.996,145.65\" fill=\"#141414\"/><rect x=\"320\" y=\"86\" width=\"100\" height=\"120\" fill=\"#FFFFFF\" stroke=\"#E8452C\" stroke-width=\"3\"/><rect x=\"440\" y=\"86\" width=\"100\" height=\"120\" fill=\"#FFFFFF\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><rect x=\"334\" y=\"100\" width=\"72\" height=\"26\" fill=\"#C9C2B6\"/><rect x=\"334\" y=\"136\" width=\"72\" height=\"26\" fill=\"#C9C2B6\"/><rect x=\"334\" y=\"172\" width=\"72\" height=\"26\" fill=\"#C9C2B6\"/><rect x=\"454\" y=\"100\" width=\"72\" height=\"26\" fill=\"#C9C2B6\"/><rect x=\"454\" y=\"136\" width=\"72\" height=\"26\" fill=\"#C9C2B6\"/><rect x=\"454\" y=\"172\" width=\"72\" height=\"26\" fill=\"#C9C2B6\"/><text x=\"370\" y=\"232\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">作品</text><text x=\"490\" y=\"232\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">料金</text><text x=\"300\" y=\"288\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">押したら何が出るか分かる名前に</text></svg>"
+   }
+  },
+  {
+   "h": "今どこにいて、どこへ行けるか",
+   "body": "ナビゲーションとは、サイトの中の道案内のことだ。良い道案内は、三つの問いにいつでも答えている。今、どこにいるのか。どこへ行けるのか。どうやって戻るのか。\n今どこにいるかは、メニューの中の、今いる場所の項目の色や線を変えて示す。ページの上に、トップ、作品、二〇二六年、というように、今いる場所までの道筋を小さく並べる方法もある。パンくずリストと呼ばれるものだ。童話で、森の道に落としたパンくずが由来になっている。\nどこへ行けるかは、メニューの項目の数を絞ることで分かりやすくなる。選択肢が多いほど、人は選ぶのに時間がかかる。これはヒックの法則と呼ばれる心理学の知見として知られている。メニューに十二個も並んでいたら、いくつかを一つの箱にまとめる。\nどうやって戻るかは、どのページにも、同じ場所に同じ形のメニューと、トップへ戻る入口を置くことで答える。第5講で話した反復が、ここでは、迷わないための約束として働く。ページごとにメニューの位置が変わるサイトは、使う人を毎回、知らない町に放り込むようなものだと思う。",
+   "fig": {
+    "cap": "今いる場所・行ける場所・戻り方に、いつでも答える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">道案内の三つの問い</text><rect x=\"70\" y=\"70\" width=\"460\" height=\"230\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"70\" y=\"70\" width=\"460\" height=\"44\" fill=\"#141414\"/><text x=\"130\" y=\"99\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">トップ</text><text x=\"230\" y=\"99\" font-size=\"16\" font-weight=\"700\" fill=\"#F4C744\" text-anchor=\"middle\">作品</text><text x=\"330\" y=\"99\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">料金</text><text x=\"430\" y=\"99\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">相談</text><line x1=\"185\" y1=\"108\" x2=\"275\" y2=\"108\" stroke=\"#F4C744\" stroke-width=\"4\"/><text x=\"90\" y=\"144\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"start\">トップ ＞ 作品 ＞ 2026年</text><rect x=\"90\" y=\"166\" width=\"420\" height=\"10\" fill=\"#C9C2B6\"/><rect x=\"90\" y=\"192\" width=\"420\" height=\"10\" fill=\"#C9C2B6\"/><rect x=\"90\" y=\"218\" width=\"420\" height=\"10\" fill=\"#C9C2B6\"/><rect x=\"90\" y=\"244\" width=\"420\" height=\"10\" fill=\"#C9C2B6\"/><text x=\"470\" y=\"144\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">今ここ</text></svg>"
+   }
+  },
+  {
+   "h": "フォームは、一つずつ減らす",
+   "body": "Webの画面の中で、使う人がいちばん疲れるのは、入力のフォームだ。名前、ふりがな、メール、電話、住所、会社名、部署、どこで知りましたか。一つ一つは小さくても、並ぶと、それだけで帰りたくなる。\nフォームのデザインでいちばん効くのは、見た目を整えることではなく、項目を減らすことだ。一つ一つの項目に、本当に今、必要か、と問う。ふりがなは要るか。電話番号は、メールがあれば後でいいのではないか。どこで知りましたか、は使う人の用事ではなく、こちらの都合だ。削れないなら、任意にする。\n残った項目は、迷わず入力できるようにする。項目の名前は、入力欄の中ではなく、上に置く。入力欄の中に書くと、打ち始めた途端に消えて、何を書く欄だったか分からなくなる。間違いは、送信してからまとめて叱るのではなく、入力したそばで、やさしく知らせる。\nアメリカのデザイナー、ルーク・ロブレフスキーは、フォームについての一冊を書いている。彼が繰り返し言うのも、使う人の立場に立って、余計な手間を一つずつ取り除くことだ。",
+   "fig": {
+    "cap": "項目を減らし、名前は上に置き、間違いはそばで知らせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">フォームの減らし方</text><rect x=\"40\" y=\"72\" width=\"250\" height=\"44\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">帰りたくなる</text><rect x=\"40\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"60\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">ふりがな・部署まで必須</text><text x=\"60\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">名前が欄の中で消える</text><text x=\"60\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">送信後にまとめて赤字</text><rect x=\"310\" y=\"72\" width=\"250\" height=\"44\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">最後まで書ける</text><rect x=\"310\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"330\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">今必要な項目だけ</text><text x=\"330\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">名前は欄の上に</text><text x=\"330\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">入力したそばで知らせる</text><line x1=\"296\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,94 304.996,98.3497 304.996,89.6503\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "間取りを、紙で確かめる",
+   "body": "最後に、ここまでの設計を、作り始める前に確かめる方法を話しておく。\nいちばん手軽なのは、サイトの地図を紙に描くことだ。トップページを一番上の箱にして、その下に、メニューの箱、さらにその下に個々のページの箱を、線でつないでいく。木を逆さにしたような図になる。前回までに話した、図解の、組み立ての形だ。\n描けたら、使う人の目的を一つずつ取り出して、指で道をたどってみる。料金を知りたい人は、トップから何回押せば料金に着くか。三回以上かかる目的があれば、道を短くする。どの箱にも入らないページがあれば、箱の分け方を見直す。\nそれから、名前だけで迷わないかを確かめる。メニューの言葉だけを紙に書いて人に見せ、撮影の相談をしたいなら、どれを押しますか、と聞く。迷わずに指させれば合格だ。\nこの確かめに、絵の具も、きれいな写真も要らない。四角と線と言葉だけで、使いやすさの大半は決まってしまう。見た目のデザインは、この骨組みが決まってから始めても、決して遅くないと思う。",
+   "fig": {
+    "cap": "四角と線と言葉だけで地図を描き、目的ごとに道をたどる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サイトの地図</text><rect x=\"250\" y=\"70\" width=\"100\" height=\"40\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"95.76\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">トップ</text><rect x=\"80\" y=\"150\" width=\"140\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"175.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作品</text><rect x=\"230\" y=\"150\" width=\"140\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"175.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">料金</text><rect x=\"380\" y=\"150\" width=\"140\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"175.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">相談</text><line x1=\"300\" y1=\"110\" x2=\"150\" y2=\"150\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"300\" y1=\"110\" x2=\"300\" y2=\"150\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"300\" y1=\"110\" x2=\"450\" y2=\"150\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"60\" y=\"230\" width=\"80\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"100\" y=\"253.04\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">2026</text><rect x=\"150\" y=\"230\" width=\"80\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"253.04\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">2025</text><rect x=\"240\" y=\"230\" width=\"80\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"280\" y=\"253.04\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">プラン</text><rect x=\"330\" y=\"230\" width=\"80\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"370\" y=\"253.04\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">よくある</text><rect x=\"420\" y=\"230\" width=\"80\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"460\" y=\"253.04\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">フォーム</text><line x1=\"150\" y1=\"190\" x2=\"100\" y2=\"230\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"150\" y1=\"190\" x2=\"190\" y2=\"230\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"300\" y1=\"190\" x2=\"280\" y2=\"230\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"300\" y1=\"190\" x2=\"370\" y2=\"230\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"450\" y1=\"190\" x2=\"460\" y2=\"230\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"300\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">料金まで、何回押す？</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "設計は使う人の目的を書き出すことから。いちばん多い目的が、いちばん少ない手間で済むようにする",
+  "情報は使う人の頭の中の分け方でまとめ、押したら何が出るか分かる名前に。今どこ・行き先・戻り方を示す",
+  "フォームは項目を一つずつ減らし、名前は欄の上、間違いはそばで知らせる。地図を紙で描いて道をたどる"
+ ],
+ "practice": {
+  "title": "サイトの地図を描く",
+  "body": "自分の仕事を紹介するサイトがあるとして、来る人の目的を五つ書き出す。多い順に並べ、トップ・メニュー・ページの三段で、紙に地図を描く。それぞれの目的について、トップから何回押せば着くかを数え、三回以上なら道を短くする。最後に、問い合わせのフォームに必要な項目を書き出し、今必要でないものに線を引いて、残りを五つ以内にする。"
+ },
+ "books": [
+  {
+   "title": "情報アーキテクチャ 第4版",
+   "who": "ルイス・ローゼンフェルド、ピーター・モービル、ホルヘ・アランゴ",
+   "why": "情報をまとめて名前をつけ、道案内を設計する考え方を体系的に学べる定番"
+  },
+  {
+   "title": "Web Form Design",
+   "who": "ルーク・ロブレフスキー",
+   "why": "項目の減らし方、名前の置き方、間違いの知らせ方まで、フォームの設計を丁寧に解説"
+  }
+ ],
+ "terms": [
+  {
+   "w": "情報設計",
+   "d": "情報をまとめ、名前をつけ、どの順番と道筋で見せるかを決めること。情報アーキテクチャとも言う。"
+  },
+  {
+   "w": "カード分類",
+   "d": "ページの名前を書いたカードを、使う人に似たものどうしまとめてもらい、頭の中の分け方を知る方法。"
+  },
+  {
+   "w": "パンくずリスト",
+   "d": "トップから今いるページまでの道筋を、ページの上に小さく並べた表示。今どこにいるかが分かる。"
+  },
+  {
+   "w": "ヒックの法則",
+   "d": "選択肢の数が増えるほど、人が選ぶのにかかる時間が長くなるという心理学の知見。"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "no": 64,
+ "book": "video",
+ "n": 34,
+ "part": "第6部 プロとして",
+ "date": "2026-12-17",
+ "title": "クライアントワークと修正",
+ "kicker": "修正は、相手の頭の中を知る手がかり",
+ "lead": "今日は、クライアントワーク、つまり人から頼まれて作る仕事の話だ。自分のチャンネルなら、良いと思えば公開できる。頼まれた仕事では、相手が納得して、初めて完成する。そこで必ず起きるのが、修正のやり取りだ。今日は、最初に目的を確かめること、修正の裏にある理由を読むこと、そして、言われたとおりに直すだけでなく、提案することを話す。外注の編集者に頼む、ディレクターの立場でも、同じことが言える。",
+ "review": [
+  {
+   "q": "自分の作品を見直すとき、音と画をどう分けて確かめるとよかったか。",
+   "a": "画面を見ずに音だけを聞き、次に音を消して画だけを見る。それぞれの弱さが見えてくる。"
+  },
+  {
+   "q": "ペーパー編集で、何の話かを一行で言えるようにするのは、なぜだったか。",
+   "a": "一本の物語の線を引くため。迷ったときは、その一行に戻って、捨てる場面を決める。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "最初に、目的を確かめる",
+   "body": "修正のやり取りを短くする、いちばん効く方法は、作り始める前にある。最初に、目的をしっかり確かめることだ。\n頼まれた仕事で、大きなやり直しが起きる原因の多くは、腕の問題ではない。相手が思い描いていたものと、こちらが作ったものの方向が、最初からずれていたことだ。\nだから、最初の打ち合わせで、いくつかのことを聞いておく。この動画で、誰に、何を伝え、見たあとにどうしてほしいのか。どこで流すのか。YouTubeか、店の画面か、展示会か。長さはどれくらいか。いつまでに必要か。使える素材は何か。外せない言葉や、使ってはいけない表現はあるか。そして、修正は何回までか。\nこれらを聞いたら、文章にまとめて、相手に送って確かめる。言った、言わない、を防ぐためだ。デザインの本の第29講でも、最初に目的と条件を聞く、と話した。映像の仕事では、とくに、どこで流すかと長さが、作り方を大きく左右する。\n第9講で、チームとクライアントを動かす話をした。目的を文章で共有することは、相手を動かすための、最初の一歩だ。",
+   "fig": {
+    "cap": "作る前に聞き、文章にまとめて確かめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">最初に確かめること</text><rect x=\"40\" y=\"76\" width=\"160\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"109.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">誰に、何を</text><rect x=\"220\" y=\"76\" width=\"160\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"109.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">どこで流す</text><rect x=\"400\" y=\"76\" width=\"160\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"109.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">長さ・締め切り</text><rect x=\"40\" y=\"148\" width=\"160\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"181.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">使える素材</text><rect x=\"220\" y=\"148\" width=\"160\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"181.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">外せない言葉</text><rect x=\"400\" y=\"148\" width=\"160\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"181.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">修正の回数</text><line x1=\"300\" y1=\"226\" x2=\"300\" y2=\"248\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"300,254 295.65,244.996 304.35,244.996\" fill=\"#141414\"/><rect x=\"170\" y=\"258\" width=\"260\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"286.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">文章にまとめて送る</text></svg>"
+   }
+  },
+  {
+   "h": "参考の動画で、目線を合わせる",
+   "body": "目的を言葉で確かめても、まだずれは残る。言葉の受け取り方が、人によって違うからだ。\nたとえば、相手が、明るい感じで、と言ったとする。ある人にとっての明るい感じは、元気な音楽とテンポの速い編集だ。別の人にとっては、柔らかな光と、ゆったりした会話だ。同じ言葉でも、頭の中の映像はまるで違う。\nそこで使うのが、参考の動画だ。こんな雰囲気にしたい、という動画を、相手に二、三本挙げてもらう。あるいは、こちらから、方向の違う参考を三つほど見せて、どれが近いかを選んでもらう。デザインの本の第29講で話した、方向の違う三案の考え方と同じだ。\n参考の動画を見るときは、どこが良いと感じるのかまで、聞いておく。音楽なのか、色なのか、テンポなのか、テロップの雰囲気なのか。この動画のこの部分、とまで分かれば、ずれはぐっと小さくなる。\n映像は、言葉より、映像で話したほうが早い。目線を合わせる手間を最初にかけると、あとの修正は、方向ではなく細部の調整になる。",
+   "fig": {
+    "cap": "同じ「明るい感じ」でも、頭の中の映像は人によって違う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">言葉のずれ</text><rect x=\"220\" y=\"80\" width=\"160\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"111.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">明るい感じ</text><line x1=\"270\" y1=\"136\" x2=\"165.571\" y2=\"177.772\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"160,180 166.745,172.617 169.976,180.694\" fill=\"#141414\"/><line x1=\"330\" y1=\"136\" x2=\"434.429\" y2=\"177.772\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"440,180 430.024,180.694 433.255,172.617\" fill=\"#141414\"/><rect x=\"60\" y=\"186\" width=\"200\" height=\"64\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"160\" y=\"212.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">元気な音楽、</text><text x=\"160\" y=\"234.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">速いテンポ</text><rect x=\"340\" y=\"186\" width=\"200\" height=\"64\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"440\" y=\"212.96\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">柔らかな光、</text><text x=\"440\" y=\"234.56\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ゆったりした会話</text><text x=\"300\" y=\"290\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">参考の動画で、どこが良いかまで聞く</text></svg>"
+   }
+  },
+  {
+   "h": "修正の指示を、整理する",
+   "body": "初稿を出すと、修正の指示が返ってくる。ここで大事なのは、受け取った指示を、すぐに直し始めないことだ。まず、整理する。\n修正の指示は、たいてい、ばらばらに届く。メールで三つ、電話で二つ、別の人からもう一つ。そのまま直し始めると、抜けや、矛盾に気づかない。だから、すべての指示を一つの表にまとめる。何分何秒の所を、どう直すか。誰からの指示か。\n動画の修正では、時刻をつけることが特に大事だ。もう少し短く、では、どこのことか分からない。三分二十秒から四分の所、と時刻があれば、迷わない。動画の確認には、画面の時刻にコメントをつけられる共有の仕組みを使うと、やり取りがずっと楽になる。\n整理すると、指示は三つに分けられる。必ず直すもの。直し方に提案の余地があるもの。そして、ほかの指示と矛盾していて、相談が必要なもの。矛盾した指示は、自分で決めずに、相手に確かめる。Aさんは音楽を大きく、Bさんは小さくと言っています、どちらに合わせましょうか、と。\n整理した表を相手に送り、これで直します、と確かめてから手を動かす。",
+   "fig": {
+    "cap": "時刻つきで一つの表にまとめ、必ず直す・提案・相談に分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">修正の表</text><rect x=\"60\" y=\"74\" width=\"480\" height=\"40\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"100\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">時刻</text><text x=\"290\" y=\"100\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">内容</text><text x=\"470\" y=\"100\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">分類</text><rect x=\"60\" y=\"114\" width=\"480\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"142\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">0:12</text><text x=\"290\" y=\"142\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">社名の誤字</text><rect x=\"420\" y=\"120\" width=\"100\" height=\"32\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"470\" y=\"141.04\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">必ず直す</text><rect x=\"60\" y=\"158\" width=\"480\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"186\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">3:20</text><text x=\"290\" y=\"186\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">もう少し短く</text><rect x=\"420\" y=\"164\" width=\"100\" height=\"32\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"470\" y=\"185.04\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">提案</text><rect x=\"60\" y=\"202\" width=\"480\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"120\" y=\"230\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">4:05</text><text x=\"290\" y=\"230\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">音楽の大きさ</text><rect x=\"420\" y=\"208\" width=\"100\" height=\"32\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"470\" y=\"229.04\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">相談</text><text x=\"300\" y=\"290\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">矛盾した指示は、自分で決めずに確かめる</text></svg>"
+   }
+  },
+  {
+   "h": "言葉の裏の、理由を読む",
+   "body": "修正の指示の中には、言葉どおりに直すと、かえって悪くなるものもある。\nたとえば、このテロップをもっと大きく、という指示。言われたとおりに大きくすると、画面が窮屈になり、ほかのテロップとの釣り合いが崩れるかもしれない。そこで、なぜそう感じたのかを考える。あるいは、相手に聞く。\nすると、その裏の理由が見えてくる。この言葉が、いちばん伝えたいことなのに、目立っていない、と感じたのかもしれない。それなら、大きくする以外の答えもある。表示時間を長くする。色を変える。前後の間を取って、その言葉の前で一瞬静かにする。\nもっと短くして、という指示の裏には、途中で退屈した所がある、という気持ちが隠れていることが多い。全体を均等に削るより、退屈した場所を探して、そこを詰めるほうが効く。第20講で話した、密度の配り方だ。\n指示は、相手が感じたことの、相手なりの言葉だ。相手は映像の専門家ではないので、感じたことを正確に言葉にできるとは限らない。その気持ちを、専門家として翻訳するのが、こちらの仕事だ。",
+   "fig": {
+    "cap": "指示は、相手が感じたことの相手なりの言葉。裏の理由を翻訳する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">修正の裏の理由</text><rect x=\"50\" y=\"86\" width=\"180\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"140\" y=\"121.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">もっと大きく</text><line x1=\"236\" y1=\"116\" x2=\"280\" y2=\"116\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"286,116 276.996,120.35 276.996,111.65\" fill=\"#141414\"/><rect x=\"292\" y=\"86\" width=\"258\" height=\"60\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"421\" y=\"121.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">伝えたい言葉が目立たない</text><rect x=\"50\" y=\"182\" width=\"180\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"140\" y=\"217.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">もっと短く</text><line x1=\"236\" y1=\"212\" x2=\"280\" y2=\"212\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"286,212 276.996,216.35 276.996,207.65\" fill=\"#141414\"/><rect x=\"292\" y=\"182\" width=\"258\" height=\"60\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"421\" y=\"217.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">どこかで退屈した</text></svg>"
+   }
+  },
+  {
+   "h": "直すだけでなく、提案する",
+   "body": "修正の裏の理由が分かったら、直し方を提案する。\n提案のこつは、言われたとおりの版も用意しておくことだ。テロップを大きくした版と、こちらが考えた、表示時間を長くして前に間を取った版。二つを並べて見せ、こちらの案を推す理由を、短く添える。どちらを選ぶかは、相手に決めてもらう。言われたことを無視したのではなく、より良い答えを探したことが伝わる。\nもう一つ大事なのは、提案は、相手の目的に沿って話すことだ。こちらのほうがかっこいいから、ではなく、このほうが、初めて見る人に社名が残るから、と話す。最初に確かめた目的に立ち返れば、話は好き嫌いではなく、目的に合うかどうかになる。\n最後に、決めた修正の回数を、やわらかく守ることも大切だ。約束の回数を超える修正が来たら、ここからは追加の作業になります、と前もって伝える。お互いが気持ちよく仕事を続けるための決まりだ。\nディレクターとして外注の編集者に頼むときは、この講の話を、立場を入れ替えて使ってほしい。目的と参考を最初に渡し、修正は時刻つきで整理し、理由も一緒に伝える。それが、良い編集者と長く組むこつだ。",
+   "fig": {
+    "cap": "言われたとおりの版と提案の版を並べ、目的に沿って理由を添える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">提案の仕方</text><rect x=\"60\" y=\"90\" width=\"210\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"150.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">言われたとおりの版</text><rect x=\"330\" y=\"90\" width=\"210\" height=\"110\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"151.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">提案の版</text><text x=\"435\" y=\"226\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目的に合う理由を添える</text><text x=\"300\" y=\"282\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">どちらにするかは、相手に決めてもらう</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "作る前に、誰に何を、どこで流す、長さ、素材、修正の回数を聞き、文章にして確かめる。参考の動画で目線を合わせる",
+  "修正の指示は時刻つきで一つの表にまとめ、必ず直す・提案・相談に分ける。矛盾は自分で決めない",
+  "指示の裏の理由を読み、言われたとおりの版と提案の版を並べて、目的に沿って選んでもらう"
+ ],
+ "practice": {
+  "title": "修正の表を作る",
+  "body": "最近受けた修正の指示か、自分が外注の編集者に出した指示を一つ選ぶ。それを、時刻・内容・誰から・分類（必ず直す／提案／相談）の四つの列の表に書き直す。提案に分けたものについては、言葉の裏の理由を一行で推測し、言われたとおり以外の直し方を一つずつ書く。次の修正のやり取りで、この表の形を使ってみる。"
+ },
+ "books": [
+  {
+   "title": "ハーバード流交渉術",
+   "who": "ロジャー・フィッシャー、ウィリアム・ユーリー",
+   "why": "相手の言い分の裏にある本当の利害を見つけ、両方が納得できる答えを探す考え方が、修正のやり取りに生きる"
+  },
+  {
+   "title": "伝え方が9割",
+   "who": "佐々木圭一",
+   "why": "同じ内容でも、相手の立場に立った言い方に変えるだけで受け取られ方が変わることを、例で学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "クライアントワーク",
+   "d": "人や会社から頼まれて、その目的のために作る仕事。"
+  },
+  {
+   "w": "初稿",
+   "d": "最初に相手に見せる、一通りできあがった版。ここから修正を重ねて完成させる。"
+  }
+ ]
+}

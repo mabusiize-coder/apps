@@ -1,0 +1,101 @@
+{
+ "no": 45,
+ "book": "design",
+ "n": 23,
+ "part": "第6部 Webデザイン",
+ "date": "2026-12-17",
+ "title": "Webのレイアウトとレスポンシブ",
+ "kicker": "同じ中身を、違う器に盛る",
+ "lead": "紙のデザインは、紙の大きさが決まっている。A4ならA4、ポスターならポスター。けれど、Webの画面には決まった大きさがない。同じページが、手のひらのスマホでも、机の上の大きな画面でも開かれる。だから、Webのデザイナーは、一枚の完成図ではなく、画面の幅に合わせて組み替わる仕組みを作る。今日は、最初に目に入る範囲であるファーストビュー、スマホから考えるという順番、そして組み替えの境目であるブレイクポイントを話す。",
+ "review": [
+  {
+   "q": "Webの画面で、きれいな姿以外に作っておくべき状態は。",
+   "a": "待っているとき、何もないとき、失敗したとき。押したら返事をし、困っていたら道を示す。"
+  },
+  {
+   "q": "配色の三つの役割の量の目安は。アクセントはいくつか。",
+   "a": "ベース・メイン・アクセントで、およそ70・25・5。アクセントは一色だけ。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "ファーストビューで、三つを伝える",
+   "body": "ページを開いて、何も動かさずに見える範囲を、ファーストビューと呼ぶ。新聞を折りたたんだとき、上半分に見える紙面にたとえて、折り目の上、という言い方もある。\nこの範囲が大事なのは、人がまずここで、このページを読み進めるかどうかを決めるからだ。ニールセン・ノーマン・グループの二〇一八年の調査では、人がページを見ていた時間の半分以上が、このファーストビューの中だったと報告されている。\nでは、ここに何を置くか。三つの問いに答えられればいい。ここは何のページか。自分に関係があるか。次に何をすればいいか。たとえば、ゴルフの撮影を請け負う会社のページなら、大きな一枚の写真と、ゴルフ場の撮影をまるごと引き受けます、という一行、そして、相談するというボタン。この三つがあれば、ファーストビューの仕事は終わる。\n素人は、ファーストビューに、あれもこれも詰め込む。お知らせ、会社の歴史、五つのボタン。すると、どれも伝わらない。前回までに話した、一位は一つ、と、引き算が、ここでいちばん効く。",
+   "fig": {
+    "cap": "何も動かさずに見える範囲で、何のページか・関係あるか・次に何をするかを伝える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ファーストビュー</text><rect x=\"200\" y=\"64\" width=\"200\" height=\"250\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"200\" y=\"64\" width=\"200\" height=\"130\" fill=\"#A9C6E8\"/><rect x=\"200\" y=\"64\" width=\"200\" height=\"250\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"180\" y1=\"194\" x2=\"420\" y2=\"194\" stroke=\"#E8452C\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><rect x=\"220\" y=\"140\" width=\"160\" height=\"16\" fill=\"#141414\"/><rect x=\"240\" y=\"164\" width=\"120\" height=\"26\" fill=\"#E8452C\"/><text x=\"440\" y=\"190\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">折り目</text><text x=\"110\" y=\"96\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">何のページ？</text><text x=\"110\" y=\"140\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">関係ある？</text><text x=\"110\" y=\"184\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">次に何を？</text><rect x=\"220\" y=\"212\" width=\"160\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"220\" y=\"232\" width=\"160\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"220\" y=\"252\" width=\"160\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"220\" y=\"272\" width=\"160\" height=\"8\" fill=\"#C9C2B6\"/></svg>"
+   }
+  },
+  {
+   "h": "下へ進む理由を作る",
+   "body": "ファーストビューが大事だからといって、全部をそこに詰め込めばいいわけではない。人は、スクロールする。スマホでは、指で上へはじく動きは、ほとんど無意識に出る。問題は、スクロールするかどうかではなく、続きを見たいと思わせられるかどうかだ。\nそのための工夫が二つある。一つは、続きがあることを見せることだ。ファーストビューのいちばん下で、次の写真や見出しの頭が少しだけ見えていると、人は自然に続きを見ようとする。逆に、ファーストビューの下端で、ちょうど区切りよく何もなくなると、ページがここで終わりだと勘違いされることがある。\nもう一つは、下へ行くほど、話が深くなるように並べることだ。上には結論と約束。その下に、なぜそう言えるのかの理由や実例。さらに下に、細かい条件や、よくある質問。急いでいる人は上だけで決められ、慎重な人は下まで読んで確かめられる。\nこの並べ方は、動画の構成と似ている。映像の本の第3講で話した、最初に約束し、あとで回収する形だ。ページも、上から下へ流れる一本の時間だと思うといい。",
+   "fig": {
+    "cap": "続きの頭をのぞかせ、下へ行くほど話を深くする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">下へ進む理由</text><rect x=\"220\" y=\"64\" width=\"160\" height=\"250\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"220\" y=\"64\" width=\"160\" height=\"90\" fill=\"#A9C6E8\"/><rect x=\"220\" y=\"64\" width=\"160\" height=\"250\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"200\" y1=\"154\" x2=\"400\" y2=\"154\" stroke=\"#E8452C\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><rect x=\"236\" y=\"160\" width=\"128\" height=\"24\" fill=\"#F4C744\"/><text x=\"300\" y=\"177\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">続きの頭</text><text x=\"140\" y=\"110\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">結論・約束</text><text x=\"140\" y=\"210\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">理由・実例</text><text x=\"140\" y=\"280\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">条件・質問</text><line x1=\"450\" y1=\"90\" x2=\"450\" y2=\"284\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"450,290 445.65,280.996 454.35,280.996\" fill=\"#141414\"/><text x=\"500\" y=\"110\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">浅い</text><text x=\"500\" y=\"290\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">深い</text></svg>"
+   }
+  },
+  {
+   "h": "スマホから、考え始める",
+   "body": "では、いろいろな大きさの画面に、どう対応するのか。\n考える順番には、二つある。大きな画面のデザインを先に作り、それを小さな画面に押し込む順番。小さな画面のデザインを先に作り、それを大きな画面に広げる順番だ。今は、後者がよく勧められる。スマホから考える、モバイルファーストという考え方だ。\n理由は、主に二つある。一つは、多くのサイトで、スマホから見る人のほうが多くなったことだ。もう一つは、小さな画面から考えると、自然に引き算ができることだ。スマホの画面には、たくさんのものは並べられない。何がいちばん大事か、何を削れるかを、最初に決めざるをえない。この判断ができていれば、大きな画面に広げるのは難しくない。\n逆の順番だと、大きな画面で並べた六つの要素を、どうにかしてスマホに押し込もうとして、全部が小さく、細長く、読みにくくなる。\n第4講で、制約は考える場所をはっきりさせる、と話した。スマホの小ささは、Webのデザインにとって、いちばん役に立つ制約なのだと思う。",
+   "fig": {
+    "cap": "小さな画面で大事なものを決めてから、大きな画面に広げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">モバイルファースト</text><rect x=\"70\" y=\"90\" width=\"100\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"82\" y=\"104\" width=\"76\" height=\"40\" fill=\"#E8452C\"/><rect x=\"82\" y=\"152\" width=\"76\" height=\"30\" fill=\"#C9C2B6\"/><rect x=\"82\" y=\"190\" width=\"76\" height=\"30\" fill=\"#C9C2B6\"/><text x=\"120\" y=\"306\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">スマホで決める</text><line x1=\"190\" y1=\"185\" x2=\"234\" y2=\"185\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"240,185 230.996,189.35 230.996,180.65\" fill=\"#141414\"/><rect x=\"260\" y=\"90\" width=\"290\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"276\" y=\"104\" width=\"258\" height=\"60\" fill=\"#E8452C\"/><rect x=\"276\" y=\"176\" width=\"82\" height=\"90\" fill=\"#C9C2B6\"/><rect x=\"364\" y=\"176\" width=\"82\" height=\"90\" fill=\"#C9C2B6\"/><rect x=\"452\" y=\"176\" width=\"82\" height=\"90\" fill=\"#C9C2B6\"/><text x=\"405\" y=\"306\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">大きな画面に広げる</text></svg>"
+   }
+  },
+  {
+   "h": "組み替えの境目、ブレイクポイント",
+   "body": "画面の幅に合わせてレイアウトを組み替える作り方を、レスポンシブ・ウェブデザインという。二〇一〇年に、アメリカのイーサン・マーコットという人が名づけ、広めた考え方だ。\n組み替えが起きる幅の境目を、ブレイクポイントと呼ぶ。たとえば、スマホでは一列、タブレットでは二列、パソコンでは三列。この切り替わる幅が、ブレイクポイントだ。\nここで、よくある誤解がある。ブレイクポイントは、世の中の機種の画面幅に合わせて決めるもの、という考えだ。でも、機種は毎年変わる。もっと確かな決め方は、中身を見て決めることだ。画面を少しずつ広げていき、レイアウトが間延びしたり、一行が長くなりすぎたりした所で、組み替える。第12講で、横書きの一行は四十字くらいで止める、と話した。その一行が長くなりすぎる所が、組み替えどきの一つの目安になる。\n境目は、多くても三つか四つでいい。あまり細かく分けると、作るのも、直すのも大変になる。",
+   "fig": {
+    "cap": "画面を広げていき、間延びした所で組み替える。境目は中身で決める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ブレイクポイント</text><rect x=\"50\" y=\"110\" width=\"80\" height=\"130\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"122\" width=\"60\" height=\"30\" fill=\"#C9C2B6\"/><rect x=\"60\" y=\"160\" width=\"60\" height=\"30\" fill=\"#C9C2B6\"/><rect x=\"60\" y=\"198\" width=\"60\" height=\"30\" fill=\"#C9C2B6\"/><rect x=\"170\" y=\"110\" width=\"150\" height=\"130\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"180\" y=\"122\" width=\"62\" height=\"46\" fill=\"#C9C2B6\"/><rect x=\"248\" y=\"122\" width=\"62\" height=\"46\" fill=\"#C9C2B6\"/><rect x=\"180\" y=\"178\" width=\"62\" height=\"46\" fill=\"#C9C2B6\"/><rect x=\"248\" y=\"178\" width=\"62\" height=\"46\" fill=\"#C9C2B6\"/><rect x=\"360\" y=\"110\" width=\"190\" height=\"130\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"370\" y=\"122\" width=\"52\" height=\"106\" fill=\"#C9C2B6\"/><rect x=\"428\" y=\"122\" width=\"52\" height=\"106\" fill=\"#C9C2B6\"/><rect x=\"486\" y=\"122\" width=\"52\" height=\"106\" fill=\"#C9C2B6\"/><line x1=\"150\" y1=\"90\" x2=\"150\" y2=\"270\" stroke=\"#E8452C\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><line x1=\"340\" y1=\"90\" x2=\"340\" y2=\"270\" stroke=\"#E8452C\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><text x=\"150\" y=\"292\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">境目</text><text x=\"340\" y=\"292\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">境目</text><text x=\"90\" y=\"86\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">1列</text><text x=\"245\" y=\"86\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">2列</text><text x=\"455\" y=\"86\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">3列</text></svg>"
+   }
+  },
+  {
+   "h": "組み替えの型",
+   "body": "最後に、組み替え方の型をいくつか挙げておく。\n一つ目は、横に並んでいたものを、縦に積むこと。三列のカードは、スマホでは一列に積まれる。いちばん基本の組み替えだ。このとき、積んだ順番が、大事な順になっているかを確かめる。\n二つ目は、隠して、呼び出せるようにすること。パソコンでは横一列に並んでいたメニューを、スマホでは、三本線のボタンの中にしまう。ただし、しまったものは見つけにくくなる。いちばん大事な行き先だけは、しまわずに出しておくといい。\n三つ目は、大きさを変えること。見出しの文字は、スマホでは少し小さく、余白も少し詰める。でも、本文の文字は、スマホでも小さくしすぎない。指で拡大しないと読めない文字は、読まれない。\n四つ目は、写真の切り方を変えること。横長の写真は、縦長の画面では主役が小さくなる。第19講で話したように、主役が残る切り方を、画面の形ごとに用意する。\n組み替えは、見た目を合わせる作業ではなく、どの画面でも、同じ一位が一位に見えるように守る作業だと思う。",
+   "fig": {
+    "cap": "積む・しまう・大きさを変える・切り方を変える。どの画面でも一位を守る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">組み替えの四つの型</text><rect x=\"40\" y=\"90\" width=\"120\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"100\" y=\"124.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">積む</text><rect x=\"175\" y=\"90\" width=\"120\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"235\" y=\"124.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">しまう</text><rect x=\"310\" y=\"90\" width=\"120\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"370\" y=\"124.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">大きさ</text><rect x=\"445\" y=\"90\" width=\"120\" height=\"56\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"505\" y=\"124.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">切り方</text><text x=\"100\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">横並び→縦</text><text x=\"235\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">メニューを</text><text x=\"235\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">三本線に</text><text x=\"370\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">見出しは小さく</text><text x=\"370\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">本文は守る</text><text x=\"505\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">主役が残る</text><text x=\"505\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">切り方を</text><text x=\"100\" y=\"200\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">大事な順に</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">どの画面でも、同じ一位が一位に見えるか</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "ファーストビューで、何のページか・関係あるか・次に何をするかを伝え、続きの頭をのぞかせる",
+  "スマホから考えると引き算が自然にできる。大事なものを決めてから大きな画面に広げる",
+  "ブレイクポイントは機種ではなく中身で決め、三つか四つまで。どの画面でも同じ一位を守る"
+ ],
+ "practice": {
+  "title": "画面の幅を変えて見る",
+  "body": "パソコンのブラウザで、自分がよく見るWebページを一つ開く。ウィンドウの幅を、いちばん広い所から少しずつ狭めていき、レイアウトが組み替わる所を三か所探してメモする。それぞれ、積む・しまう・大きさ・切り方のどれが起きたかを書く。最後に、スマホの幅のときのファーストビューを見て、三つの問いに答えられるかを確かめ、足りないものを一つ書き出す。"
+ },
+ "books": [
+  {
+   "title": "Responsive Web Design",
+   "who": "イーサン・マーコット",
+   "why": "画面の幅に合わせて組み替えるという考え方を、名づけた本人が基本から説明した一冊"
+  },
+  {
+   "title": "Mobile First",
+   "who": "ルーク・ロブレフスキー",
+   "why": "スマホから考えると何が変わるのかを、引き算と優先順位の視点から短くまとめている"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ファーストビュー",
+   "d": "ページを開いて、スクロールせずに最初に見える範囲。ここで読み進めるかどうかが決まりやすい。"
+  },
+  {
+   "w": "モバイルファースト",
+   "d": "スマホの小さな画面のデザインから考え始め、大きな画面へ広げていく作り方。"
+  },
+  {
+   "w": "レスポンシブ・ウェブデザイン",
+   "d": "一つのページが、画面の幅に合わせてレイアウトを組み替える作り方。2010年にイーサン・マーコットが提唱した。"
+  },
+  {
+   "w": "ブレイクポイント",
+   "d": "画面の幅に応じてレイアウトを切り替える境目の幅。機種ではなく中身が崩れる所で決めるとよい。"
+  }
+ ]
+}

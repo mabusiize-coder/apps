@@ -1,0 +1,97 @@
+{
+ "no": 43,
+ "book": "design",
+ "n": 22,
+ "part": "第6部 Webデザイン",
+ "date": "2026-12-17",
+ "title": "UIの基本：人は読まない",
+ "kicker": "読まれない前提で、作る",
+ "lead": "今日から第6部、Webのデザインに入る。紙のデザインとWebのデザインの、いちばん大きな違いは何だろう。私は、使う人が何かをしに来ている、ということだと思う。ポスターは眺められる。Webの画面は使われる。予約したい、買いたい、調べたい。そして、何かをしに来た人は、急いでいて、ほとんど読まない。今日は、この、人は読まないという前提から、画面の作り方を考える。流し読み、押せそうに見えること、そして状態のデザインの三つだ。",
+ "review": [
+  {
+   "q": "遠くから効くグラフィックの、大・中・小の三段で、大はいくつにするのだったか。",
+   "a": "一つだけ。段と段のあいだには大きな差をつける。"
+  },
+  {
+   "q": "ブランドの色を決めたら、何を言葉で書いておくのだったか。",
+   "a": "その色を何に使い、何に使わないか。外注の人にもそのまま渡せる。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "人は、読まずに探す",
+   "body": "アメリカのユーザビリティの研究者、ヤコブ・ニールセンたちは、人がWebのページをどう読むかを長年調べてきた。その結論の一つは、人はページを読まない、というものだ。言葉の一つ一つを順に読むのではなく、見出しや太字や、目立つ言葉を拾いながら、目をすべらせていく。ニールセンが二〇〇八年に発表した分析では、平均的なページで実際に読まれている言葉は、多くても三割に満たないと見積もられている。\nスティーブ・クルーグという人は、この様子を、もっと身もふたもなく書いた。人はページをじっくり見ない、流し読みする。最善の答えを探さず、よさそうな最初のものをクリックする。仕組みを理解しようとせず、なんとかやりくりする。\nこれを嘆いても仕方がない。私たちも、自分が使う側のときは、まったく同じことをしているからだ。だから、作る側は、読まれない前提で作る。言いたいことを、読まなくても目に入る形に変える。それが、Webのデザインの出発点だと思う。",
+   "fig": {
+    "cap": "人は言葉を順に読まず、目立つものを拾いながらすべっていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">流し読み</text><rect x=\"150\" y=\"70\" width=\"300\" height=\"240\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"170\" y=\"88\" width=\"200\" height=\"20\" fill=\"#141414\"/><rect x=\"170\" y=\"122\" width=\"260\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"170\" y=\"140\" width=\"260\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"170\" y=\"158\" width=\"260\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"170\" y=\"184\" width=\"150\" height=\"16\" fill=\"#141414\"/><rect x=\"170\" y=\"212\" width=\"260\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"170\" y=\"230\" width=\"260\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"170\" y=\"256\" width=\"120\" height=\"26\" fill=\"#E8452C\"/><polyline points=\"380,98 210,128 260,192 200,224 230,268\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"268\" r=\"7\" fill=\"#1F4FD8\"/><text x=\"510\" y=\"130\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見出し</text><text x=\"510\" y=\"192\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">太字</text><text x=\"510\" y=\"268\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">ボタン</text></svg>"
+   }
+  },
+  {
+   "h": "流し読みに合わせて組む",
+   "body": "では、流し読みする人のために、どう組めばいいのか。\n一つ目は、見出しで中身が分かるようにすることだ。見出しだけを拾い読みしても、ページの全体が分かる。気の利いた言い回しより、何が書いてあるかを、そのまま言う見出しがいい。第9講で話した、文字の多いページでのF型の目の動きを思い出してほしい。見出しと、各段落の最初の数語が、いちばん読まれる場所だ。\n二つ目は、段落を短くし、まとまりをはっきりさせることだ。第5講や第8講で話した、近いものは仲間に見える、という性質を使う。関係のある見出しと本文は近づけ、別の話とのあいだは大きく空ける。\n三つ目は、言葉を減らすことだ。クルーグは、ページの言葉を半分にし、さらにその残りを半分にせよ、と書いている。あいさつの文、使い方の長い説明、誰も読まない前置き。削っても誰も困らない言葉は、思った以上に多い。\n四つ目は、箇条書きと太字を、ここぞという所にだけ使うことだ。全部を太字にすると、どこも目立たない。これは、色のアクセントの話と同じだ。",
+   "fig": {
+    "cap": "見出しで中身が分かる、短い段落、少ない言葉、強調は一点",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">流し読みに合わせる</text><rect x=\"40\" y=\"72\" width=\"250\" height=\"44\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">読まれない画面</text><rect x=\"40\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"60\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">気の利いた見出し</text><text x=\"60\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">長い段落が続く</text><text x=\"60\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">あいさつと前置き</text><text x=\"60\" y=\"260\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">全部が太字</text><rect x=\"310\" y=\"72\" width=\"250\" height=\"44\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">流し読みできる画面</text><rect x=\"310\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"330\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">中身を言う見出し</text><text x=\"330\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">短い段落とまとまり</text><text x=\"330\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">言葉を半分に</text><text x=\"330\" y=\"260\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">強調は一点だけ</text><line x1=\"296\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,94 304.996,98.3497 304.996,89.6503\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "押せそうに見えること",
+   "body": "Webの画面は、押されて初めて役に立つ。ところが、押せるものが押せそうに見えないと、人は気づかずに通り過ぎる。逆に、押せないものが押せそうに見えると、何度も押して、いらいらする。\nデザインの世界では、押せそうだという手がかりのことを、シグニファイアと呼ぶことがある。認知科学者のドナルド・ノーマンが広めた言葉だ。ドアに平らな板が付いていれば押す、取っ手が付いていれば引く、と人はひと目で分かる。画面の上では、それを形と色と位置で作る。\nボタンなら、四角い面があり、まわりと違う色で塗られ、文字は短い動詞にする。予約する、購入する、送信する。リンクなら、本文と違う色にして、できれば下線を付ける。押せないただの文字や見出しに、ボタンと同じ色や形を使わない。\nスマホでは、押せる部分の大きさも大切だ。アップルの指針は、押せる部分を少なくとも四十四ポイント四方に、グーグルの指針は四十八の単位四方にすることを勧めている。指先は、マウスの矢印よりずっと太い。小さすぎるボタンは、押し間違いを生む。",
+   "fig": {
+    "cap": "押せるものは押せそうに。形・色・短い動詞・十分な大きさ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">押せそうに見えること</text><text x=\"150\" y=\"90\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">押せそうに見えない</text><text x=\"150\" y=\"140\" font-size=\"18\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">詳しくはこちら</text><text x=\"150\" y=\"180\" font-size=\"15\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">送信</text><text x=\"450\" y=\"90\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">押せそうに見える</text><rect x=\"360\" y=\"112\" width=\"180\" height=\"52\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"145.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">予約する</text><text x=\"450\" y=\"196\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">詳しくはこちら</text><line x1=\"388\" y1=\"200\" x2=\"512\" y2=\"200\" stroke=\"#1F4FD8\" stroke-width=\"2\"/><line x1=\"300\" y1=\"76\" x2=\"300\" y2=\"220\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><rect x=\"220\" y=\"240\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"320\" y=\"268\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">指先には44以上</text></svg>"
+   }
+  },
+  {
+   "h": "状態を、デザインする",
+   "body": "紙のデザインには、一つの姿しかない。Webの画面には、いくつもの姿がある。これを状態という。\nボタン一つをとっても、ふつうの状態、指やマウスが乗った状態、押している状態、押せない状態がある。押したあとに、待っている状態、うまくいった状態、失敗した状態もある。画面全体にも、まだ何もない状態がある。たとえば、買い物かごが空のとき、検索の結果がゼロのとき。\n素人は、いちばんきれいな、中身が全部そろった状態だけを作る。プロは、ほかの状態を、同じくらい丁寧に作る。とくに大事なのは、何もないとき、待っているとき、失敗したときの三つだ。\n何もないときは、ただ空白にせず、次に何をすればいいかを示す。まだ動画がありません、最初の一本を上げてみましょう、というふうに。待っているときは、押したことが伝わる印を出す。何も反応がないと、人はもう一度押してしまう。失敗したときは、何がだめで、どう直せばいいかを、責めない言葉で書く。\n状態のデザインは、画面と使う人との会話だと思う。押したら返事をする。困っていたら道を示す。",
+   "fig": {
+    "cap": "ふつう・待つ・何もない・失敗。きれいな一枚以外の状態も作る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">状態のデザイン</text><rect x=\"40\" y=\"90\" width=\"120\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"100\" y=\"124.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ふつう</text><rect x=\"175\" y=\"90\" width=\"120\" height=\"56\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"235\" y=\"124.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">待っている</text><rect x=\"310\" y=\"90\" width=\"120\" height=\"56\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"370\" y=\"124.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">何もない</text><rect x=\"445\" y=\"90\" width=\"120\" height=\"56\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"505\" y=\"124.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">失敗</text><text x=\"100\" y=\"180\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">いちばん</text><text x=\"100\" y=\"200\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">きれいな姿</text><text x=\"235\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">押したことを</text><text x=\"235\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">伝える</text><text x=\"370\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">次の一歩を</text><text x=\"370\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">示す</text><text x=\"505\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">直し方を</text><text x=\"505\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">責めずに</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">押したら返事をする。困っていたら道を示す</text></svg>"
+   }
+  },
+  {
+   "h": "作業前シートで、試してみる",
+   "body": "最後に、身近なもので確かめてみよう。この講義のページや、撮影前に開く作業前のシートも、Webの画面だ。\n今日の三つの目で、見直してみる。まず、流し読み。見出しだけを拾って、何のページか分かるか。次に、押せそうに見えるか。押せるボタンと、ただの文字が、ひと目で区別できるか。指で押すのに十分な大きさがあるか。最後に、状態。何も入力していないとき、保存しているとき、通信に失敗したとき、画面はそれぞれ何を伝えているか。\nこうした点検は、作った本人にはなかなかできない。仕組みを知っているので、迷わずに使えてしまうからだ。そこで、身近な人に、ある用事を頼んで、黙って使ってもらう。この動画の撮影前のメモを書いて保存して、とだけ伝える。手が止まった所、何度も押した所、首をかしげた所が、直すべき場所だ。\nクルーグは、使いやすさのテストは、少人数で十分に役に立つと書いている。三人に試してもらうだけで、大きな問題の多くは見つかる。読まれない前提で作り、使ってもらって確かめる。Webのデザインは、その往復だと思う。",
+   "fig": {
+    "cap": "用事を頼んで黙って使ってもらい、手が止まった所を直す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">少人数のテスト</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">用事を</text><text x=\"118\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">頼む</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">メモを書いて保存して</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">黙って</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見る</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">説明しない</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">止まった所</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">を直す</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">三人で十分</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "人はWebを読まずに流し読みし、よさそうな最初のものを押す。読まれない前提で作る",
+  "見出しで中身が分かるようにし、言葉を減らす。押せるものは形・色・動詞・十分な大きさで示す",
+  "ふつうの状態だけでなく、待つ・何もない・失敗の状態を作る。三人に使ってもらって確かめる"
+ ],
+ "practice": {
+  "title": "スマホで状態を点検する",
+  "body": "自分がよく使うWebの画面か、進捗管理アプリなど身近な画面を一つ選ぶ。スマホで開き、見出しだけを拾って何の画面か分かるかを確かめる。次に、押せるものと押せないものを指で示し、区別しにくい所をメモする。最後に、何も入力していないとき、保存中、失敗したときに何が表示されるかを試し、足りない状態を一つ書き出して、直し方の案を一文にする。"
+ },
+ "books": [
+  {
+   "title": "超明快 Webユーザビリティ",
+   "who": "スティーブ・クルーグ",
+   "why": "人は読まずに流し読みするという前提から、迷わない画面の作り方を軽快に説いた定番"
+  },
+  {
+   "title": "誰のためのデザイン？ 増補・改訂版",
+   "who": "ドナルド・ノーマン",
+   "why": "押せそうに見える手がかり、シグニファイアの考え方を、身近な道具の例で学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ヤコブ・ニールセン",
+   "d": "デンマーク出身のユーザビリティの研究者。人がWebをどう使うかを調べ、分かりやすい画面の原則を広めた。"
+  },
+  {
+   "w": "シグニファイア",
+   "d": "どこを押せばいいか、どう使えばいいかを伝える手がかり。ボタンの形や色、取っ手の形など。"
+  },
+  {
+   "w": "状態",
+   "d": "画面やボタンが、その時々にとる姿。ふつう、押している、待っている、何もない、失敗など。"
+  }
+ ]
+}

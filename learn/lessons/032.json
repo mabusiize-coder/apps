@@ -1,0 +1,105 @@
+{
+ "no": 32,
+ "book": "video",
+ "n": 16,
+ "part": "第3部 撮影",
+ "date": "2026-12-17",
+ "title": "映像の半分は音",
+ "kicker": "画は直せても、音は直せない",
+ "lead": "映画の世界には、映像の半分は音だ、という言い方がある。少し大げさに聞こえるかもしれない。でも、試してみると分かる。画が少し暗い動画は、最後まで見られる。声が割れていたり、風の音でセリフが聞き取れなかったりする動画は、三十秒で閉じたくなる。人は、画の粗さには寛大で、音の悪さには厳しい。しかも、録り損ねた音は、編集でほとんど取り戻せない。今日は、撮影の現場で音を守るための三つの考え方を話す。マイクとの距離、風とまわりの音、そして予備の録音だ。",
+ "review": [
+  {
+   "q": "色温度の数字が大きいほど、光は何色に寄るのだったか。現場の二つの基準は。",
+   "a": "青に寄る。室内の電球は3200K、屋外の日中は5600Kが基準。"
+  },
+  {
+   "q": "出演者への質問で、答えのあとに何秒待つのだったか。それはなぜか。",
+   "a": "三秒から五秒待つ。沈黙は編集で切れるが、言われなかった言葉はあとから足せないから。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "いちばん効くのは、距離",
+   "body": "音の質を決める一番の要素は、マイクの値段ではない。口からマイクまでの距離だ。\n音は、離れるほど急に小さくなる。距離が二倍になると、声の強さはおよそ四分の一になる。録音の目盛りで言うと、六デシベル下がる。一方で、まわりの雑音や、部屋の響きは、距離が変わってもあまり変わらない。だから、マイクが遠いと、声が小さくなった分だけ、雑音と響きが目立つ。エコーのかかった、遠い、素人っぽい音になる。\nカメラの上についたマイクで、二メートル先の人の声を録ると、まさにこれが起きる。カメラのマイクは便利だが、声を録るための道具としては遠すぎる。\nでは、どうすればいいのか。答えは単純で、マイクを口に近づける。胸元につけるピンマイクなら、あごの下、こぶし一つから二つ分くらいの位置。棒の先につけるガンマイクなら、画面に入らないぎりぎりまで寄せて、口のほうへ向ける。近ければ近いほど、声だけがくっきり残る。",
+   "fig": {
+    "cap": "距離が2倍になると声は約6dB小さくなる。雑音はそのまま残る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">マイクは、口に近づける</text><circle cx=\"80\" cy=\"170\" r=\"26\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"80\" y=\"226\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">口</text><rect x=\"150\" y=\"140\" width=\"40\" height=\"60\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"236\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">近い</text><rect x=\"260\" y=\"150\" width=\"30\" height=\"40\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"275\" y=\"236\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">2倍</text><rect x=\"440\" y=\"156\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"452\" y=\"236\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">4倍</text><text x=\"170\" y=\"120\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">声 大</text><text x=\"275\" y=\"120\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">−6dB</text><text x=\"452\" y=\"120\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">−12dB</text><line x1=\"110\" y1=\"280\" x2=\"140\" y2=\"280\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"200\" y1=\"280\" x2=\"230\" y2=\"280\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"290\" y1=\"280\" x2=\"320\" y2=\"280\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"380\" y1=\"280\" x2=\"410\" y2=\"280\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"470\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"300\" y=\"304\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">まわりの雑音は、距離が変わってもほぼ同じ</text></svg>"
+   }
+  },
+  {
+   "h": "マイクを使い分ける",
+   "body": "現場で使うマイクは、大きく三つある。\n一つ目は、ピンマイク。胸元に小さなマイクをつけ、無線で飛ばす。口との距離がいつも同じなので、動き回っても声が安定する。ゴルフのように、出演者が歩きながら話す撮影では、これが主役になる。弱点は、服のこすれる音だ。マイクが布に当たると、がさがさと鳴る。テープで固定し、上着の内側に隠すときは、布が直接触れないように工夫する。\n二つ目は、ガンマイク。前の方向の音だけを強く拾う、細長いマイクだ。棒の先につけて、口の上から狙う。声に部屋の空気が少し混ざり、自然に聞こえる。複数の人の会話を一本で録るときにも向いている。\n三つ目は、カメラの上のマイク。これは声を録るためというより、その場の空気を録るためのものだと考えるといい。編集で、場面の音の土台として使える。\nディレクターとして決めることは、誰の声を、どのマイクで守るかだ。主役の二人にはピンマイク、全体の空気はカメラ、というふうに、撮影の前に割り振っておく。",
+   "fig": {
+    "cap": "声の主役はピンマイク、会話はガンマイク、空気はカメラのマイク",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">三つのマイクの役割</text><rect x=\"40\" y=\"90\" width=\"160\" height=\"70\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ピンマイク</text><rect x=\"220\" y=\"90\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ガンマイク</text><rect x=\"400\" y=\"90\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カメラのマイク</text><text x=\"120\" y=\"196\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">歩く・動く人の声</text><text x=\"300\" y=\"196\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">会話・自然な響き</text><text x=\"480\" y=\"196\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">その場の空気</text><text x=\"120\" y=\"232\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">弱点：服のこすれ</text><text x=\"300\" y=\"232\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">弱点：向きがずれる</text><text x=\"480\" y=\"232\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">弱点：声が遠い</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">撮影前に、誰の声をどのマイクで守るかを決める</text></svg>"
+   }
+  },
+  {
+   "h": "風と、まわりの音",
+   "body": "屋外の撮影で、いちばんの敵は風だ。\n風がマイクに直接当たると、ぼこぼこという低い音が入る。これは、あとで消そうとしても、声と同じ高さの音が多く混ざっているので、きれいには取れない。だから、録る段階で防ぐ。ピンマイクには小さな毛のカバーを、ガンマイクには、ふさふさした毛皮のようなカバーをかぶせる。見た目から、デッドキャットと呼ばれることもある。スポンジのカバーだけでは、屋外の風には足りないことが多い。\n次に、まわりの音を聞く。エンジンの音、カートの走る音、遠くの工事の音、鳥の声。人の耳は、話に集中すると、こうした音を自然に忘れてしまう。マイクは忘れてくれない。録音を始める前に、ヘッドホンをつけて、十秒だけ耳を澄ませる。気になる音があれば、場所を少し変えるか、音が過ぎるのを待つ。\nもう一つ、その場の何も話していない音を、三十秒ほど録っておく。ルームトーンや環境音と呼ばれる。編集で間を詰めたり、言葉を差し替えたりしたとき、この音を下に敷くと、つなぎ目が目立たなくなる。",
+   "fig": {
+    "cap": "風はカバーで防ぎ、録る前に10秒聞き、無音の30秒を録る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">屋外で音を守る三つの手順</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">風カバー</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">毛のカバーで風を防ぐ</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">10秒 聞く</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">エンジン・カート・工事</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">30秒 無音を録る</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">編集のつなぎに敷く</text></svg>"
+   }
+  },
+  {
+   "h": "音は、別にもう一本",
+   "body": "音は、撮り直しがきかない。だから、プロは必ず予備を持つ。\nまず、ピンマイクの音を、カメラに送るだけでなく、送信機の中でも録っておく。最近の無線マイクには、本体に録音できるものが多い。無線は、ときどき途切れる。ゴルフ場のように広い場所で、カメラと出演者が離れると、なおさらだ。途切れた瞬間の音が、送信機の中に残っていれば助かる。\n次に、音の大きさ。録音の目盛りは、いちばん上がゼロで、それを超えると音が割れる。割れた音は、もう元に戻らない。声の大きな所が、マイナス十二デシベル前後に来るように合わせておくと、急な笑い声にも余裕がある。最近は、三十二ビットフロートという、割れにくい録り方ができる機材も増えた。\nそして、撮影が終わったら、その日のうちに音を聞く。画は見るのに、音は聞かない人が多い。家に帰ってから気づいても、ゴルフ場にはもう戻れない。\n第8講で、ディレクターは最後に通して見る責任を持つ、と話した。音も同じだ。聞いて確かめるところまでが、ディレクターの仕事だと思う。",
+   "fig": {
+    "cap": "声の山はマイナス12dB前後。ゼロを超えると割れて戻らない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">割らない・失わない</text><rect x=\"80\" y=\"90\" width=\"440\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"80\" y=\"90\" width=\"293\" height=\"48\" fill=\"#1F4FD8\"/><rect x=\"373\" y=\"90\" width=\"73\" height=\"48\" fill=\"#F4C744\"/><rect x=\"446\" y=\"90\" width=\"74\" height=\"48\" fill=\"#E8452C\"/><rect x=\"80\" y=\"90\" width=\"440\" height=\"48\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"373\" y1=\"80\" x2=\"373\" y2=\"150\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"373\" y=\"176\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">−12dB</text><line x1=\"520\" y1=\"80\" x2=\"520\" y2=\"150\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"520\" y=\"176\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">0</text><text x=\"225\" y=\"120\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">声はここまで</text><text x=\"300\" y=\"232\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">予備：送信機の中でも録る</text><text x=\"300\" y=\"266\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">その日のうちに、ヘッドホンで聞く</text></svg>"
+   }
+  },
+  {
+   "h": "編集者に、音を渡す",
+   "body": "最後に、撮った音を編集者へ渡すときの話をしておく。\n外注の編集者にとって、いちばん困るのは、どの音がどこにあるか分からないことだ。カメラの音、ピンマイクの予備、環境音。ファイルが何十個も並ぶと、それを探して合わせるだけで一時間が消える。\nだから、フォルダを分けて名前をつける。カメラごと、マイクごとに分け、誰のピンマイクかをファイル名に書く。そして、メモを一行添える。三ホール目は無線が途切れたので、送信機の音を使ってください。環境音は各ホールの最初に三十秒ずつあります。これだけで、編集者は迷わない。\n撮影の最初に、カメラの前で手を一回たたいておくのも昔からの知恵だ。画と音の山が一致する点ができるので、別々に録った音を合わせやすくなる。今の編集ソフトは波形で自動的に合わせてくれるが、合わないときの命綱になる。\n音を大事にするチームは、見ている人には気づかれない。気づかれないことが、いちばんの褒め言葉なのだと思う。",
+   "fig": {
+    "cap": "音はフォルダと名前で分け、一行のメモを添えて渡す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">編集者が迷わない渡し方</text><rect x=\"60\" y=\"84\" width=\"220\" height=\"52\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"116.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カメラA・カメラB</text><rect x=\"60\" y=\"148\" width=\"220\" height=\"52\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"180.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">ピン_井上・ピン_相手</text><rect x=\"60\" y=\"212\" width=\"220\" height=\"52\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"244.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">環境音_各ホール</text><line x1=\"296\" y1=\"174\" x2=\"324\" y2=\"174\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"330,174 320.996,178.35 320.996,169.65\" fill=\"#141414\"/><rect x=\"340\" y=\"120\" width=\"210\" height=\"110\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"445\" y=\"169.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">メモ一行</text><text x=\"445\" y=\"192.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">3H目は予備の音を</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "音は距離で決まる。距離が2倍で声は約6dB下がる。マイクは画面に入らない限界まで口に近づける",
+  "風はカバーで録る前に防ぐ。録る前に10秒耳を澄ませ、話していない30秒の環境音を録っておく",
+  "声の山はマイナス12dB前後。送信機の中でも予備を録り、その日のうちに聞いて確かめる"
+ ],
+ "practice": {
+  "title": "距離の違いを聞き比べる",
+  "body": "スマホを二台、またはスマホとカメラを用意する。一つは口から20センチ、もう一つは2メートル離して置き、同じ文を30秒読む。換気扇やテレビをつけた部屋でもう一度録る。ヘッドホンで聞き比べ、声と雑音のバランスがどう変わるかをメモする。最後に、次の撮影の音の分担を一行で書く。例：主役二人はピンマイク、空気はカメラ。"
+ },
+ "books": [
+  {
+   "title": "The Location Sound Bible",
+   "who": "リック・ヴィアーズ",
+   "why": "マイクの選び方と置き方、風対策、ルームトーンまで、現場録音の基本を実践的にまとめた一冊"
+  },
+  {
+   "title": "映画の瞬き 映像編集という仕事",
+   "who": "ウォルター・マーチ",
+   "why": "音響の仕事でも知られる編集者が、映像と音の関係を語る。音を軽く見ない理由が分かる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "デシベル",
+   "d": "音の大きさの差を表す単位。マイクからの距離が2倍になると約6デシベル下がる。録音の目盛りは0が上限で、超えると割れる。"
+  },
+  {
+   "w": "ガンマイク",
+   "d": "細長い形で、前の方向の音を強く拾うマイク。ショットガンマイクとも。棒の先につけ、画面の外から口を狙う。"
+  },
+  {
+   "w": "デッドキャット",
+   "d": "ガンマイクにかぶせる、毛足の長い風よけのカバー。屋外の風の音を大きく減らす。"
+  },
+  {
+   "w": "ルームトーン",
+   "d": "誰も話していないときの、その場の空気の音。編集のつなぎ目に敷いて、音の途切れを目立たなくする。"
+  },
+  {
+   "w": "三十二ビットフロート",
+   "d": "非常に広い大きさの幅を記録できる録音方式。大きな音でも割れにくく、あとで音量を整えられる。"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "no": 34,
+ "book": "video",
+ "n": 17,
+ "part": "第3部 撮影",
+ "date": "2026-12-17",
+ "title": "編集で困らない撮り方",
+ "kicker": "編集室で泣かないために",
+ "lead": "編集をしていて、困る瞬間がある。この言葉の途中で切りたいのに、つなぐ画がない。ここで話を飛ばしたいのに、同じ顔の画が続いてしまう。動きが始まる前で録画が止まっている。こうした困りごとの多くは、編集の腕では解決できない。原因は撮影にある。今日は、編集で困らないための撮り方を話す。引きと寄りとインサートという三種類の画、録画の前後に残す余裕、そしてショットリストだ。編集者の目で撮る、と言い換えてもいいと思う。",
+ "review": [
+  {
+   "q": "マイクからの距離が2倍になると、声はどれくらい下がるのだったか。",
+   "a": "約6デシベル下がる。雑音はほぼそのままなので、マイクは口に近づける。"
+  },
+  {
+   "q": "構図で、人の目はどの線に置くのだったか。余白はどちら側に残すか。",
+   "a": "上の三分の一の線に置く。向いている先、進む先の側に余白を残す。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "カバレッジという考え方",
+   "body": "映画の現場には、カバレッジという言葉がある。一つの場面を、いろいろな大きさと角度で撮って、編集の選択肢を揃えておくことだ。保険のように場面を覆う、という意味でもある。\nなぜ必要なのか。編集では、画を短くしたり、順番を入れ替えたり、間を詰めたりする。そのとき、同じ一つの画しかないと、どこで切っても、画面の中の人がぴょんと跳ねる。第4部で詳しく話すが、跳ねるつなぎは、狙って使えば武器になる。でも、狙っていないのに跳ねると、ただの傷に見える。\n別の画があれば、話は変わる。引きの画から寄りの画へ移ると、見る人は自然に受け入れる。そのあいだに時間を飛ばしても、気づかれない。カバレッジとは、編集者に、切ってもいい場所を渡しておくことなのだと思う。\nYouTubeのロケでは、カメラは一台か二台のことが多い。全部を揃えるのは難しい。だからこそ、何を最低限揃えるかを、先に決めておく必要がある。",
+   "fig": {
+    "cap": "一つの画だけだと切るたびに跳ねる。別の画があれば自然につなげる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カバレッジ＝切ってもいい場所</text><text x=\"70\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">一つだけ</text><rect x=\"170\" y=\"76\" width=\"84\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"262\" y=\"76\" width=\"84\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"354\" y=\"76\" width=\"84\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"76\" width=\"84\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"212\" y=\"107\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"304\" y=\"107\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"396\" y=\"107\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"488\" y=\"107\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"390\" y=\"148\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">切るたびに跳ねる</text><text x=\"70\" y=\"206\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"start\">揃える</text><rect x=\"170\" y=\"182\" width=\"84\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"262\" y=\"182\" width=\"84\" height=\"48\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"354\" y=\"182\" width=\"84\" height=\"48\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"182\" width=\"84\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"212\" y=\"213\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"304\" y=\"213\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">寄り</text><text x=\"396\" y=\"213\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">手元</text><text x=\"488\" y=\"213\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><text x=\"390\" y=\"256\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">時間を飛ばしても気づかれない</text></svg>"
+   }
+  },
+  {
+   "h": "引き、寄り、インサート",
+   "body": "揃える画は、大きく三種類だ。\n一つ目は、引きの画。場所と人の位置関係が分かる広い画だ。どこにいて、誰と誰がいるのか。ゴルフなら、ティーグラウンドに三人が立っている全体の様子。場面の最初と、場所が変わったときに必ず要る。\n二つ目は、寄りの画。顔や上半身。表情と声を届ける画で、動画の感情の大半はここで運ばれる。第2講で話したように、映像の強みは表情や声や間で気持ちを動かすことだった。その中心がこの画だ。\n三つ目は、インサート。手元や物の画だ。ボールを置く手、グリップを握る指、スコアカードに書く鉛筆、カップに落ちる瞬間。インサートは、編集のいちばんの味方になる。話の途中にはさめば、言葉を自由に詰められる。場面の切れ目に置けば、時間の経過を伝えられる。\n素人は、引きと寄りだけを撮って満足する。プロは、インサートを意識して撮りためる。場所が変わるたびに、手元と物を三つずつ撮る。この習慣だけで、編集の自由はぐんと広がる。",
+   "fig": {
+    "cap": "引きで場所を、寄りで気持ちを、インサートで編集の自由を",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">揃える三種類の画</text><rect x=\"40\" y=\"86\" width=\"160\" height=\"100\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"143.92\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">引き</text><rect x=\"220\" y=\"86\" width=\"160\" height=\"100\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"143.92\" font-size=\"22\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">寄り</text><rect x=\"400\" y=\"86\" width=\"160\" height=\"100\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"143.92\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">インサート</text><text x=\"120\" y=\"216\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">どこで・誰と</text><text x=\"300\" y=\"216\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">表情・声</text><text x=\"480\" y=\"216\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">手元・物</text><text x=\"120\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">場面の始まりに</text><text x=\"300\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">感情を運ぶ</text><text x=\"480\" y=\"244\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">言葉を詰められる</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">場所が変わるたびに、手元と物を三つずつ</text></svg>"
+   }
+  },
+  {
+   "h": "前後に、余裕を残す",
+   "body": "次は、録画のボタンを押すタイミングの話だ。\n編集で意外に困るのが、動きの始まりと終わりが切れている素材だ。スイングの直前で録画が始まり、ボールが飛んでいく途中で止まっている。これでは、どこで切るかの自由がない。\n目安を一つ挙げると、動きや話の前後に、それぞれ五秒ほどの余裕を残す。録画を押してから、一呼吸おいて合図を出す。話が終わっても、すぐには止めない。この前後の余白が、編集では切りしろになる。\n終わったあとの数秒には、もう一つ価値がある。本番の緊張が解けた瞬間の表情や、思わず出た一言が、そこに写っていることが多い。第14講で、答えのあとに三秒から五秒待つと話した。録画も同じで、止めるのを少し待つと、思いがけない宝物が残る。\nもう一つ、前回の講で話した、手を一回たたく合図も、この前の余裕の中で行う。カメラを止めないことは、記録媒体を少し多く使うだけで、ほとんど損がない。迷ったら、回しておく。",
+   "fig": {
+    "cap": "動きの前後に約5秒。止めるのを待つと、素の表情が残る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">録画は、前後に余裕を</text><rect x=\"60\" y=\"120\" width=\"480\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"120\" width=\"80\" height=\"56\" fill=\"#C9C2B6\"/><rect x=\"460\" y=\"120\" width=\"80\" height=\"56\" fill=\"#C9C2B6\"/><rect x=\"140\" y=\"120\" width=\"320\" height=\"56\" fill=\"#1F4FD8\"/><rect x=\"60\" y=\"120\" width=\"480\" height=\"56\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"100\" y=\"154\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">5秒</text><text x=\"300\" y=\"154\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">本番の動き</text><text x=\"500\" y=\"154\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">5秒</text><text x=\"100\" y=\"210\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">合図・手をたたく</text><text x=\"500\" y=\"210\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">素の一言</text><line x1=\"500\" y1=\"236\" x2=\"500\" y2=\"228\" stroke=\"#E8452C\" stroke-width=\"2\"/><polygon points=\"500,222 504.35,231.004 495.65,231.004\" fill=\"#E8452C\"/><text x=\"300\" y=\"276\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">迷ったら、回しておく</text></svg>"
+   }
+  },
+  {
+   "h": "ショットリストを作る",
+   "body": "では、ロケの当日、何をどこまで撮ればいいのか。それを前もって書き出したものが、ショットリストだ。\n第12講で、構成台本に必ず撮るものを書くと話した。ショットリストは、それをもう一段細かくしたものだ。場面ごとに、引き、寄り、インサートのどれを、何本撮るかを並べる。たとえば、一番ホールのティーショット。引きで三人の位置。寄りで打つ人の表情。インサートでティーにボールを置く手。後ろからの画で球の行方。打ったあとのリアクションの寄り。\n書くときのコツは、全部を同じ重さで並べないことだ。必ず撮るもの、できれば撮るもの、余裕があれば撮るもの、と三段に分ける。現場で時間が足りなくなったら、下の段から削る。上の段だけは、どんなに押しても撮る。\nショットリストは、カメラマンへの指示書にもなる。外の人に撮影を頼むとき、この紙が一枚あるだけで、狙いと必要な画がすぐに伝わる。",
+   "fig": {
+    "cap": "場面ごとに画を並べ、三段に分ける。押したら下から削る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ショットリストの例</text><rect x=\"60\" y=\"74\" width=\"480\" height=\"226\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"74\" width=\"480\" height=\"40\" fill=\"#1F4FD8\"/><rect x=\"60\" y=\"74\" width=\"480\" height=\"226\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">1H ティーショット</text><text x=\"90\" y=\"146\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"start\">必ず</text><text x=\"200\" y=\"146\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">引き：三人の位置</text><text x=\"90\" y=\"180\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"start\">必ず</text><text x=\"200\" y=\"180\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">寄り：打つ人の顔</text><text x=\"90\" y=\"214\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"start\">必ず</text><text x=\"200\" y=\"214\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">後ろ：球の行方</text><text x=\"90\" y=\"248\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">できれば</text><text x=\"200\" y=\"248\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">手元：ボールを置く</text><text x=\"90\" y=\"282\" font-size=\"15\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">余裕で</text><text x=\"200\" y=\"282\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">空・旗のインサート</text></svg>"
+   }
+  },
+  {
+   "h": "ディレクターは、編集室を想像する",
+   "body": "最後に、ディレクターの目で今日の話をまとめておく。\n撮影の現場で、ディレクターがいつも頭に置いておきたいのは、この素材を編集室で開いたときの景色だ。この場面は何秒になるか。どこで切るか。切ったあと、次に何の画が来るか。それを想像しながら現場を見ると、足りない画がはっきり見えてくる。\nたとえば、出演者が長く話した場面。編集では、きっと半分に詰める。そのとき、詰めた所にはさむ画があるか。うなずく相手の寄りや、手元のインサートがなければ、撮っておく。リアクションの画は、話している最中には誰も撮ろうと思わない。だから、ディレクターが言う。今の話を聞いている顔を、十秒だけください、と。\n撮影の終わりには、ショットリストを見返して、上の段に抜けがないかを確かめる。ここで五分使えば、編集で何時間も悩まずに済む。撮影は、編集のための準備でもある。撮る人が編集を知っているほど、素材はやさしくなるのだと思う。",
+   "fig": {
+    "cap": "現場で編集室を想像し、はさむ画と抜けを確かめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">編集者の目で撮る</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">現場</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">何秒になるか</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">編集室を</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">想像する</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">どこで切るか</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">足りない画</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">を撮る</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">聞いている顔を10秒</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "カバレッジは編集者に切ってもいい場所を渡すこと。引き・寄り・インサートの三種類を揃える",
+  "動きと話の前後に約5秒の余裕を残す。止めるのを待つと素の表情が残る。迷ったら回す",
+  "ショットリストは場面ごとの画を三段に分ける。現場で編集室を想像し、はさむ画を撮る"
+ ],
+ "practice": {
+  "title": "次の撮影のショットリスト",
+  "body": "次に撮る予定の動画から一つの場面を選び、ショットリストを書く。引き・寄り・インサートを最低一つずつ入れ、全部で六から八本にする。それぞれに、必ず・できれば・余裕で、の印をつける。最後に、過去の自分の編集で、はさむ画がなくて困った場面を一つ思い出し、それを防ぐ一本を足す。"
+ },
+ "books": [
+  {
+   "title": "Grammar of the Shot",
+   "who": "ロイ・トンプソン、クリストファー・ボーエン",
+   "why": "引き・寄り・インサートなどの画の種類と、編集を見越した撮り方を図で学べる"
+  },
+  {
+   "title": "映画術 ヒッチコック・トリュフォー",
+   "who": "フランソワ・トリュフォー",
+   "why": "ヒッチコックが撮る前に編集まで決めていたことを、本人の言葉で知ることができる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "カバレッジ",
+   "d": "一つの場面を、いろいろな大きさや角度で撮っておくこと。編集でつなぎや時間の省略ができるようにするための備え。"
+  },
+  {
+   "w": "インサート",
+   "d": "手元や物などを写した短い画。話の途中にはさんで間を詰めたり、時間の経過を伝えたりするのに使う。"
+  },
+  {
+   "w": "ショットリスト",
+   "d": "撮る画を場面ごとに並べた一覧。画の大きさや角度、優先度を書き、現場での撮り漏れを防ぐ。"
+  },
+  {
+   "w": "切りしろ",
+   "d": "編集で切る位置を選べるように、動きや話の前後に残しておく余分な時間。"
+  }
+ ]
+}

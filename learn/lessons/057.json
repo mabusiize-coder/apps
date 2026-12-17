@@ -1,0 +1,93 @@
+{
+ "no": 57,
+ "book": "design",
+ "n": 29,
+ "part": "第7部 プロとして",
+ "date": "2026-12-17",
+ "title": "案の出し方と伝え方",
+ "kicker": "良い案は、比べられて、言葉で渡される",
+ "lead": "デザインは、一人で作って終わりではない。誰かに見せて、選んでもらい、直して、世に出る。今日は、その途中の話だ。案をいくつ、どう出すか。なぜこの形にしたのかを、どう言葉にするか。そして、戻ってきた修正を、どう受け取るか。同じデザインでも、出し方と伝え方で、通るかどうかが大きく変わる。ここが分かると、フィードバックと修正のやり取りが、ぐっと短く、気持ちよくなる。",
+ "review": [
+  {
+   "q": "サムネイルの主役は、いくつまでにするのだったか。よくある組み合わせは何か。",
+   "a": "二つまで。人の顔と、何についての動画かを示すもの。"
+  },
+  {
+   "q": "UXの設計で、画面を考える前に、まず何を確かめるのだったか。",
+   "a": "使う人の目的。その人が何をしに来たのかから、導線と情報のまとまりを決める。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "なぜ、複数の案を出すのか",
+   "body": "一つの案だけを見せると、見る人にできることは、良いか悪いかを言うことだけになる。そして、悪いと言われたら、また一からやり直しだ。\n複数の案を見せると、話が変わる。見る人は、比べることができる。こっちの色が好き、こっちの文字の大きさがいい、と具体的に言える。比べることで、相手自身も、自分が何を求めていたのかに気づく。\n作る側にとっても、複数の案は役に立つ。一つ目の案は、たいてい、いちばん最初に思いついた、ありふれた形になる。二つ目、三つ目を考えようとすると、自然と、別の切り口を探すことになる。第3講で、うまいデザインを分解して盗む、と話した。案を増やすことは、自分の引き出しを、全部開けてみることでもある。\nただし、案は多ければいいわけではない。十案を並べられると、見る人は選べなくなる。選ぶ人の頭が整理できる数として、三案くらいがちょうどいい。",
+   "fig": {
+    "cap": "一案だと良いか悪いかだけ。複数案だと、比べて具体的に話せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">なぜ複数の案か</text><rect x=\"70\" y=\"90\" width=\"150\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"145\" y=\"152\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一案</text><text x=\"145\" y=\"232\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">良い？悪い？</text><rect x=\"280\" y=\"90\" width=\"80\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"374\" y=\"90\" width=\"80\" height=\"110\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"468\" y=\"90\" width=\"80\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"320\" y=\"152\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">A</text><text x=\"414\" y=\"152\" font-size=\"22\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">B</text><text x=\"508\" y=\"152\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">C</text><text x=\"415\" y=\"232\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">どこが、どう良いか</text></svg>"
+   }
+  },
+  {
+   "h": "三案は、方向を変える",
+   "body": "三案を出すときに、よくある失敗がある。色だけ違う三案、文字の大きさだけ違う三案を出してしまうことだ。それでは、見る人には、ほとんど同じものに見える。\n三案は、方向を変えて作る。一つのやり方は、守る案、攻める案、そのあいだの案、の三つにすることだ。\n守る案は、相手の期待にまっすぐ応える。言われた条件を、きちんと満たす形だ。攻める案は、自分がいちばん良いと思う、少し冒険した形だ。そのあいだの案は、両方の良い所を合わせた形になる。\nもう一つのやり方は、何を主役にするかで分けることだ。写真を主役にした案、言葉を主役にした案、色や形を主役にした案。第21講で話した大・中・小の、大を何にするかを変えるのだ。\nどちらのやり方でも、三案すべてが、目的に合っていることが前提だ。わざと弱い案を混ぜて、本命を選ばせる、というやり方は、すぐに見抜かれる。どれを選ばれても、自信を持って仕上げられる三案だけを出す。そして、自分ならこれを選ぶ、という一案は、理由と一緒に伝える。",
+   "fig": {
+    "cap": "色違いの三案ではなく、方向の違う三案を出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">三案の作り方</text><text x=\"150\" y=\"82\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">色違いの三案</text><rect x=\"60\" y=\"96\" width=\"54\" height=\"72\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"124\" y=\"96\" width=\"54\" height=\"72\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"188\" y=\"96\" width=\"54\" height=\"72\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"430\" y=\"82\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">方向の違う三案</text><rect x=\"330\" y=\"96\" width=\"60\" height=\"72\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"360\" y=\"137.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">守る</text><rect x=\"400\" y=\"96\" width=\"60\" height=\"72\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"137.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">間</text><rect x=\"470\" y=\"96\" width=\"60\" height=\"72\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"500\" y=\"137.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">攻め</text><text x=\"150\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">ほとんど同じに見える</text><text x=\"430\" y=\"200\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">本当に比べられる</text><text x=\"300\" y=\"262\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">どれも目的に合っていること。推す一案は理由と一緒に</text></svg>"
+   }
+  },
+  {
+   "h": "意図を、言葉にする",
+   "body": "案を見せるとき、黙って画面を見せるだけでは足りない。なぜこの形にしたのかを、言葉で伝える。\n伝える順番は、目的から始める。この広告は、初めて店に来る人に、気軽さを伝えるためのものです。だから、写真は店の外観ではなく、笑っている店員さんにしました。文字は丸みのある書体を選び、色は暖かい黄色を多めにしました。目的、だから、選んだもの。この順に話すと、聞く人は、一つ一つの判断の理由が分かる。\n好き嫌いの言葉は、なるべく使わない。この色が好きだから、ではなく、この色は、こういう気持ちを伝えるから、と話す。第17講で、色にはそれぞれ意味がある、と話した。デザインの知識は、作るためだけでなく、説明するためにも使える。\n意図を言葉にする練習は、作っている途中からできる。一つの要素を置くたびに、なぜここに、なぜこの大きさで、と自分に聞く。答えられない所は、たいてい、まだ詰めが甘い所だ。言葉にできるデザインは、迷いが少ないデザインでもある。",
+   "fig": {
+    "cap": "目的から始めて、だから、で一つ一つの判断をつなぐ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">意図を伝える順番</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目的</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><text x=\"95.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">気軽さを伝える</text><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">誰に</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><text x=\"231.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">初めての人</text><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">だから</text><text x=\"368.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">この形</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><text x=\"368.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">笑顔・丸い文字</text><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">こう</text><text x=\"504.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">伝わる</text><text x=\"504.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">入りやすい店</text></svg>"
+   }
+  },
+  {
+   "h": "修正の、裏の理由を聞く",
+   "body": "案を見せると、修正の言葉が返ってくる。ここで大事なのは、言われた言葉の、裏にある理由を聞くことだ。\nたとえば、ロゴをもっと大きくして、と言われたとする。言われたとおりに大きくするのは簡単だ。でも、その裏には、たいてい別の理由がある。会社の名前が、一目で分からないのが心配。あるいは、上司に、目立たないと言われた。理由が分かれば、ロゴを大きくする以外の答えも見えてくる。まわりの余白を広げる。ロゴの近くの要素を減らす。第6講の余白の話を思い出してほしい。小さくても目立つ方法は、いくつもある。\n理由を聞くときは、責める言い方にならないよう気をつける。なぜですか、ではなく、どんな所が気になりましたか、と聞く。相手は、デザインの言葉を持っていないことが多い。だから、言葉にならない気持ちを、こちらが一緒に探す。\n直したら、何を、なぜ直したかを短く添えて返す。ロゴが一目で分かるように、まわりの余白を広げました。こう伝えると、相手は、自分の気持ちが受け取られたと感じる。",
+   "fig": {
+    "cap": "もっと大きく、の裏の理由を聞けば、別の答えも見えてくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">修正の裏の理由</text><rect x=\"50\" y=\"90\" width=\"180\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"140\" y=\"126.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">もっと大きく</text><line x1=\"236\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"280,120 270.996,124.35 270.996,115.65\" fill=\"#141414\"/><rect x=\"290\" y=\"90\" width=\"260\" height=\"60\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"420\" y=\"126.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一目で、名前が分からない</text><line x1=\"420\" y1=\"156\" x2=\"420\" y2=\"180\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"420,186 415.65,176.996 424.35,176.996\" fill=\"#141414\"/><rect x=\"290\" y=\"192\" width=\"120\" height=\"54\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"350\" y=\"224.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">余白を広げる</text><rect x=\"430\" y=\"192\" width=\"120\" height=\"54\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"490\" y=\"224.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">要素を減らす</text><text x=\"140\" y=\"178\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">言葉どおりに直す前に</text></svg>"
+   }
+  },
+  {
+   "h": "修正を、味方にする",
+   "body": "修正が多いと、自分のデザインを否定されたように感じることがある。でも、修正は、敵ではない。デザインを、目的に近づけるための情報だ。\n修正を味方にするために、いくつかの工夫ができる。\n一つ目は、最初に目的と条件をしっかり聞いておくことだ。誰に、何を伝えたいか。使える色や、外せない言葉はあるか。いつまでに、どこに載るのか。ここを聞いておけば、大きなやり直しは、ほとんど起きない。\n二つ目は、早めに、荒い段階で見せることだ。仕上げてから方向違いが分かると、それまでの時間が無駄になる。線だけの下書きや、仮の文字の段階で一度見せると、方向のずれは小さいうちに直せる。\n三つ目は、修正の回数と範囲を、最初に決めておくことだ。お金をもらう仕事なら、何回まで直すかを、見積もりのときに伝えておく。お互いが安心して話せる。\nそして、修正のやり取りから、相手の好みや、言葉にならない基準を学ぶ。二回目、三回目の仕事では、最初から、それに合う案が出せるようになる。修正は、次の仕事を速くする、いちばん確かな記録だ。",
+   "fig": {
+    "cap": "目的を聞き、荒い段階で見せ、回数を決め、学んだことを次へ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">修正を味方にする</text><rect x=\"40\" y=\"96\" width=\"118\" height=\"80\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"99\" y=\"130.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目的と</text><text x=\"99\" y=\"152.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">条件を聞く</text><rect x=\"174\" y=\"96\" width=\"118\" height=\"80\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"233\" y=\"130.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">荒い段階で</text><text x=\"233\" y=\"152.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見せる</text><rect x=\"308\" y=\"96\" width=\"118\" height=\"80\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"367\" y=\"130.96\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">回数を</text><text x=\"367\" y=\"152.56\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">決めておく</text><rect x=\"442\" y=\"96\" width=\"118\" height=\"80\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"501\" y=\"130.96\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">次の仕事に</text><text x=\"501\" y=\"152.56\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">生かす</text><line x1=\"160\" y1=\"136\" x2=\"166\" y2=\"136\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"172,136 162.996,140.35 162.996,131.65\" fill=\"#141414\"/><line x1=\"294\" y1=\"136\" x2=\"300\" y2=\"136\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"306,136 296.996,140.35 296.996,131.65\" fill=\"#141414\"/><line x1=\"428\" y1=\"136\" x2=\"434\" y2=\"136\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"440,136 430.996,140.35 430.996,131.65\" fill=\"#141414\"/><text x=\"300\" y=\"232\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">修正は、目的に近づくための情報</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "案は三つくらい、色違いではなく方向を変えて出す。どれも目的に合う案だけを出し、推す一案は理由と一緒に",
+  "意図は、目的から始めて「だから、この形」と言葉でつなぐ。好き嫌いではなく、伝わるもので話す",
+  "修正は言葉どおりに直す前に裏の理由を聞く。目的を先に聞き、荒い段階で見せ、学んだことを次に生かす"
+ ],
+ "practice": {
+  "title": "三案と説明の一文",
+  "body": "身近な題材でバナーを一つ作る。たとえば、自分のチャンネルの告知や、近所の店の案内。守る案、攻める案、そのあいだの案の三つを、それぞれ十五分以内で作る。三つを並べ、それぞれに「目的は〇〇。だから〇〇にした」という説明を一文ずつ書く。最後に、自分が推す一案を選び、その理由を三行で書く。"
+ },
+ "books": [
+  {
+   "title": "佐藤可士和の超整理術",
+   "who": "佐藤可士和",
+   "why": "相手の思いを聞き出して整理し、デザインの意図を言葉で共有する考え方を、実際の仕事の例で知れる"
+  },
+  {
+   "title": "Articulating Design Decisions",
+   "who": "トム・グリーヴァー",
+   "why": "デザインの判断を相手に伝わる言葉で説明し、修正のやり取りを前に進める方法をまとめている"
+  }
+ ],
+ "terms": [
+  {
+   "w": "フィードバック",
+   "d": "作ったものを見た人から返ってくる意見や修正の要望。"
+  },
+  {
+   "w": "見積もり",
+   "d": "仕事を始める前に、金額や作業の範囲、修正の回数などを示して取り決めること。"
+  }
+ ]
+}

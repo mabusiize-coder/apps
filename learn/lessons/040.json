@@ -1,0 +1,97 @@
+{
+ "no": 40,
+ "book": "video",
+ "n": 20,
+ "part": "第4部 編集の基本",
+ "date": "2026-12-17",
+ "title": "テンポと間",
+ "kicker": "詰めるのは易しい。残すのが難しい",
+ "lead": "YouTubeの編集では、よく、テンポが大事だと言われる。たしかに、間延びした動画は、すぐに飛ばされる。そこで、言いよどみや息つぎを片っ端から切って、ぎゅうぎゅうに詰める。ところが、詰めすぎた動画は、今度は息が苦しい。笑いどころで笑えず、驚くところで驚けない。テンポとは、速さのことではなく、速い所と遅い所の配り方なのだと思う。今日は、何を詰めて何を残すか、間の長さ、そしてジャンプカットの使い所を話す。",
+ "review": [
+  {
+   "q": "マーチの六つの基準で、いちばん重いのは何だったか。その割合は。",
+   "a": "感情で、51パーセント。下の基準は、上の基準のために譲ってよい。"
+  },
+  {
+   "q": "出演者へのお題の、三つの条件は何だったか。",
+   "a": "一文で言えて、本気になれて、五分五分の難しさであること。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "テンポは、密度の配り方",
+   "body": "テンポを、ただの速さだと思うと、編集は迷子になる。\n音楽を思い出してほしい。速い曲でも、ずっと同じ強さで鳴っているわけではない。サビの前には、ふっと音が薄くなる瞬間がある。静かな曲でも、盛り上がる所では音が重なる。曲の心地よさは、速さそのものより、濃い所と薄い所の並び方から生まれる。\n動画も同じだ。テンポとは、時間の中での情報の密度の配り方だと言える。説明や移動のように、見る人がもう分かっている所は、ぎゅっと詰める。笑い、驚き、悔しさのように、気持ちが動く所は、ゆったり残す。この差がはっきりしているほど、動画はいきいきして見える。\n第2講で、映像は時間のデザインだと話した。人の注意は時間とともに減り、変化と予告でこぎ直す、と。テンポの配り方は、そのこぎ直しの、いちばん細かい単位の道具だ。一秒、半秒の差が、何千人もの見る人の指を、止めたり動かしたりしている。",
+   "fig": {
+    "cap": "分かっている所は詰め、気持ちが動く所はゆったり残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">テンポ＝密度の配り方</text><rect x=\"50\" y=\"120\" width=\"500\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"50\" y=\"120\" width=\"90\" height=\"56\" fill=\"#1F4FD8\"/><rect x=\"140\" y=\"120\" width=\"60\" height=\"56\" fill=\"#9DB3F0\"/><rect x=\"200\" y=\"120\" width=\"110\" height=\"56\" fill=\"#1F4FD8\"/><rect x=\"310\" y=\"120\" width=\"90\" height=\"56\" fill=\"#9DB3F0\"/><rect x=\"400\" y=\"120\" width=\"60\" height=\"56\" fill=\"#1F4FD8\"/><rect x=\"460\" y=\"120\" width=\"90\" height=\"56\" fill=\"#9DB3F0\"/><rect x=\"50\" y=\"120\" width=\"500\" height=\"56\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95\" y=\"154\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">説明</text><text x=\"170\" y=\"154\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">笑い</text><text x=\"255\" y=\"154\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">移動</text><text x=\"355\" y=\"154\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">驚き</text><text x=\"430\" y=\"154\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">説明</text><text x=\"505\" y=\"154\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">悔しさ</text><text x=\"300\" y=\"214\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">濃い＝詰める</text><text x=\"300\" y=\"246\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">薄い＝気持ちのために残す</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">速さより、濃い所と薄い所の並び方</text></svg>"
+   }
+  },
+  {
+   "h": "詰めるもの、残すもの",
+   "body": "では、具体的に、何を詰めて、何を残すのか。\n詰めるものから挙げる。言いよどみ。えーと、あのー、という言葉。言い直し。同じことを二度言っている所。話し始めるまでの準備の時間。歩いて移動しているだけの時間。そして、見る人がもう答えを知っている説明。こうした所は、思い切って切っていい。ここを残すと、見る人は、この動画はゆっくりだ、と感じて離れていく。\n残すものは、気持ちの動く瞬間とその前後だ。オチのあとの笑い。ボールがカップに向かって転がっている時間。外れた直後の沈黙。誰かが言葉を探して黙り込む数秒。こうした所は、切りたくなる気持ちをぐっとこらえる。\n素人の編集は、全部を同じ強さで詰める。すると、笑いの余韻まで切ってしまい、面白さが半分になる。プロは、詰めるときは容赦なく詰め、残すときは大胆に残す。前回の話で言えば、迷ったときの判断の軸は、やはり感情だ。この一秒に、気持ちは入っているか。入っていれば残す。入っていなければ切る。",
+   "fig": {
+    "cap": "気持ちが入っていない秒は切り、気持ちが入っている秒は残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">詰めるもの・残すもの</text><rect x=\"40\" y=\"72\" width=\"250\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">詰める</text><rect x=\"40\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"60\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">言いよどみ・言い直し</text><text x=\"60\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">話し始めの準備</text><text x=\"60\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">ただの移動・既知の説明</text><rect x=\"310\" y=\"72\" width=\"250\" height=\"44\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">残す</text><rect x=\"310\" y=\"116\" width=\"250\" height=\"196\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"330\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">オチのあとの笑い</text><text x=\"330\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">カップへ転がる時間</text><text x=\"330\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">外れた直後の沈黙</text></svg>"
+   }
+  },
+  {
+   "h": "間の長さ",
+   "body": "残す、と決めた所を、どれくらい残すのか。間の長さの話だ。\n間には、大きく二つある。何かが起きる前の間と、起きたあとの間だ。\n起きる前の間は、期待をためる。パットを打つ前の、静かな構え。結果を発表する前の、一瞬の沈黙。ここを少し長めにとると、見る人の息が止まる。ただし、ためすぎると、じれったくなる。ためるのは、見る人がもう結果を知りたくてたまらない所だけでいい。\n起きたあとの間は、気持ちを受け止める時間だ。笑いのあとなら、笑い声が少しおさまるまで。驚きのあとなら、表情が変わりきるまで。目安として、リアクションの顔は、一秒から二秒ほど見せると、見る人の気持ちが追いつく。半秒で切ると、見る人はまだ笑い始めてもいない。\n間の長さを決めるいちばん確かな方法は、自分の体で測ることだ。編集した所を、通して再生する。自分が笑い終わる前に次へ行ってしまったら、短すぎる。笑い終わって、まだ画面が続いていたら、長すぎる。自分の呼吸と、画面の呼吸を合わせていく。",
+   "fig": {
+    "cap": "起きる前の間は期待をため、起きたあとの間は気持ちを受け止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">二つの間</text><rect x=\"60\" y=\"130\" width=\"150\" height=\"50\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"210\" y=\"130\" width=\"180\" height=\"50\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"390\" y=\"130\" width=\"150\" height=\"50\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"135\" y=\"162\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">前の間</text><text x=\"300\" y=\"162\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">出来事</text><text x=\"465\" y=\"162\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">あとの間</text><text x=\"135\" y=\"214\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">期待をためる</text><text x=\"465\" y=\"214\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">気持ちを受け止める</text><text x=\"135\" y=\"240\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ためすぎない</text><text x=\"465\" y=\"240\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">顔は1〜2秒</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">自分の呼吸と、画面の呼吸を合わせる</text></svg>"
+   }
+  },
+  {
+   "h": "ジャンプカットの使い所",
+   "body": "同じ画角のまま、途中を抜いてつなぐと、画面の中の人がぴょんと跳ねる。これをジャンプカットという。第17講で、狙っていない跳ねは傷に見える、と話した。でも、狙って使えば、ジャンプカットは強い道具になる。\nもともとジャンプカットは、映画の世界では、つながりの約束を破る大胆な技として使われてきた。それが、カメラに向かって一人で話す動画で、時間を詰める定番の方法になった。見る人も慣れて、跳ねることを、テンポの良さとして受け取るようになった。\n使い所は、一人が話し続ける場面、説明の場面、準備や作業の様子を早回しで見せたい場面だ。逆に、使わないほうがいい所もある。気持ちが高まっている場面、感動の場面だ。そこで跳ねると、見る人ははっと我に返ってしまう。\n跳ねの違和感をやわらげる小さな技もある。抜いたあとの画を、一割から二割ほど拡大して、少し寄った画に見せる方法だ。画角がわずかに変わるので、跳ねが、寄りへの切り替えのように見える。ただ、毎回同じ拡大を繰り返すと、それはそれでくせが目立つので、拡大と元の大きさを交互にするといい。",
+   "fig": {
+    "cap": "説明では時間を詰める道具、感動の場面では使わない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ジャンプカット</text><rect x=\"40\" y=\"86\" width=\"140\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"110\" y=\"137.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">話す</text><rect x=\"220\" y=\"86\" width=\"140\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"290\" y=\"137.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">話す</text><rect x=\"400\" y=\"86\" width=\"140\" height=\"90\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"470\" y=\"137.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">少し寄る</text><text x=\"200\" y=\"138\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">跳</text><text x=\"380\" y=\"138\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">跳</text><text x=\"300\" y=\"214\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">使う：一人の説明・作業の早回し</text><text x=\"300\" y=\"244\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">使わない：気持ちが高まる場面</text><text x=\"300\" y=\"284\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">拡大と元の大きさを交互に</text></svg>"
+   }
+  },
+  {
+   "h": "外注の編集者に、テンポを伝える",
+   "body": "最後に、テンポを人に伝える方法を考えておく。テンポは感覚的なものなので、指示がいちばん難しい所だ。\nもっとテンポよく、とだけ言うと、編集者はたいてい、全体を均等に詰めてくる。すると、前の節で話したように、笑いの余韻まで削られてしまう。テンポを伝えるときは、どこを詰めて、どこを残すかを、場所で言う。三分から四分の移動は半分に。九分のパットのあとのリアクションは、今より一秒長く。こう書けば、誤解の余地がない。\nもう一つ有効なのは、お手本を渡すことだ。このチャンネルのこの回の、この場面くらいのテンポで、とタイムコードつきで示す。言葉で説明するより、ずっと早く伝わる。\nそして、ディレクターとして、通しで見たときの体感を大事にする。一場面ずつ見ると、どれもちょうどいい長さに見える。でも、通して見ると、同じテンポの場面が続いて、中だるみしていることがある。そのときは、どこか一か所を大胆に詰めるか、逆に一か所をたっぷり残して、緩急をつけ直す。テンポは、場面ごとではなく、一本全体で設計するものだと思う。",
+   "fig": {
+    "cap": "テンポは場所で指示し、お手本を渡し、一本全体で緩急を見る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">テンポを伝える三つの方法</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">場所で言う</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">3分の移動は半分に</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">お手本を</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">渡す</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">この回のこの場面</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">通しで</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">緩急を見る</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">中だるみを探す</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "テンポは速さではなく密度の配り方。分かっている所は詰め、気持ちが動く所は残す",
+  "間は前でためて、あとで受け止める。リアクションの顔は1〜2秒。自分の呼吸で長さを測る",
+  "ジャンプカットは説明や作業で使い、感動の場面では使わない。テンポの指示は場所とお手本で"
+ ],
+ "practice": {
+  "title": "緩急の地図を描く",
+  "body": "自分の動画を一本選び、通して見ながら、場面ごとに、詰めるべき・ちょうどいい・もっと残すべき、の三つで印をつける。紙に時間の帯を描き、濃い所と薄い所を塗り分ける。同じ濃さが三分以上続いている所があれば、そこが中だるみの候補だ。一か所を選び、詰めるか残すかして作り直し、前後を見比べる。"
+ },
+ "books": [
+  {
+   "title": "Grammar of the Edit",
+   "who": "ロイ・トンプソン、クリストファー・ボーエン",
+   "why": "カットのタイミングやジャンプカットなど、編集の基本の文法を図とともに整理した入門書"
+  },
+  {
+   "title": "映像の原則 改訂2版 ビギナーからプロまでのコンテ主義",
+   "who": "富野由悠季",
+   "why": "時間の流れと画の並べ方で、見る人の気持ちを運ぶ考え方を学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ジャンプカット",
+   "d": "同じ画角のまま途中を抜いてつなぎ、人や物が跳ねたように見えるカット。時間を詰めるために使われる。"
+  },
+  {
+   "w": "間",
+   "d": "言葉や動きのない、短い時間。期待をためたり、気持ちを受け止めたりする役目がある。"
+  },
+  {
+   "w": "タイムコード",
+   "d": "映像の中の位置を、時・分・秒・コマで表した番号。修正の指示で場所を正確に伝えるのに使う。"
+  }
+ ]
+}
