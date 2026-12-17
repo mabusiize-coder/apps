@@ -1,0 +1,101 @@
+{
+ "no": 52,
+ "book": "video",
+ "n": 26,
+ "part": "第4部 編集の基本",
+ "date": "2026-12-17",
+ "title": "カラーコレクションとグレーディング",
+ "kicker": "まず正しく、それから美しく",
+ "lead": "映像の色を整える作業には、二つの段階がある。一つは、カラーコレクション。撮ったときのずれを直して、正しい色と明るさに戻す作業だ。もう一つは、カラーグレーディング。正しくなった色を、意図した雰囲気へ作り込む作業だ。この順番を逆にすると、どれだけ時間をかけても、色は落ち着かない。今日は、補正から演出への順番、目ではなくスコープで見ること、そしてどんな色にしても肌の色を守ることを話す。",
+ "review": [
+  {
+   "q": "YouTubeの音の大きさの目安は、何LUFS前後だったか。",
+   "a": "マイナス14LUFS前後。いちばん大きな山はマイナス1くらいで止める。"
+  },
+  {
+   "q": "録画のボタンは、動きや話の前後に、それぞれ何秒ほど余裕を残すのだったか。",
+   "a": "約5秒。止めるのを少し待つと、素の表情や一言が残る。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "補正してから、演出する",
+   "body": "料理にたとえると分かりやすい。カラーコレクションは、下ごしらえだ。泥を落とし、筋を取り、大きさを揃える。カラーグレーディングは、味つけだ。和風にするか、洋風にするか、甘くするか、辛くするか。\n下ごしらえをせずに味つけを始めると、どうなるか。泥のついた野菜に、どんなにいいソースをかけても、おいしくはならない。色も同じだ。少し青っぽく撮れた素材に、暖かい雰囲気の色をかけると、青と暖かさが混ざって、濁った色になる。カットごとに明るさがばらばらのまま、同じ色をかけると、ばらばらのまま色だけが変わる。\nだから、順番は必ず、補正が先、演出があとだ。補正の段階では、まず明るさとコントラスト、次に色の偏り、最後にカットどうしを揃える。ここまでで、どのカットも、自然で、同じ日の同じ場所に見えるようになっていればいい。\n第15講で、撮影のときに色温度を数字で固定し、顔の明るさを揃える話をした。現場でそこまでできていれば、補正の手間はぐっと減る。編集の色の作業は、撮影の続きなのだと思う。",
+   "fig": {
+    "cap": "補正は下ごしらえ、演出は味つけ。順番を逆にすると濁る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色の作業の順番</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"157.275\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">明るさ・</text><text x=\"95.25\" y=\"177.525\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">コントラスト</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><text x=\"95.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">補正</text><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">色の偏り</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><text x=\"231.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">補正</text><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カットを</text><text x=\"368.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">揃える</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><text x=\"368.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">補正</text><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">雰囲気を</text><text x=\"504.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">作る</text><text x=\"504.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">演出</text></svg>"
+   }
+  },
+  {
+   "h": "目ではなく、スコープで見る",
+   "body": "色を整えるとき、自分の目だけを頼りにしてはいけない。理由は三つある。\n一つ目は、目はすぐ慣れることだ。少し青い画面を一分見つめていると、目はそれを白だと思い始める。第15講で、私たちの目は勝手に白を補正すると話した。編集の画面でも、それが起きる。二つ目は、画面そのものの色が正しいとは限らないことだ。パソコンの画面は、機種や設定によって、色も明るさも違う。三つ目は、部屋の明るさで見え方が変わることだ。\nそこで、スコープを使う。第15講で、波形モニターの話をした。明るさを縦の高さで見る道具だ。補正では、まず波形を見て、いちばん暗い所が下の端に、いちばん明るい所が上の端の手前に収まるように、黒と白の位置を決める。\n色の偏りは、パレードと呼ばれる表示で見る。赤と緑と青を、三本の波形に分けて並べたものだ。白や灰色の物の部分で、三本の高さが揃っていれば、偏りはない。青だけが高ければ、青に寄っている。\nPremiereでは、ルメトリスコープで、これらを全部表示できる。目は、最後の確認に使う。",
+   "fig": {
+    "cap": "白や灰色の所で、赤・緑・青の三本の高さが揃えば、偏りはない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><rect x=\"60\" y=\"80\" width=\"480\" height=\"180\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"3\"/><polyline points=\"80,230 110,200 140,130 180,150 200,220\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"140\" y=\"250\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">赤</text><polyline points=\"235,230 265,200 295,130 335,150 355,220\" fill=\"none\" stroke=\"#3FAE5A\" stroke-width=\"3\"/><text x=\"295\" y=\"250\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">緑</text><polyline points=\"390,230 420,200 450,104 490,150 510,220\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"450\" y=\"250\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">青</text><line x1=\"60\" y1=\"128\" x2=\"540\" y2=\"128\" stroke=\"#F4C744\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"300\" y=\"290\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">青だけ高い＝青に寄っている</text><text x=\"300\" y=\"64\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">パレード（赤・緑・青の波形）</text></svg>"
+   }
+  },
+  {
+   "h": "肌の色を、守る",
+   "body": "補正でも演出でも、いちばん大事にしたいのが、人の肌の色だ。\n人は、ほかの何の色より、肌の色の違和感に敏感だ。空が少し紫でも、芝が少し黄色くても、それは雰囲気として受け入れられる。でも、顔が緑がかっていたり、灰色にくすんでいたりすると、見る人は、なんとなく具合が悪そうだ、と感じてしまう。\n肌の色を確かめるには、ベクトルスコープという道具を使う。色の種類を、丸い時計の文字盤のような図の上で、方向で表したものだ。中心から遠いほど鮮やか。この図には、多くのソフトで、肌の色の目安になる一本の線が描かれている。人の肌の色は、肌の明るさや人種にかかわらず、だいたいこの線の近くに集まることが知られている。\n顔の部分だけを選んでスコープを見て、色がこの線から大きく外れていれば、色の偏りが残っている。補正の段階で、ここに戻しておく。\n演出で、画面全体を青っぽくしたり、緑っぽくしたりしたいときも、肌だけは線の近くに残す。Premiereの、特定の色だけを選んで調整する機能を使えば、肌の色を守ったまま、ほかの色だけを動かせる。",
+   "fig": {
+    "cap": "肌の色は、ベクトルスコープの肌の線の近くに集まる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><circle cx=\"220\" cy=\"180\" r=\"110\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"220\" y1=\"70\" x2=\"220\" y2=\"290\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"110\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"220\" y1=\"180\" x2=\"148\" y2=\"96\" stroke=\"#F4C744\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"148\" r=\"5\" fill=\"#E8A27A\"/><circle cx=\"182\" cy=\"142\" r=\"5\" fill=\"#E8A27A\"/><circle cx=\"196\" cy=\"152\" r=\"5\" fill=\"#E8A27A\"/><circle cx=\"186\" cy=\"156\" r=\"5\" fill=\"#E8A27A\"/><circle cx=\"178\" cy=\"136\" r=\"5\" fill=\"#E8A27A\"/><circle cx=\"192\" cy=\"138\" r=\"5\" fill=\"#E8A27A\"/><text x=\"140\" y=\"88\" font-size=\"15\" font-weight=\"700\" fill=\"#F4C744\" text-anchor=\"end\">肌の線</text><text x=\"220\" y=\"318\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ベクトルスコープ</text><text x=\"430\" y=\"140\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">顔だけ選んで見る</text><text x=\"430\" y=\"180\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">線から外れたら</text><text x=\"430\" y=\"204\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">偏りが残っている</text><text x=\"430\" y=\"250\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">演出でも肌は守る</text></svg>"
+   }
+  },
+  {
+   "h": "カットどうしを、揃える",
+   "body": "補正の最後の段階は、カットどうしを揃えることだ。\n一本の動画には、何十、何百ものカットがある。カメラが違う、時間が違う、雲の具合が違う。それぞれを一枚ずつ正しく直しても、並べると、少しずつ違って見えることがある。見る人にとっては、同じ場面なのに、カットが変わるたびに顔の色が変わる、と感じられる。\n揃えるときは、まず、基準のカットを一つ決める。その場面で、いちばんいい状態に撮れているカット、あるいは、いちばん長く映るカットだ。それを先に仕上げる。そして、ほかのカットを、その基準に合わせていく。\n合わせるときに見るのは、主に二つだ。顔の明るさが、波形の上で同じ高さにあるか。顔の色が、ベクトルスコープの上で同じ位置にあるか。第15講で話した、現場で顔の明るさをゼブラで合わせる作業の、編集版だと思えばいい。\nPremiereには、二つのカットを並べて比べる表示や、基準のカットの色に自動で近づける機能もある。自動の結果は、出発点として使い、最後は自分の目とスコープで確かめる。",
+   "fig": {
+    "cap": "基準のカットを一つ仕上げ、ほかのカットを顔の明るさと色で合わせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カットを揃える</text><rect x=\"230\" y=\"80\" width=\"140\" height=\"70\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"121.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">基準カット</text><rect x=\"60\" y=\"200\" width=\"140\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"130\" y=\"235.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カットA</text><rect x=\"230\" y=\"200\" width=\"140\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"235.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カットB</text><rect x=\"400\" y=\"200\" width=\"140\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"470\" y=\"235.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カットC</text><line x1=\"130\" y1=\"196\" x2=\"274.203\" y2=\"157.546\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"280,156 272.42,162.523 270.179,154.117\" fill=\"#141414\"/><line x1=\"300\" y1=\"196\" x2=\"300\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"300,156 304.35,165.004 295.65,165.004\" fill=\"#141414\"/><line x1=\"470\" y1=\"196\" x2=\"325.797\" y2=\"157.546\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"320,156 329.821,154.117 327.58,162.523\" fill=\"#141414\"/><text x=\"300\" y=\"296\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">顔の明るさ（波形）と色（ベクトル）を合わせる</text></svg>"
+   }
+  },
+  {
+   "h": "雰囲気を、作る",
+   "body": "補正が終わって、ようやく演出に入る。ここからは、正しさより、気持ちの問題だ。\n第1講で、見終わった人に残したい気持ちを、一語で決めると話した。色の演出も、その一語から始める。楽しい回なら、少し暖かく、明るく、鮮やかに。悔しさの残る回なら、少し冷たく、彩度を落として。しみじみした回なら、少し暗く、柔らかく。\nゴルフの動画では、芝と空の色が画面の大半を占める。芝の緑は、そのままだと、少し黄色く、あるいは鮮やかすぎて、目に強く見えることがある。芝の緑だけを選んで、少し落ち着かせると、人の顔が前に出てくる。空の青を、ほんの少し深くすると、晴れた日の気持ちよさが増す。\nただし、やりすぎに気をつけたい。色の演出は、見る人に気づかれないくらいが、ちょうどいいことが多い。最後に、スマホで見ることも忘れずに。スマホの画面は、パソコンより鮮やかに見えることが多いので、パソコンでちょうどいい鮮やかさが、スマホでは強すぎることがある。\nそして、一度決めた色の雰囲気は、シリーズで揃える。色も、チャンネルの声の一部になる。",
+   "fig": {
+    "cap": "残したい気持ちの一語から色を決め、芝を落ち着かせて顔を前に出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">雰囲気を作る</text><rect x=\"40\" y=\"90\" width=\"160\" height=\"80\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"137.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">楽しい</text><rect x=\"220\" y=\"90\" width=\"160\" height=\"80\" fill=\"#7F95B8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"137.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">悔しい</text><rect x=\"400\" y=\"90\" width=\"160\" height=\"80\" fill=\"#8C7B68\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"137.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">しみじみ</text><text x=\"120\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">暖かく・明るく</text><text x=\"300\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">冷たく・彩度を下げ</text><text x=\"480\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">暗く・柔らかく</text><text x=\"300\" y=\"262\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">芝の緑を少し落ち着かせると、顔が前に出る</text><text x=\"300\" y=\"294\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">最後にスマホで確かめる</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "色の作業は、補正が先、演出があと。補正は明るさ、色の偏り、カットを揃えるの順",
+  "目は慣れてだまされるので、波形とパレードとベクトルスコープで見る。肌の色は肌の線の近くに守る",
+  "基準のカットを仕上げてほかを合わせる。演出は残したい気持ちの一語から決め、スマホで確かめる"
+ ],
+ "practice": {
+  "title": "一場面を補正から仕上げる",
+  "body": "Premiereで、同じ出演者が映る三つのカットを選ぶ。ルメトリスコープで波形とパレードを出し、一つ目のカットの黒と白の位置と色の偏りを直して、基準にする。残りの二つを、顔の明るさと色で基準に合わせる。最後に、その回の気持ちの一語を決めて、雰囲気を少しだけ足し、パソコンとスマホで見比べる。"
+ },
+ "books": [
+  {
+   "title": "The Art and Technique of Digital Color Correction",
+   "who": "スティーブ・ハルフィッシュ",
+   "why": "補正から演出までの手順と、スコープの読み方を、実際の作業に沿って学べる"
+  },
+  {
+   "title": "Color Correction Handbook",
+   "who": "アレクシス・ヴァン・ハークマン",
+   "why": "肌の色の守り方やカットの揃え方など、色の仕事の判断基準を詳しくまとめた定番"
+  }
+ ],
+ "terms": [
+  {
+   "w": "カラーコレクション",
+   "d": "撮影のときの明るさや色のずれを直し、正しい状態に戻す作業。色の演出の前に行う。"
+  },
+  {
+   "w": "カラーグレーディング",
+   "d": "補正したあとの映像の色を、意図した雰囲気に作り込む作業。"
+  },
+  {
+   "w": "パレード",
+   "d": "映像を赤・緑・青の三つの波形に分けて並べた表示。白や灰色の所で高さが揃えば色の偏りはない。"
+  },
+  {
+   "w": "ベクトルスコープ",
+   "d": "色の種類を方向、鮮やかさを中心からの距離で表す丸い図。肌の色の目安の線がある。"
+  }
+ ]
+}

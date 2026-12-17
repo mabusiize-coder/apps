@@ -1,0 +1,105 @@
+{
+ "no": 49,
+ "book": "design",
+ "n": 25,
+ "part": "第6部 Webデザイン",
+ "date": "2026-12-17",
+ "title": "Figmaの実務",
+ "kicker": "一度決めたら、二度と作らない",
+ "lead": "ここまで、デザインの考え方を話してきた。今日は少し趣向を変えて、道具の話をする。Figmaだ。Webの画面やアプリのデザインでは、今いちばん広く使われている道具の一つで、サムネイルやテロップの見本作りにも使える。Figmaには機能がたくさんあるが、仕事の速さと正確さを大きく変えるのは、三つだけだと思う。色や文字を名前で管理するスタイルと変数。何度も使う部品をまとめるコンポーネント。そして、中身に合わせて伸び縮みするオートレイアウトだ。",
+ "review": [
+  {
+   "q": "フォームの項目の名前は、入力欄のどこに置くのだったか。それはなぜか。",
+   "a": "欄の上に置く。欄の中に書くと、打ち始めた途端に消えて、何を書く欄か分からなくなるから。"
+  },
+  {
+   "q": "図にする前に見分ける、情報の四つの形は。",
+   "a": "比べる、流れる、組み立て、量。形が決まれば、図の型も決まる。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "道具は、決めごとを守るためにある",
+   "body": "三つの機能の話に入る前に、なぜそれが大事なのかを話しておきたい。\nデザインの本の第4講で、作る前に決めごとを作る、と話した。書体、文字の大きさ、色、余白、揃える線。決めごとがあれば、速く、揃い、人に頼みやすくなる。でも、決めごとは、紙に書いておくだけでは守られない。忙しいときほど、目分量で色を選び、なんとなくの大きさで文字を置いてしまう。\nFigmaのスタイルと変数とコンポーネントは、この決めごとを、道具の中に埋め込む仕組みだ。決めた色に名前をつけて登録しておけば、色を選ぶとき、その一覧から選ぶだけになる。決めたボタンの形を部品にしておけば、毎回それを置くだけになる。決めごとを守るのに、意志の力が要らなくなる。\nもう一つ大きいのは、直すのが一回で済むことだ。チャンネルの色を少し変えたくなったとき、登録した色を一か所直せば、それを使っている全部のデザインが一度に変わる。百枚のサムネイルを一枚ずつ直す必要はない。道具をうまく使うとは、同じことを二度しない仕組みを作ることだと思う。",
+   "fig": {
+    "cap": "決めごとを道具に埋め込めば、守るのに意志が要らず、直すのも一回",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">道具の役割</text><rect x=\"230\" y=\"80\" width=\"140\" height=\"60\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"117.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">決めごと</text><rect x=\"60\" y=\"190\" width=\"140\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"130\" y=\"224.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">スタイル・変数</text><rect x=\"230\" y=\"190\" width=\"140\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"224.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">コンポーネント</text><rect x=\"400\" y=\"190\" width=\"140\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"470\" y=\"223.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">オートレイアウト</text><line x1=\"300\" y1=\"146\" x2=\"135.841\" y2=\"184.626\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"130,186 137.769,179.704 139.761,188.172\" fill=\"#141414\"/><line x1=\"300\" y1=\"146\" x2=\"300\" y2=\"180\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"300,186 295.65,176.996 304.35,176.996\" fill=\"#141414\"/><line x1=\"300\" y1=\"146\" x2=\"464.159\" y2=\"184.626\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"470,186 460.239,188.172 462.231,179.704\" fill=\"#141414\"/><text x=\"300\" y=\"290\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一か所直せば、全部が変わる</text></svg>"
+   }
+  },
+  {
+   "h": "スタイルと変数で、名前で呼ぶ",
+   "body": "一つ目は、スタイルと変数だ。\nスタイルは、色や文字の設定に名前をつけて登録する機能だ。たとえば、色なら、ベース、メイン、アクセント。文字なら、大見出し、小見出し、本文、注釈。それぞれに、色の番号や、書体と大きさと行送りを登録しておく。デザインの本の第16講の配色の役割や、第11講の文字の大きさの段が、そのまま名前になる。\n変数は、二〇二三年に加わった、もう一歩進んだ仕組みだ。色だけでなく、数字や文字や、オンとオフのような値にも名前をつけられる。たとえば、余白の大きさを、小さい、ふつう、大きい、と名前で持っておける。第6講で話した、八の倍数の余白を登録しておくわけだ。\n変数には、モードという便利な使い方もある。一つの名前に、明るい画面用の色と、暗い画面用の色の両方を持たせておく。切り替えるだけで、デザイン全体が明るい版から暗い版に変わる。第18講で話したダークモードも、ずっと楽に作れる。\n大事なのは、名前のつけ方だ。赤、青、という見た目の名前ではなく、アクセント、背景、という役割の名前をつける。色が変わっても、役割は変わらないからだ。",
+   "fig": {
+    "cap": "見た目ではなく役割で名前をつける。モードで明暗を切り替える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">スタイルと変数</text><text x=\"150\" y=\"84\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">見た目の名前</text><rect x=\"70\" y=\"100\" width=\"160\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"125.76\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">赤</text><rect x=\"70\" y=\"150\" width=\"160\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"175.76\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">青</text><rect x=\"70\" y=\"200\" width=\"160\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"150\" y=\"225.76\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">灰色</text><text x=\"450\" y=\"84\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">役割の名前</text><rect x=\"370\" y=\"100\" width=\"160\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"125.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">アクセント</text><rect x=\"370\" y=\"150\" width=\"160\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"175.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">メイン</text><rect x=\"370\" y=\"200\" width=\"160\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"450\" y=\"225.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">背景</text><line x1=\"250\" y1=\"170\" x2=\"344\" y2=\"170\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"350,170 340.996,174.35 340.996,165.65\" fill=\"#141414\"/><rect x=\"190\" y=\"268\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"310\" y=\"268\" width=\"100\" height=\"34\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"240\" y=\"291\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">明るい</text><text x=\"360\" y=\"291\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">暗い</text><text x=\"470\" y=\"291\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">モード</text></svg>"
+   }
+  },
+  {
+   "h": "コンポーネントで、部品にする",
+   "body": "二つ目は、コンポーネントだ。何度も使うものを、部品として登録する機能だ。\nたとえば、ボタン。デザインの中に、予約するボタンが二十か所あるとする。一つ一つを手で作ると、いつのまにか、角の丸みや文字の大きさが少しずつずれていく。第2講で話した、ずれが生む素人っぽさだ。コンポーネントにしておけば、元の部品を一つ作り、あとはそのコピーを置いていく。このコピーをインスタンスという。元を直せば、すべてのインスタンスが一度に直る。\nコンポーネントには、バリアントという機能もある。一つの部品に、いくつかの姿をまとめて持たせる仕組みだ。ボタンなら、ふつう、押している、押せない。第22講で話した、状態のデザインを、一つの部品の中に整理できる。\nインスタンスごとに、文字だけを変えることもできる。予約するボタンも、相談するボタンも、形は同じ部品で、中の文字だけが違う。\nアメリカのブラッド・フロストは、画面を、小さな部品から組み上げていく考え方を、アトミック・デザインという名前で説いた。原子が集まって分子になり、分子が集まって生き物になるように、小さな部品から大きな画面を組み立てる。Figmaのコンポーネントは、その考え方を手で動かせる形にしたものだ。",
+   "fig": {
+    "cap": "元の部品を一つ作り、コピーを置く。元を直せば全部が直る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">コンポーネント</text><rect x=\"60\" y=\"90\" width=\"160\" height=\"56\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"140\" y=\"124.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">元の部品</text><rect x=\"320\" y=\"80\" width=\"104\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"372\" y=\"107.4\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">予約する</text><rect x=\"440\" y=\"80\" width=\"104\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"492\" y=\"107.4\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">相談する</text><rect x=\"320\" y=\"144\" width=\"104\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"372\" y=\"171.4\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">予約する</text><rect x=\"440\" y=\"144\" width=\"104\" height=\"44\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"492\" y=\"171.4\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">相談する</text><line x1=\"226\" y1=\"118\" x2=\"308.097\" y2=\"103.073\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,102 305.919,107.89 304.363,99.3313\" fill=\"#141414\"/><line x1=\"226\" y1=\"118\" x2=\"308.733\" y2=\"163.127\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,166 304.012,165.507 308.178,157.87\" fill=\"#141414\"/><text x=\"140\" y=\"180\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">ふつう</text><text x=\"140\" y=\"204\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">押している</text><text x=\"140\" y=\"228\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">押せない</text><text x=\"140\" y=\"256\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">バリアント</text><text x=\"440\" y=\"236\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">インスタンス</text><text x=\"300\" y=\"296\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">元を直せば、全部が直る</text></svg>"
+   }
+  },
+  {
+   "h": "オートレイアウトで、伸び縮みさせる",
+   "body": "三つ目は、オートレイアウトだ。中身に合わせて、枠が自動で伸び縮みする仕組みだ。\nたとえば、ボタン。中の文字が、予約する、から、今すぐ無料で相談する、に変わると、文字が長くなる。ふつうの枠なら、文字がはみ出すので、手で枠を広げ直す。オートレイアウトをかけておくと、文字の長さに合わせて、枠が勝手に広がる。左右の余白は、決めたとおりに保たれる。\nオートレイアウトで決めるのは、主に三つだ。並べる向き、つまり縦に並べるか横に並べるか。中身と枠のあいだの余白。中身どうしの間隔。この三つを、変数で登録した余白の値で決めておけば、どこを見ても、余白が揃う。\nもう一つ、伸び方の指定もある。中身に合わせて縮むか、外の枠いっぱいに広がるか、決めた大きさで止まるか。これを組み合わせると、前回話した、画面の幅に合わせて組み替わるレイアウトも、Figmaの中で試せる。\n最初は、何でもオートレイアウトにすると、思いどおりに動かず戸惑うかもしれない。小さな部品から順にかけていき、それを入れ子にして大きな枠を作る。この順番を守れば、だんだん手になじんでくる。",
+   "fig": {
+    "cap": "向き・余白・間隔を決めておけば、中身に合わせて枠が伸び縮みする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">オートレイアウト</text><rect x=\"60\" y=\"90\" width=\"140\" height=\"50\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"130\" y=\"121.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">予約する</text><rect x=\"60\" y=\"170\" width=\"300\" height=\"50\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"210\" y=\"201.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">今すぐ無料で相談する</text><line x1=\"60\" y1=\"236\" x2=\"84\" y2=\"236\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><line x1=\"336\" y1=\"236\" x2=\"360\" y2=\"236\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"72\" y=\"258\" font-size=\"14\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">余白</text><text x=\"348\" y=\"258\" font-size=\"14\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">余白</text><rect x=\"400\" y=\"90\" width=\"150\" height=\"150\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"416\" y=\"106\" width=\"118\" height=\"32\" fill=\"#C9C2B6\"/><rect x=\"416\" y=\"150\" width=\"118\" height=\"32\" fill=\"#C9C2B6\"/><rect x=\"416\" y=\"194\" width=\"118\" height=\"32\" fill=\"#C9C2B6\"/><text x=\"475\" y=\"268\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">縦に並べる・間隔</text></svg>"
+   }
+  },
+  {
+   "h": "サムネイルの型を、Figmaで作る",
+   "body": "最後に、翔太さんの仕事で、すぐに使える形にしてみる。YouTubeのサムネイルの型を、Figmaで作るのだ。\nまず、横千二百八十、縦七百二十の枠を作る。YouTubeが勧めるサムネイルの大きさだ。次に、チャンネルの色をスタイルか変数に登録する。ベース、メイン、アクセント。そして、文字のスタイルを登録する。大きな一語、補足の一言、回の番号。デザインの本の第21講で話した、大・中・小の三段だ。\n次に、繰り返し使う部品をコンポーネントにする。文字の帯、出演者の名前の札、スコアの数字の枠。帯には、オートレイアウトをかけておく。文字の長さが変わっても、帯が自動で伸びる。\nここまでできたら、毎回のサムネイル作りは、型を複製して、写真を差し替え、文字を打ち直すだけになる。色や文字の大きさで迷う時間は、ほとんどなくなる。浮いた時間は、どの写真を使うか、どの一語にするか、という、本当に考えるべきことに回せる。\nテロップの見本も、同じやり方で作れる。前回の映像の本で話した、テロップの決めごと表を、Figmaの部品として持っておけば、外注の編集者にも、見本として渡せる。",
+   "fig": {
+    "cap": "1280×720の枠に、色・文字・部品を登録した型を作り、毎回は差し替えるだけ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サムネイルの型</text><rect x=\"90\" y=\"70\" width=\"420\" height=\"236\" fill=\"#A9C6E8\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"90\" y=\"190\" width=\"420\" height=\"116\" fill=\"#7FA86A\"/><rect x=\"90\" y=\"70\" width=\"420\" height=\"236\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"96\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">1280 × 720</text><rect x=\"110\" y=\"220\" width=\"240\" height=\"56\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"230\" y=\"257\" font-size=\"22\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">大きな一語</text><rect x=\"370\" y=\"200\" width=\"120\" height=\"80\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"252\" font-size=\"30\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">72</text><rect x=\"110\" y=\"120\" width=\"120\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"170\" y=\"141\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">名前の札</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "Figmaは決めごとを道具に埋め込む仕組み。守るのに意志が要らず、直すのも一か所で済む",
+  "色・文字・余白はスタイルと変数で役割の名前をつけて登録し、繰り返す部品はコンポーネントにする",
+  "オートレイアウトは向き・余白・間隔を決め、小さな部品から入れ子にする。サムネの型を作っておく"
+ ],
+ "practice": {
+  "title": "サムネイルの型を作る",
+  "body": "Figmaで1280×720の枠を作り、チャンネルの色を三つ、役割の名前で登録する。文字のスタイルを、大きな一語・補足・回の番号の三つ登録する。文字の帯をコンポーネントにし、オートレイアウトをかけて、文字を長くしたり短くしたりして帯が伸び縮みするかを確かめる。最後に、型を複製して、過去のサムネイルを一枚作り直し、かかった時間を記録する。"
+ },
+ "books": [
+  {
+   "title": "Figmaデザイン入門",
+   "who": "綿貫佳祐",
+   "why": "スタイル、コンポーネント、オートレイアウトなど、実務で使う機能を順を追って学べる"
+  },
+  {
+   "title": "Atomic Design",
+   "who": "ブラッド・フロスト",
+   "why": "小さな部品から画面を組み立てる考え方を提唱した本。コンポーネントを設計する土台になる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "コンポーネント",
+   "d": "何度も使う要素を部品として登録したもの。コピーを置いて使い、元を直すと全部に反映される。"
+  },
+  {
+   "w": "インスタンス",
+   "d": "コンポーネントから置いたコピー。中の文字などは個別に変えられ、形は元の部品に従う。"
+  },
+  {
+   "w": "バリアント",
+   "d": "一つのコンポーネントに、ふつう・押している・押せないなど複数の姿をまとめて持たせる機能。"
+  },
+  {
+   "w": "オートレイアウト",
+   "d": "中身に合わせて枠が自動で伸び縮みするFigmaの機能。並べる向き・余白・間隔を決めて使う。"
+  },
+  {
+   "w": "アトミック・デザイン",
+   "d": "ブラッド・フロストが説いた、小さな部品から大きな画面を組み立てていく設計の考え方。"
+  }
+ ]
+}

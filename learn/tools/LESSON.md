@@ -12,7 +12,7 @@
 3. その講のテーマを Web 検索で調べ、定番の考え方や数値（例：シャッタースピードの目安、ラウドネスの基準、配色比率）を確かめる（20分まで）。
 4. 下の形式で講義の JSON を書き、作業フォルダに保存する（リポジトリの外。例：/tmp/lesson.json）。
 5. 図を確かめる（下の「図解」）。
-6. `python3 learn/tools/make_lesson.py /tmp/lesson.json` を動かす（約15〜25分。Gemini の声を作る）。`learn/lessons/NNN.json`・`NNN.mp3`・`index.json` ができる。
+6. `python3 learn/tools/make_lesson.py /tmp/lesson.json` を動かす（約15〜25分。Gemini の声を作る）。`learn/lessons/NNN.json`・`NNN.mp3`・`index.json` ができる。（音声なしで出すときは `python3 learn/tools/publish_text.py /tmp/lesson.json`。2026-12-17 に第31〜66回をこれで公開済み。あとで同じJSONを make_lesson.py に渡せば声が付く）
 7. 作業前シートを育てる：この講で、撮影前・サムネ前・編集前に「作業の前に自分に問うと効くこと」があれば、`learn/sheet/items.json` の items に1〜2個足す（無理に足さない。0個の日があってよい）。形は `{"kind": "shoot|thumb|edit", "from": 今日のno, "q": "問い（25字以内）", "hint": "講の要点を短く（50字以内）", "ph": "記入例（任意）"}`、点検項目なら `"type": "check"`。同じ種類の中で近い場所に入れ、似た問いが既にあれば足さずにその hint を良くする。1つの種類は12個までを目安に、増えすぎたら古い問いを新しい問いにまとめる。q を書き換えると翔太さんの書いた答えが離れるので、既存の q は変えない。
 8. `learn/` だけを main にコミットして push（メッセージ「講義 第N回」）。push が弾かれたら `git pull --rebase` してからもう一度。
 

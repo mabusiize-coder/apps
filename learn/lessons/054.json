@@ -1,0 +1,97 @@
+{
+ "no": 54,
+ "book": "video",
+ "n": 27,
+ "part": "第5部 YouTubeと実践",
+ "date": "2026-12-17",
+ "title": "冒頭30秒とフック",
+ "kicker": "最初の一言で、残る理由を渡す",
+ "lead": "今日から第5部、YouTubeと実践に入る。最初は、動画の冒頭の話だ。第2講で、人の注意は時間とともに減り、とくに最初の三十秒で大きく減る、と話した。YouTubeの見る人は、合わないと思えば、指一本で次の動画へ移ってしまう。だから、冒頭の数秒で、この動画を見続ける理由を渡さなければならない。この、見続ける理由のことを、フックと呼ぶ。釣り針の意味だ。今日は、結論か謎を先に出すこと、不要な挨拶を削ること、そして維持率のグラフの読み方を話す。",
+ "review": [
+  {
+   "q": "色の作業で、補正と演出はどちらを先にするのだったか。それはなぜか。",
+   "a": "補正が先。ずれたまま雰囲気の色をかけると、ずれと雰囲気が混ざって濁るから。"
+  },
+  {
+   "q": "会話の編集を、画ではなく音から組むと、どんな利点があったか。",
+   "a": "音を先に気持ちよく整え、詰めた所を聞く人の顔などの画で隠せる。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "冒頭で、約束をする",
+   "body": "動画の冒頭でしなければならないことは、一つだけだ。この動画を見ると、何が得られるかを約束することだ。\n第3講で、冒頭で何が起きるかを約束し、最後に同じ大きさの答えで回収する、と話した。フックは、その約束を、できるだけ早く、できるだけ強く見せる技術だと言える。\n約束の形は、大きく二つある。結論を先に出すか、謎を先に出すかだ。\n結論を先に出すのは、この動画で何が手に入るかを、最初に言い切る形だ。今日は、たった一つの練習で、パットが三打減った話をします。見る人は、その方法を知りたくて残る。\n謎を先に出すのは、答えを知りたくなる問いを最初に置く形だ。ゴルフの動画なら、いきなり、ボールが池に吸い込まれる画を見せる。そして、出演者が頭を抱える。なぜ、こうなったのか。時間を巻き戻して、一番ホールから見せていく。見る人は、答えを知るまで離れにくい。\nどちらの形でも、約束は必ず守る。約束を大きくしすぎて、中身が追いつかないと、見る人はだまされたと感じる。その気持ちは、次の動画を見ない理由として残る。",
+   "fig": {
+    "cap": "冒頭は、結論か謎で約束する。約束は必ず回収する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">二つの約束の形</text><rect x=\"60\" y=\"90\" width=\"220\" height=\"90\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"142.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">結論を先に</text><rect x=\"320\" y=\"90\" width=\"220\" height=\"90\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"142.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">謎を先に</text><text x=\"170\" y=\"210\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">パットが三打減った話</text><text x=\"170\" y=\"236\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">→ 方法が知りたい</text><text x=\"430\" y=\"210\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">池に吸い込まれる画</text><text x=\"430\" y=\"236\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">→ なぜ？が知りたい</text><text x=\"300\" y=\"290\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">約束は、同じ大きさの答えで必ず回収</text></svg>"
+   }
+  },
+  {
+   "h": "挨拶とロゴは、あとでいい",
+   "body": "冒頭の数秒を、いちばん無駄にしてしまうのが、長い挨拶だ。\nどうも、こんにちは、なになにチャンネルの誰々です。今日も始まりました。さあ、今日はですね、こちらのゴルフ場に来ているんですけれども。こうした言葉は、作る側にとっては大切な決まり文句かもしれない。でも、初めて見る人にとっては、まだ何の約束もされていない時間だ。そのあいだに、指は次の動画へ動いてしまう。\nチャンネルのロゴが回るアニメーションも同じだ。五秒のロゴは、毎回見る人にとって、毎回五秒の待ち時間になる。\nでは、どうすればいいのか。順番を入れ替える。まず、約束。結論か謎を、最初の数秒で見せる。そのあとで、短く名乗る。ロゴは、約束のあとに一秒か二秒だけ、あるいは、なくてもいい。\n第20講で、テンポとは密度の配り方だと話した。冒頭は、一本の中で、いちばん密度を濃くすべき場所だ。見る人がもう分かっていること、まだ知らなくていいことは、全部あとへ回す。そして、最初の一言目から、中身を話し始める。",
+   "fig": {
+    "cap": "挨拶とロゴを先に置かない。約束を先に、名乗りはあとで短く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">冒頭の順番</text><text x=\"100\" y=\"96\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">よくある順</text><rect x=\"200\" y=\"76\" width=\"130\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"330\" y=\"76\" width=\"90\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"420\" y=\"76\" width=\"120\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"265\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">長い挨拶</text><text x=\"375\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ロゴ</text><text x=\"480\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">中身</text><text x=\"100\" y=\"186\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">入れ替える</text><rect x=\"200\" y=\"166\" width=\"180\" height=\"36\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"380\" y=\"166\" width=\"50\" height=\"36\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"430\" y=\"166\" width=\"110\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"290\" y=\"190\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">約束（結論・謎）</text><text x=\"405\" y=\"190\" font-size=\"13\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">名乗</text><text x=\"485\" y=\"190\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">中身</text><text x=\"300\" y=\"262\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">最初の一言目から、中身を話す</text></svg>"
+   }
+  },
+  {
+   "h": "フックを作る、いくつかの方法",
+   "body": "約束を強く見せるための方法を、いくつか挙げておく。どれも、日本のテレビのバラエティ番組や、海外のYouTubeで、長く使われてきたものだ。\n一つ目は、いちばんの見どころを、先にちらりと見せることだ。第2講で、見どころは冒頭にちら見せ、と話した。ただし、答えまでは見せない。ボールがカップに向かって転がる所まで見せて、入ったかどうかは見せない。\n二つ目は、出演者の、思わず出た一言から始めることだ。嘘でしょ、これ、という声から始まれば、何があったのか知りたくなる。第17講で、録画を止めるのを少し待つと、素の一言が残る、と話した。その一言が、ここで最高の入口になる。\n三つ目は、数字や条件を先に言うことだ。百切りできなかったら罰ゲーム、五百円の中古クラブだけで回る。条件が分かった瞬間、見る人の頭の中で、勝負が始まる。\n四つ目は、見る人の悩みを、そのまま言葉にすることだ。アプローチがいつもショートする人、いますよね。自分のことだと感じた人は、残る。\nどの方法も、ねらいは同じだ。見る人の頭に、問いを一つ生む。第5講で、良い切り口は見る人の頭に問いが生まれるかで見分ける、と話した。冒頭は、その問いを、最初に手渡す場所だ。",
+   "fig": {
+    "cap": "ちら見せ・素の一言・条件・悩み。どれも見る人の頭に問いを一つ生む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">フックの四つの方法</text><rect x=\"40\" y=\"80\" width=\"250\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"119.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見どころを、ちら見せ</text><rect x=\"310\" y=\"80\" width=\"250\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"119.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">思わず出た一言</text><rect x=\"40\" y=\"164\" width=\"250\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"203.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">数字や条件を先に</text><rect x=\"310\" y=\"164\" width=\"250\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"203.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見る人の悩みを言葉に</text><rect x=\"150\" y=\"252\" width=\"300\" height=\"48\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"282.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">頭に、問いを一つ</text></svg>"
+   }
+  },
+  {
+   "h": "維持率のグラフを、読む",
+   "body": "冒頭がうまくいったかどうかは、公開したあとに、答え合わせができる。YouTubeのアナリティクスにある、視聴者維持率のグラフだ。\nこのグラフは、横が動画の時間、縦が、その時点でまだ見ている人の割合を表している。どんな動画でも、線は右へ行くほど下がっていく。大事なのは、どこで、どれくらい急に下がっているかだ。\nまず、冒頭の数十秒の下がり方を見る。YouTubeのアナリティクスには、最初の三十秒を過ぎても見ていた人の割合を示す項目もある。冒頭で大きく下がっていれば、約束が弱いか、約束までが遅い。同じチャンネルの別の動画と比べると、どの冒頭が効いたかが見えてくる。\n次に、途中の急な下がりを探す。そこで何が起きていたか、動画を見返す。長い説明、同じような場面の繰り返し、音楽だけの移動。見る人が飽きた場所が、そのまま分かる。\n逆に、線が盛り上がっている所もある。何度も見返された場所だ。そこには、見る人が好きなものがある。次の動画の冒頭に使えるヒントだ。\n第2講で、公開後はグラフで答え合わせ、と話した。グラフは、見る人が言葉にしない感想を、正直に教えてくれる。",
+   "fig": {
+    "cap": "冒頭の下がり方、途中の急な下がり、盛り上がりの三つを見る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">視聴者維持率のグラフ</text><line x1=\"70\" y1=\"80\" x2=\"70\" y2=\"280\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#141414\" stroke-width=\"3\"/><polyline points=\"70,90 110,150 170,165 240,175 280,178 300,215 340,220 390,200 410,220 470,230 540,245\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><text x=\"130\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">冒頭の下がり</text><text x=\"300\" y=\"248\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">急な下がり</text><text x=\"390\" y=\"186\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">盛り上がり</text><text x=\"300\" y=\"306\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">時間</text><text x=\"50\" y=\"180\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">人</text></svg>"
+   }
+  },
+  {
+   "h": "ディレクターは、冒頭を最後に作る",
+   "body": "最後に、作る順番の話をしておく。\n冒頭は、動画の最初にあるので、最初に作りたくなる。でも、プロのディレクターは、冒頭をいちばん最後に作ることが多い。理由は簡単で、本編ができるまで、何がいちばんの見どころか、どんな約束ができるかが、はっきりしないからだ。\n撮影の前には、仮の冒頭を決めておく。第5講で、撮る前に仮のタイトルとサムネを考える、と話した。それと同じように、こんな約束をする動画にしたい、という狙いを持って現場に行く。現場では、その約束につながる素の一言や、ちら見せに使える画を、意識して撮っておく。\nそして、本編を編集し終えたら、通して見て、いちばん心が動いた所を探す。そこが、冒頭で約束すべきものだ。仮の冒頭より強いものが撮れていたら、迷わず差し替える。\n外注の編集者に頼むときも、冒頭だけは、ディレクターが自分で決めるか、少なくとも二、三の案を出してもらって選ぶといい。冒頭は、一本の動画の中で、見る人の数をいちばん大きく左右する数十秒だからだ。",
+   "fig": {
+    "cap": "仮の冒頭で撮り、本編を作ってから、いちばん心が動いた所で冒頭を作る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">冒頭を作る順番</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">仮の冒頭</text><text x=\"95.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">を決める</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">約束に使う</text><text x=\"231.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">画を撮る</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">本編を</text><text x=\"368.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作る</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">冒頭を</text><text x=\"504.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">最後に作る</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "冒頭で、この動画で何が得られるかを、結論か謎で約束する。約束は必ず同じ大きさで回収する",
+  "長い挨拶とロゴは後回し。ちら見せ・素の一言・条件・悩みで、見る人の頭に問いを一つ生む",
+  "維持率のグラフで冒頭と途中の下がりを答え合わせする。冒頭は本編を作ってから最後に作る"
+ ],
+ "practice": {
+  "title": "冒頭を三案作る",
+  "body": "最近の自分の動画を一本選び、YouTubeのアナリティクスで維持率のグラフを開く。冒頭の三十秒でどれくらい下がっているかをメモする。次に、本編を見返していちばん心が動いた場面を探し、それを使った冒頭を、結論先・謎先・素の一言から始める、の三通りで、それぞれ十五秒以内に組んでみる。三つを並べて見比べ、いちばん続きが見たくなる案を選ぶ。"
+ },
+ "books": [
+  {
+   "title": "YouTube Secrets",
+   "who": "ショーン・キャネル、ベンジ・トラビス",
+   "why": "冒頭の作り方や維持率の読み方など、YouTubeで見続けてもらう工夫を実践的にまとめている"
+  },
+  {
+   "title": "アイデアのちから",
+   "who": "チップ・ハース、ダン・ハース",
+   "why": "謎や意外性で興味を引き、最後まで聞いてもらう仕組みを、心理学の知見とともに学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "フック",
+   "d": "冒頭で見る人を引きつけ、見続ける理由を渡す工夫。釣り針の意味。結論や謎、見どころのちら見せなどで作る。"
+  },
+  {
+   "w": "視聴者維持率",
+   "d": "動画の各時点で、まだ見ている人の割合。YouTubeのアナリティクスでグラフとして見られる。"
+  },
+  {
+   "w": "アナリティクス",
+   "d": "YouTube Studioで見られる、再生数や維持率、見られた場所などの数字のまとめ。"
+  }
+ ]
+}

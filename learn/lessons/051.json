@@ -1,0 +1,97 @@
+{
+ "no": 51,
+ "book": "design",
+ "n": 26,
+ "part": "第6部 Webデザイン",
+ "date": "2026-12-17",
+ "title": "ランディングページの型",
+ "kicker": "一枚で、迷いを一つずつ消す",
+ "lead": "ランディングページという言葉がある。広告や検索から来た人が、最初に降り立つ一枚の長いページのことだ。そこには、たいてい一つの目的しかない。申し込んでもらう、問い合わせてもらう、買ってもらう。そのために、上から下へ読み進むあいだに、見る人の頭に浮かぶ疑問や不安を、一つずつ消していく。今日は、よく使われる構成の型、行動を促すボタンの作り方、そして削る勇気について話す。",
+ "review": [
+  {
+   "q": "Figmaで色を登録するとき、名前はどうつけるのだったか。",
+   "a": "赤や青のような見た目の名前ではなく、アクセントや背景のような役割の名前にする。"
+  },
+  {
+   "q": "写真を寄せて切るほど、引いて残すほど、それぞれ何が伝わるのだったか。",
+   "a": "寄せるほど気持ちが、引いて残すほど状況が伝わる。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "見る人の頭の中の、問いの順番",
+   "body": "ランディングページの型を覚える前に、その型がなぜその順番なのかを考えておきたい。\n広告を見て、ページを開いた人の頭の中では、だいたい次の順に問いが浮かぶ。これは何だ。自分に関係あるか。本当にうまくいくのか。いくらで、どうすればいいのか。何か落とし穴はないか。じゃあ、どこを押せばいい。\nランディングページの構成は、この問いの順番に、上から答えていく形になっている。だから、順番を入れ替えると、うまくいかない。まだ自分に関係あるかも分からない人に、いきなり料金表を見せても、読まれない。何者か分からないうちに、申し込みのボタンを押す人はいない。\n素人は、自分が言いたい順に並べる。会社の思い、こだわり、商品の特徴。プロは、見る人が聞きたい順に並べる。前々回の講で話した、使う人の目的から始める、という考え方を、一枚のページの中の時間の流れに置き換えたものだと言える。\n見る人と会って話していると思えばいい。相手の顔を見ながら、相手が次に聞きたそうなことを、先回りして答えていく。",
+   "fig": {
+    "cap": "見る人の頭に浮かぶ問いの順に、上から答えていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見る人の問いの順番</text><rect x=\"150\" y=\"68\" width=\"300\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"90.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">これは何？</text><rect x=\"150\" y=\"108\" width=\"300\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"130.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">自分に関係ある？</text><rect x=\"150\" y=\"148\" width=\"300\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"170.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">本当にうまくいく？</text><rect x=\"150\" y=\"188\" width=\"300\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"210.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">いくらで、どうする？</text><rect x=\"150\" y=\"228\" width=\"300\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"250.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">落とし穴は？</text><rect x=\"150\" y=\"268\" width=\"300\" height=\"34\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"290.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">どこを押す？</text><line x1=\"110\" y1=\"72\" x2=\"110\" y2=\"294\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"110,300 105.65,290.996 114.35,290.996\" fill=\"#141414\"/><text x=\"84\" y=\"84\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">上</text><text x=\"84\" y=\"300\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">下</text></svg>"
+   }
+  },
+  {
+   "h": "よく使われる型",
+   "body": "この問いの順番を、型にまとめたものがいくつかある。日本でよく知られているのが、経営コンサルタントの神田昌典さんが紹介したパソナの法則だ。問題を示し、共感し、解決策を見せ、具体的な提案をし、対象をしぼり、行動を促す。それぞれの頭文字を並べた名前になっている。\nこの講義では、もう少し単純に、四つの部分で考える。一つ目は、ファーストビュー。何のページで、誰のためのものかを、一目で伝える。二つ目は、共感。見る人が抱えている悩みや願いを、見る人の言葉で言い当てる。三つ目は、根拠。なぜこれで解決できるのか。実績の数字、利用した人の声、作品、資格。四つ目は、行動。料金、流れ、よくある質問で最後の不安を消し、申し込みのボタンへ導く。\nたとえば、ゴルフの撮影を請け負う会社のページなら、こうなる。ファーストビューに、ラウンドを丸ごと撮って、一本の動画にします、という一行と、印象的な一枚。共感に、自分のゴルフを残したいけれど、撮る人も編集する時間もない、という悩み。根拠に、これまでの作品と、依頼した人の声。行動に、料金と、相談の流れと、ボタン。",
+   "fig": {
+    "cap": "ファーストビュー、共感、根拠、行動の四つで組む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ランディングページの型</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ファースト</text><text x=\"95.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ビュー</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><text x=\"95.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">何の・誰の</text><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">共感</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><text x=\"231.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">悩みを</text><text x=\"231.75\" y=\"256\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">言い当てる</text><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">根拠</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><text x=\"368.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">数字・声</text><text x=\"368.25\" y=\"256\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">作品</text><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">行動</text><text x=\"504.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">料金・流れ</text><text x=\"504.75\" y=\"256\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ボタン</text></svg>"
+   }
+  },
+  {
+   "h": "根拠は、具体的に",
+   "body": "四つのうち、いちばん差がつくのが、根拠の部分だと思う。\n素人のページの根拠は、ふわっとしている。高品質、丁寧な対応、安心のサポート。どれも、どの会社でも言える言葉だ。言える言葉は、信じてもらえない。\n根拠は、具体的であるほど強い。数字なら、これまでに撮影したラウンド数、平均の納品日数。人の声なら、名前と、どんな人か、何が良かったかを、その人の言葉で。作品なら、実際に見られる形で。資格や受賞なら、何の、いつのものか。具体的なものは、確かめることができる。確かめられると思えるから、信じられる。\nただし、一つだけ固く守ってほしいことがある。根拠は、本当のことだけを書く。数字を盛る、使った人の声を作る、残りわずかと嘘をつく。こうした手は、短い目で見れば効くこともあるかもしれない。でも、見る人をだますことであり、法律でも禁じられている場合がある。そして、一度ばれれば、信用は戻らない。\n本当のことしか書けないからこそ、日ごろから、作品を残し、依頼した人に感想をもらい、数字を記録しておく。根拠は、ページを作る日に用意するものではなく、毎日の仕事の中で育てるものだ。",
+   "fig": {
+    "cap": "どこでも言える言葉より、確かめられる具体的な事実",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">根拠は具体的に</text><rect x=\"40\" y=\"72\" width=\"250\" height=\"44\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ふわっとした根拠</text><rect x=\"40\" y=\"116\" width=\"250\" height=\"176\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"60\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">高品質</text><text x=\"60\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">丁寧な対応</text><text x=\"60\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">安心のサポート</text><rect x=\"310\" y=\"72\" width=\"250\" height=\"44\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"101\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">具体的な根拠</text><rect x=\"310\" y=\"116\" width=\"250\" height=\"176\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"330\" y=\"152\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">撮影120ラウンド</text><text x=\"330\" y=\"188\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">納品は平均5日</text><text x=\"330\" y=\"224\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">依頼した人の声と作品</text><line x1=\"296\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,94 304.996,98.3497 304.996,89.6503\" fill=\"#141414\"/><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">根拠は、本当のことだけ</text></svg>"
+   }
+  },
+  {
+   "h": "ボタンは、一つの行動に",
+   "body": "ページの最後に、行動を促すボタンを置く。行動を呼びかけるという意味の英語を略して、シーティーエーと呼ばれる。\nボタンで大事なことは三つある。\n一つ目は、行動を一つにしぼることだ。申し込みのボタン、資料請求のボタン、電話のボタン、SNSをフォローするボタン。選択肢が多いと、人は迷い、迷った人は何も押さない。第24講で話した、選択肢が増えるほど決めるのに時間がかかる、という話だ。ページの目的が相談なら、ボタンは、相談する、一つだけにする。\n二つ目は、押したら何が起きるかを言葉にすることだ。送信、ではなく、無料で相談する。押した先で何が待っているか分かれば、押す怖さが減る。ボタンのそばに、相談だけでも料金はかかりません、と一行添えるのも効く。\n三つ目は、ボタンを何度か置くことだ。長いページでは、最後まで読まずに決める人もいる。ファーストビューに一つ、根拠のあとに一つ、最後に一つ。同じ言葉、同じ色で置く。第16講のアクセントの色を、このボタンにだけ使えば、どこにいても目が見つけてくれる。",
+   "fig": {
+    "cap": "行動は一つ、押したら何が起きるかを言葉に、同じボタンを何度か置く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">CTAボタン</text><rect x=\"80\" y=\"64\" width=\"180\" height=\"250\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"100\" y=\"84\" width=\"140\" height=\"30\" fill=\"#E8452C\"/><text x=\"170\" y=\"105\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">無料で相談する</text><rect x=\"100\" y=\"176\" width=\"140\" height=\"30\" fill=\"#E8452C\"/><text x=\"170\" y=\"197\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">無料で相談する</text><rect x=\"100\" y=\"264\" width=\"140\" height=\"30\" fill=\"#E8452C\"/><text x=\"170\" y=\"285\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">無料で相談する</text><rect x=\"100\" y=\"124\" width=\"140\" height=\"6\" fill=\"#C9C2B6\"/><rect x=\"100\" y=\"136\" width=\"140\" height=\"6\" fill=\"#C9C2B6\"/><rect x=\"100\" y=\"148\" width=\"140\" height=\"6\" fill=\"#C9C2B6\"/><rect x=\"100\" y=\"216\" width=\"140\" height=\"6\" fill=\"#C9C2B6\"/><rect x=\"100\" y=\"228\" width=\"140\" height=\"6\" fill=\"#C9C2B6\"/><rect x=\"100\" y=\"240\" width=\"140\" height=\"6\" fill=\"#C9C2B6\"/><text x=\"400\" y=\"110\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">行動は一つ</text><text x=\"400\" y=\"150\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">押した先を言葉に</text><text x=\"400\" y=\"186\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">「送信」より「無料で相談する」</text><text x=\"400\" y=\"234\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じボタンを何度か</text></svg>"
+   }
+  },
+  {
+   "h": "削る勇気",
+   "body": "最後に、ランディングページで、いちばん難しいことの話をする。削ることだ。\nページを作っていると、言いたいことがどんどん増える。あの実績も載せたい、この特徴も書きたい、会社の思いも伝えたい。そうして、ページは長くなり、一つ一つの部分の言葉は薄まり、肝心のボタンは遠くなる。\n削るときの物差しは、一つでいい。この部分は、見る人の問いのどれに答えているか。どの問いにも答えていない部分は、どんなに作る側にとって大事でも、削る。同じ問いに二回答えている部分は、強いほうだけを残す。\nもう一つの物差しは、読み飛ばした人が困るかどうかだ。第22講で話したように、人はページを流し読みする。見出しだけを拾って読んだ人にも、話が通じるか。それぞれの部分の見出しが、その部分の結論になっているか。\n削った言葉は、捨てるのではなく、別の場所に回せばいい。会社の思いは、会社紹介のページに。細かい仕様は、よくある質問に。一枚のページに、全部を背負わせない。ランディングページの強さは、何を言ったかより、何を言わずに済ませたかで決まるのだと思う。",
+   "fig": {
+    "cap": "どの問いにも答えていない部分は削り、別の場所へ回す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">削る物差し</text><rect x=\"80\" y=\"70\" width=\"220\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"94.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">これは何？</text><rect x=\"80\" y=\"116\" width=\"220\" height=\"38\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"140.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">会社の思い</text><rect x=\"80\" y=\"162\" width=\"220\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"186.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">悩みを言い当てる</text><rect x=\"80\" y=\"208\" width=\"220\" height=\"38\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"232.4\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">細かい仕様</text><rect x=\"80\" y=\"254\" width=\"220\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"190\" y=\"278.4\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">相談する</text><line x1=\"70\" y1=\"135\" x2=\"310\" y2=\"135\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"70\" y1=\"227\" x2=\"310\" y2=\"227\" stroke=\"#E8452C\" stroke-width=\"3\"/><line x1=\"310\" y1=\"116\" x2=\"394\" y2=\"116\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"400,116 390.996,120.35 390.996,111.65\" fill=\"#555\"/><line x1=\"310\" y1=\"208\" x2=\"394\" y2=\"208\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"400,208 390.996,212.35 390.996,203.65\" fill=\"#555\"/><text x=\"470\" y=\"122\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">会社紹介へ</text><text x=\"470\" y=\"214\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">よくある質問へ</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "ランディングページは、見る人の頭に浮かぶ問いの順に、上から答えていく",
+  "型はファーストビュー・共感・根拠・行動。根拠は確かめられる具体的な事実を、本当のことだけ",
+  "ボタンは行動を一つにしぼり、押した先を言葉にして何度か置く。どの問いにも答えない部分は削る"
+ ],
+ "practice": {
+  "title": "一枚の構成を書く",
+  "body": "自分の仕事、たとえば動画編集の受注を紹介するランディングページを想定する。見る人の問いを六つ書き出し、それに答える四つの部分の見出しを、それぞれ結論の一文で書く。根拠の部分には、確かめられる具体的な事実を三つ、実際の数字や作品で挙げる。ボタンの言葉を一つ決め、置く場所を三か所決める。最後に、どの問いにも答えていない内容があれば線を引く。"
+ },
+ "books": [
+  {
+   "title": "稼ぐ言葉の法則 「新・PASONAの法則」と売れる公式41",
+   "who": "神田昌典",
+   "why": "見る人の問いの順に言葉を並べる型を、日本の実例とともに学べる"
+  },
+  {
+   "title": "ある広告人の告白",
+   "who": "デイヴィッド・オグルヴィ",
+   "why": "具体的な事実で語る広告の原則を、伝説の広告人が自分の言葉で説いた古典"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ランディングページ",
+   "d": "広告や検索から来た人が最初に降り立つページ。申し込みなど一つの行動を目的に、一枚の長い構成で作ることが多い。"
+  },
+  {
+   "w": "パソナの法則",
+   "d": "神田昌典さんが紹介した、問題・共感・解決・提案・しぼり込み・行動の順で伝える文章の型。"
+  },
+  {
+   "w": "シーティーエー",
+   "d": "CTA。行動を呼びかけるボタンやリンクのこと。申し込む、相談するなど、見る人にしてほしい一つの行動を示す。"
+  }
+ ]
+}

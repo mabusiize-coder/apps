@@ -170,6 +170,8 @@ var M=document.getElementById('main'), Q=new URLSearchParams(location.search);
 var V='?v='+Math.floor(Date.now()/600000);  // 10分ごとに新しいデータを読む
 function j(u){return fetch(u+V).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json();});}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function rlen(L){var n=String(L.lead||'').length;(L.sections||[]).forEach(function(s){n+=String(s.body||'').length;});return n;}
+function len(x){return x.dur?mmss(x.dur):'読む'+(x.read||10)+'分';}
 function mmss(t){t=Math.max(0,Math.round(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2);}
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
 var BAD=/<script|<foreignObject|<image|<iframe|<a[\s>]|href|\son\w+\s*=|url\(|javascript:|<style/i;
@@ -182,7 +184,9 @@ function path(rv,id){return rv?'reviews/'+('0'+id).slice(-2)+'.json':'lessons/'+
 function getL(rv,id){var k=(rv?'r':'n')+id;if(JC[k])return Promise.resolve(JC[k]);
   return j(path(rv,id)).then(function(L){if(rv)L.book='review';JC[k]=L;return L;});}
 function list(rv){return rv?G.REV.map(function(x){return{id:x.r,x:x};}):G.IDX.map(function(x){return{id:x.no,x:x};});}
-function neighbors(rv,id){var a=list(rv),i=a.findIndex(function(e){return e.id===id;});return{pv:i>0?a[i-1]:null,nx:i>=0&&i<a.length-1?a[i+1]:null};}
+// 前後の回：講は同じ本の中で（デザイン→デザイン、映像→映像）。all=true なら通しの順
+function neighbors(rv,id,all){var a=list(rv);if(!rv&&!all){var me=G.IDX.filter(function(x){return x.no===id;})[0];if(me)a=a.filter(function(e){return e.x.book===me.book;});}
+  var i=a.findIndex(function(e){return e.id===id;});return{pv:i>0?a[i-1]:null,nx:i>=0&&i<a.length-1?a[i+1]:null};}
 
 Promise.all([j('curriculum.json'),j('lessons/index.json').catch(function(){return[];}),j('reviews/index.json').catch(function(){return[];})]).then(function(r){
   G.C=r[0];G.IDX=r[1];G.REV=r[2];G.C.books.review={name:'総復習',en:'REVIEW',sub:''};
@@ -205,7 +209,7 @@ window.addEventListener('popstate',function(){route().catch(fail);});
 function showMap(C,IDX,REV){
   var done={};IDX.forEach(function(x){done[x.no]=x;});
   var last=IDX.length?IDX[IDX.length-1].no:0, h='<div class="map">';
-  h+='<h1 class="ttl" style="margin-top:20px">2冊の本を、1日1講ずつ</h1><p class="lede">デザインの本と映像の本を、1日おきに交互に進みます。毎朝5時台に新しい講が届きます。1講は約8〜11分。画面を消しても聞けます。</p><div class="prog">';
+  h+='<h1 class="ttl" style="margin-top:20px">2冊の本を、1日1講ずつ</h1><p class="lede">デザインの本と映像の本、2冊の講義です。第30回までは音声つき（約8〜11分、画面を消しても聞けます）。第31回からは文字と図で読む回です。「次の回」ボタンは、同じ本の次の講へ進みます。</p><div class="prog">';
   ['design','video'].forEach(function(b){var B=C.books[b],tot=C.lessons.filter(function(x){return x.book===b;}).length,
     d=IDX.filter(function(x){return x.book===b;}).length;
     h+='<div><b>'+esc(B.name)+'</b><span class="n en" style="color:var(--'+b+')">'+d+'</span><span class="en"> / '+tot+'</span><div class="bar"><i style="width:'+(d/tot*100)+'%;background:var(--'+b+')"></i></div></div>';});
@@ -217,7 +221,7 @@ function showMap(C,IDX,REV){
     C.lessons.filter(function(x){return x.book===b;}).forEach(function(x){
       if(x.part!==part){part=x.part;h+='<div class="part" style="display:block;border:0;color:var(--sub)">'+esc(part)+'</div>';}
       var num='<i class="en" style="color:var(--'+b+')">'+x.n+'</i>';
-      if(done[x.no])h+='<a href="?n='+x.no+'" class="'+(x.no===last?'cur':'')+'">'+num+'<span>'+esc(x.title)+'</span><em>'+(store('learn-done-'+x.no)?'課題済 ':'')+mmss(done[x.no].dur)+'</em></a>';
+      if(done[x.no])h+='<a href="?n='+x.no+'" class="'+(x.no===last?'cur':'')+'">'+num+'<span>'+esc(x.title)+'</span><em>'+(store('learn-done-'+x.no)?'課題済 ':'')+len(done[x.no])+'</em></a>';
       else h+='<div class="'+(x.no===last+1?'next':'')+'">'+num+'<span>'+esc(x.title)+'</span><em>'+(x.no===last+1?'次回':'')+'</em></div>';});
     h+='</div></div>';});
   resetMain();
@@ -229,20 +233,19 @@ function resetMain(){var m=M.cloneNode(false);M.parentNode.replaceChild(m,M);M=m
 // 前の回・次の回ボタン（公開済みの回だけ）
 function lnav(L,where){
   var C=G.C,RV=!!L.range,id=RV?L.r:L.no,nb=neighbors(RV,id);
-  function lab(e){if(!e)return '';var x=e.x;return RV?esc(x.title):'第'+x.no+'回　'+esc(C.books[x.book].name);}
+  function lab(e){if(!e)return '';var x=e.x;return RV?esc(x.title):esc(C.books[x.book].name)+'　第'+x.n+'講';}
   function ttl(e){return e&&!RV?esc(e.x.title):'';}
   if(RV&&!nb.pv&&!nb.nx)return '';
   var h='<nav class="lnav '+where+'">';
-  h+=nb.pv?'<a href="'+(RV?'?r=':'?n=')+nb.pv.id+'" data-go="'+nb.pv.id+'" class="pv"><small>← 前の回</small><b>'+lab(nb.pv)+'</b><span>'+ttl(nb.pv)+'</span></a>':'<span class="pv off"><small>← 前の回</small><b>ここが最初の回</b></span>';
+  h+=nb.pv?'<a href="'+(RV?'?r=':'?n=')+nb.pv.id+'" data-go="'+nb.pv.id+'" class="pv"><small>← 前の回</small><b>'+lab(nb.pv)+'</b><span>'+ttl(nb.pv)+'</span></a>':'<span class="pv off"><small>← 前の回</small><b>'+(RV?'ここが最初の回':'この本の最初の講')+'</b></span>';
   if(nb.nx)h+='<a href="'+(RV?'?r=':'?n=')+nb.nx.id+'" data-go="'+nb.nx.id+'" class="nx"><small>次の回 →</small><b>'+lab(nb.nx)+'</b><span>'+ttl(nb.nx)+'</span></a>';
-  else{var np=!RV&&C.lessons[L.no];h+='<span class="nx off"><small>次の回 →</small><b>'+(np?'明日の朝に公開':'まだありません')+'</b><span>'+(np?esc(C.books[np.book].name)+'「'+esc(np.title)+'」':'')+'</span></span>';}
+  else{var np=!RV&&C.lessons.filter(function(x){return x.book===L.book&&x.no>L.no;})[0];h+='<span class="nx off"><small>次の回 →</small><b>'+(np?'まだ公開前':(RV?'まだありません':'この本はここまで'))+'</b><span>'+(np?esc(C.books[np.book].name)+'「'+esc(np.title)+'」':'')+'</span></span>';}
   h+='</nav>';
-  // 同じ本の前後の講（デザイン→デザイン、映像→映像）
-  if(!RV){var bk=G.IDX.filter(function(x){return x.book===L.book;}),bi=bk.findIndex(function(x){return x.no===L.no;}),bp=bk[bi-1],bn=bk[bi+1],BN=esc(C.books[L.book].name);
-    var np2=C.lessons.filter(function(x){return x.book===L.book&&x.no>L.no;})[0];
-    h+='<nav class="bnav">'+(bp?'<a href="?n='+bp.no+'" data-go="'+bp.no+'">← '+BN+' 第'+bp.n+'講</a>':'<span></span>')+
-      (bn?'<a href="?n='+bn.no+'" data-go="'+bn.no+'" class="nx">'+BN+' 第'+bn.n+'講 →</a>':(np2?'<span class="off nx">'+BN+' 第'+np2.n+'講は第'+np2.no+'回で公開</span>':'<span></span>'))+'</nav>';}
-  if(where==='top'&&L.audio&&(nb.nx||nb.pv))h+='<label class="auto"><input type="checkbox" class="autonext">聞き終わったら、次の回へ自動で進んで続けて再生</label>';
+  // 小さなリンクは、通しの順（2冊を交互）の前後の回
+  if(!RV){var ab=neighbors(false,L.no,true);
+    h+='<nav class="bnav">'+(ab.pv?'<a href="?n='+ab.pv.id+'" data-go="'+ab.pv.id+'">← 通しの前 第'+ab.pv.id+'回</a>':'<span></span>')+
+      (ab.nx?'<a href="?n='+ab.nx.id+'" data-go="'+ab.nx.id+'" class="nx">通しの次 第'+ab.nx.id+'回 →</a>':'<span></span>')+'</nav>';}
+  if(where==='top'&&L.audio&&(nb.nx||nb.pv))h+='<label class="auto"><input type="checkbox" class="autonext">聞き終わったら、同じ本の次の講へ自動で進んで続けて再生</label>';
   return h;
 }
 
@@ -257,6 +260,7 @@ function showLesson(L,auto){
   if(L.kicker)h+='<div class="kicker">'+esc(L.kicker)+'</div>';
   h+='<h1 class="ttl">'+esc(L.title)+'</h1><div class="lede">'+paras(L.lead)+'</div>';
   if(L.audio)h+='<div class="listen"><div><b>聞いて学ぶ</b><span>約'+Math.round(L.audio.dur/60)+'分。画面を消しても続きます</span><span id="lsn-meta" class="err" hidden></span></div><button class="go" id="go"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>聞く</button></div>';
+  if(!L.audio&&!RV)h+='<div class="listen"><div><b>読んで学ぶ</b><span>この回は文字と図だけです。約'+Math.max(5,Math.round(rlen(L)/500))+'分で読めます</span></div></div>';
   h+=lnav(L,'top');
   h+='<nav class="toc">';
   L.sections.forEach(function(s,i){h+='<a href="#s'+i+'"><i>'+('0'+(i+1)).slice(-2)+'</i><span>'+esc(s.h)+'</span><em></em></a>';});

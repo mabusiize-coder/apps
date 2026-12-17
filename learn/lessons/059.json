@@ -1,0 +1,97 @@
+{
+ "no": 59,
+ "book": "design",
+ "n": 30,
+ "part": "第7部 プロとして",
+ "date": "2026-12-17",
+ "title": "上達の仕組みをつくる",
+ "kicker": "この本を閉じたあとも、伸び続けるために",
+ "lead": "デザインの本の、最後の講だ。ここまで、伝わる順番から、文字、色、写真、Web、そして仕事の進め方まで話してきた。でも、本を読んだだけでは、デザインはうまくならない。うまくなるのは、手を動かし続けた人だ。今日は、この本を閉じたあとも伸び続けるための仕組みを話す。良いものを見る目を育てること、模写と自作を行き来すること、そして、作ったものを作品集として残すことだ。",
+ "review": [
+  {
+   "q": "三案を出すとき、色違いの三案ではなく、どう分けるとよかったか。",
+   "a": "守る案・攻める案・そのあいだの案のように、方向を変えて分ける。どれも目的に合う案だけを出す。"
+  },
+  {
+   "q": "Figmaで、同じボタンを何か所にも使うときは、何にしておくと直しが一度で済むか。",
+   "a": "コンポーネント。元を直すと、使っている所すべてに反映される。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "見る目が、手を引っぱる",
+   "body": "上達の出発点は、見る目だ。\n人は、自分が良いと分かる所までしか、作れない。良いものと、そうでないものの違いが見えなければ、自分の作ったものを、どう直せばいいかも分からない。逆に、見る目が育つと、手は、そのあとを追いかけてくる。最初は、見る目と手の差がもどかしい。でも、その差に気づけていることが、伸びている証拠だ。\n見る目を育てるには、良いものを、たくさん見る。ただし、何でも眺めればいいわけではない。見るものを選ぶ。長く評価されている仕事、自分がやりたい方向の第一線の仕事を、意識して見る。\nそして、見るたびに、なぜ良いのかを言葉にする。余白が広いから、落ち着いて見える。文字の大きさの差がはっきりしているから、最初に目が行く所が分かる。第5講の四つの原則や、第11講のジャンプ率など、この本で学んだ言葉を使えば、説明できるはずだ。\n気になったものは、画面を保存して、一言のメモと一緒に集めておく。スクラップ帳を作るのだ。集めたものが百、二百と増えると、自分が何に惹かれるのかが、見えてくる。",
+   "fig": {
+    "cap": "見る目が先に育ち、手があとを追う。その差は、伸びている証拠",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見る目と手</text><line x1=\"80\" y1=\"270\" x2=\"540\" y2=\"270\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"80\" y1=\"270\" x2=\"80\" y2=\"80\" stroke=\"#141414\" stroke-width=\"3\"/><polyline points=\"80,250 200,190 320,140 440,110 540,90\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"5\"/><polyline points=\"80,262 200,232 320,190 440,150 540,120\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"5\"/><text x=\"540\" y=\"76\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"end\">見る目</text><text x=\"540\" y=\"148\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"end\">手</text><text x=\"330\" y=\"300\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">時間</text><line x1=\"440\" y1=\"114\" x2=\"440\" y2=\"146\" stroke=\"#141414\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"430\" y=\"220\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">この差に</text><text x=\"430\" y=\"244\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">気づける</text></svg>"
+   }
+  },
+  {
+   "h": "模写と自作を、行き来する",
+   "body": "見る目が育ったら、次は手だ。手を育てるいちばんの方法は、模写と自作を、行き来することだ。\n第3講で、うまいデザインを分解して盗む、と話した。模写は、その最も深いやり方だ。良いと思ったポスターや画面を一つ選び、同じものを、自分の手で作ってみる。文字の大きさ、行間、余白の幅、色の数値。測りながら作ると、見ているだけでは気づかなかった判断が、いくつも見えてくる。こんなに余白を取っていたのか。この文字は、思ったより小さいのか。\nでも、模写だけでは、自分の仕事はできない。模写で学んだことを、すぐに自作で使う。同じ余白の取り方で、自分の題材のバナーを作る。そして、元のお手本と並べて、比べる。どこが違うか。なぜ、自分のほうは弱く見えるのか。\nこの、模写、自作、比べる、の輪を回す。一回に何時間もかける必要はない。小さなバナー一枚、ボタン一つでいい。大事なのは、回す回数だ。輪を一回まわすたびに、お手本の判断の一つが、自分の手の中に入ってくる。",
+   "fig": {
+    "cap": "模写で判断を盗み、自作で使い、お手本と比べる。この輪を回す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">模写と自作の往復</text><circle cx=\"300\" cy=\"170\" r=\"96\" fill=\"None\" stroke=\"#C9C2B6\" stroke-width=\"3\"/><rect x=\"230\" y=\"64\" width=\"140\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"95.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">模写</text><rect x=\"370\" y=\"200\" width=\"140\" height=\"50\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"440\" y=\"231.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">自作</text><rect x=\"90\" y=\"200\" width=\"140\" height=\"50\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"160\" y=\"231.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">比べる</text><line x1=\"380\" y1=\"100\" x2=\"427.086\" y2=\"184.755\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"430,190 421.825,184.241 429.429,180.016\" fill=\"#141414\"/><line x1=\"366\" y1=\"240\" x2=\"242\" y2=\"240\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"236,240 245.004,235.65 245.004,244.35\" fill=\"#141414\"/><line x1=\"170\" y1=\"192\" x2=\"228.544\" y2=\"108.905\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"232,104 230.37,113.866 223.258,108.856\" fill=\"#141414\"/><text x=\"300\" y=\"176\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">回す回数が</text><text x=\"300\" y=\"200\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">大事</text></svg>"
+   }
+  },
+  {
+   "h": "少しだけ難しい練習を",
+   "body": "練習の量と同じくらい大事なのが、練習の質だ。\n心理学者のアンダース・エリクソンは、さまざまな分野の一流の人を調べ、伸びる人の練習には共通点がある、と考えた。それは、ただ繰り返すのではなく、自分の少し上をねらい、結果を確かめ、弱い所に集中する練習だ。\nデザインに置きかえると、こうなる。\n一つ目は、少しだけ難しい課題を選ぶこと。毎回、得意な形で作っていると、楽だが伸びない。苦手な色づかい、使ったことのない書体、文字の多い紙面。少し背伸びする所に、伸びしろがある。\n二つ目は、結果を確かめること。作ったら、第21講の三秒の試験をする。お手本と並べる。人に見せて、どこに最初に目が行ったかを聞く。確かめない練習は、間違いも一緒に身につけてしまう。\n三つ目は、弱い所を一つに絞ること。全部を一度に直そうとしない。今週は余白、来週は文字組み、と一つずつ。第4講で、制約が良いデザインを生む、と話した。練習にも、制約をかける。\nこの三つがそろうと、同じ一時間でも、身につく量がまるで違う。",
+   "fig": {
+    "cap": "少し上をねらい、結果を確かめ、弱い所を一つに絞る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">練習の質を上げる</text><rect x=\"40\" y=\"96\" width=\"160\" height=\"100\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"140.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">少しだけ</text><text x=\"120\" y=\"163.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">難しく</text><rect x=\"220\" y=\"96\" width=\"160\" height=\"100\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"140.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">結果を</text><text x=\"300\" y=\"163.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">確かめる</text><rect x=\"400\" y=\"96\" width=\"160\" height=\"100\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"140.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">弱い所を</text><text x=\"480\" y=\"163.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">一つに</text><text x=\"120\" y=\"226\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">苦手な色や書体</text><text x=\"300\" y=\"226\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">三秒の試験</text><text x=\"480\" y=\"226\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">今週は余白</text><text x=\"300\" y=\"280\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じ一時間でも、身につく量が変わる</text></svg>"
+   }
+  },
+  {
+   "h": "作品集を、育てる",
+   "body": "作ったものは、作品集にまとめていく。ポートフォリオとも呼ぶ。\n作品集は、仕事を探すときに使うだけのものではない。自分の成長を確かめる、いちばん正直な記録でもある。半年前の作品と、今の作品を並べると、自分がどこまで来たか、何がまだ弱いかが、はっきり見える。\n作品集を作るときのこつがいくつかある。\n一つ目は、選ぶことだ。作ったものを全部載せると、弱い作品が、強い作品の印象まで下げてしまう。十点くらいに絞る。新しく良いものができたら、いちばん弱いものと入れ替える。作品集は、育てていくものだ。\n二つ目は、意図を添えることだ。完成した画だけでなく、目的は何だったか、誰に何を伝えたかったか、だからどうしたかを、短く書く。第29講で話した、意図を言葉にする練習そのものだ。\n三つ目は、過程も見せることだ。最初の下書き、ボツになった案、修正の前と後。過程を見ると、見る人は、あなたがどう考える人かが分かる。仕事を頼む人が知りたいのは、完成品の美しさだけでなく、その考え方だ。",
+   "fig": {
+    "cap": "十点くらいに絞り、意図を添え、過程も見せる。入れ替えて育てる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作品集を育てる</text><rect x=\"60\" y=\"80\" width=\"80\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"156\" y=\"80\" width=\"80\" height=\"66\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"252\" y=\"80\" width=\"80\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"348\" y=\"80\" width=\"80\" height=\"66\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"444\" y=\"80\" width=\"80\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"60\" y=\"164\" width=\"80\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"156\" y=\"164\" width=\"80\" height=\"66\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"252\" y=\"164\" width=\"80\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"348\" y=\"164\" width=\"80\" height=\"66\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"444\" y=\"164\" width=\"80\" height=\"66\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"256\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">新しい一枚と、いちばん弱い一枚を入れ替える</text><text x=\"300\" y=\"300\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">目的・意図・過程を添える</text></svg>"
+   }
+  },
+  {
+   "h": "毎日の、小さな仕組み",
+   "body": "最後に、毎日続けるための仕組みの話をして、この本を閉じよう。\n上達は、ある日突然やってくるものではない。毎日の小さな積み重ねが、ある時、まとめて形になって見える。だから、続けられる仕組みを作ることが、何より大事だ。\nおすすめは、小さく決めることだ。毎日一枚、十五分で何かを作る。毎日一つ、良いと思ったデザインを保存して、なぜ良いかを一行書く。小さければ、忙しい日でも続けられる。この本の毎回の課題が、十分から十五分なのも、そのためだ。\nそして、記録する。作ったものに日付をつけて、一か所に並べる。三十日続けると、三十枚が並ぶ。その並びを見ることが、続ける力になる。\nこの本の最初に、デザインは伝わる順番を決める仕事だ、と話した。ここまで学んできた、余白も、文字も、色も、写真も、Webの画面も、すべてはその一言のための道具だった。道具は、使うほど手になじむ。この本の講を、何度でも読み返してほしい。そして、明日も一枚、作ってほしい。デザインの本は、ここまでだ。ここからは、あなたの作品が続きを書いていく。",
+   "fig": {
+    "cap": "小さく決めて、毎日続け、日付をつけて並べる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">毎日の小さな仕組み</text><rect x=\"70\" y=\"86\" width=\"38\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"117\" y=\"86\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"164\" y=\"86\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"211\" y=\"86\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"258\" y=\"86\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"305\" y=\"86\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"352\" y=\"86\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"399\" y=\"86\" width=\"38\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"86\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"493\" y=\"86\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"70\" y=\"134\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"117\" y=\"134\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"164\" y=\"134\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"211\" y=\"134\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"258\" y=\"134\" width=\"38\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"305\" y=\"134\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"352\" y=\"134\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"399\" y=\"134\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"134\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"493\" y=\"134\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"70\" y=\"182\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"117\" y=\"182\" width=\"38\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"164\" y=\"182\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"211\" y=\"182\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"258\" y=\"182\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"305\" y=\"182\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"352\" y=\"182\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"399\" y=\"182\" width=\"38\" height=\"38\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"182\" width=\"38\" height=\"38\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"493\" y=\"182\" width=\"38\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"264\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">毎日一枚、十五分。三十日で三十枚</text><text x=\"300\" y=\"294\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">伝わる順番を決める仕事は、ここから続く</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "見る目が先に育ち、手があとを追う。選んだ良いものを見て、なぜ良いかを言葉にして集める",
+  "模写で判断を盗み、自作で使い、お手本と比べる輪を回す。練習は少し難しく、確かめ、弱点を一つに絞る",
+  "作品集は十点ほどに絞り、意図と過程を添えて入れ替えながら育てる。毎日小さく作り、日付をつけて並べる"
+ ],
+ "practice": {
+  "title": "三十日の仕組みを作る",
+  "body": "明日から三十日の小さな練習を一つ決める。たとえば「毎日十五分でバナーを一枚」や「良いデザインを一つ保存して、なぜ良いかを一行」。保存する場所を一つ決め、今日の分を一つ作って日付をつけて入れる。あわせて、これまでの課題で作ったものから五点を選び、それぞれに目的と意図を一行ずつ添えて、作品集の最初のページを作る。"
+ },
+ "books": [
+  {
+   "title": "超一流になるのは才能か努力か？",
+   "who": "アンダース・エリクソン、ロバート・プール",
+   "why": "伸びる人の練習が、ただの繰り返しとどう違うのかを、多くの分野の研究から具体的に知れる"
+  },
+  {
+   "title": "クリエイティブの授業",
+   "who": "オースティン・クレオン",
+   "why": "良いものから盗み、自分の作品へ育てていく考え方を、短い言葉と図で軽やかに伝えてくれる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "模写",
+   "d": "お手本と同じものを、自分の手で作ってみる練習。測りながら作ると、判断の理由が見えてくる。"
+  },
+  {
+   "w": "ポートフォリオ",
+   "d": "自分の作品を選んでまとめた作品集。意図や過程も添えて見せる。"
+  },
+  {
+   "w": "スクラップ帳",
+   "d": "気になったデザインを集めて、一言のメモと一緒に残しておく帳面やフォルダ。"
+  }
+ ]
+}

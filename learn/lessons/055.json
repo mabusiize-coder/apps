@@ -1,0 +1,97 @@
+{
+ "no": 55,
+ "book": "design",
+ "n": 28,
+ "part": "第7部 プロとして",
+ "date": "2026-12-17",
+ "title": "YouTubeサムネイルのデザイン",
+ "kicker": "親指ほどの大きさで、一瞬で選ばれる",
+ "lead": "今日は、YouTubeのサムネイルだ。第21講で、サムネは小さなポスターだと話した。今日はそれを、実際に作る手順まで落とし込む。サムネは、スマホの画面では、親指ほどの大きさで、ほかの何本もの動画と並んで表示される。見る人がそれを見るのは、ほんの一瞬だ。その一瞬で、この動画だと選んでもらうために、主役を二つまでに絞ること、文字を七字前後にすること、そして縮小して確かめることを話す。",
+ "review": [
+  {
+   "q": "トーン＆マナーの人柄を決めるとき、三つの形容詞と一緒に、何を決めておくとよかったか。",
+   "a": "それぞれの「ではないもの」。たとえば、親しみやすい、でもなれなれしくはない、のように決める。"
+  },
+  {
+   "q": "遠くから効くかを確かめる三秒の試験では、どんなことをしたか。",
+   "a": "縮小する、離れて見る、目を細める、急いでいる他人の目で見る。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "サムネは、一瞬の勝負",
+   "body": "まず、サムネが見られる場面を思い浮かべてほしい。\nスマホでYouTubeを開くと、おすすめの動画が縦に並ぶ。見る人は、親指で画面を流しながら、気になるものを探している。一つのサムネに目が止まるのは、一秒にも満たないことが多い。しかも、サムネの横や下には、ほかの動画のサムネが並んでいる。\nつまり、サムネは、二つの戦いをしている。一つは、一瞬で何の動画か分かるか。もう一つは、まわりの動画の中で目に止まるか、だ。\nここで大事なのは、サムネとタイトルは一組で働く、ということだ。タイトルで言っていることを、サムネで繰り返す必要はない。サムネは画で気持ちを動かし、タイトルは言葉で中身を伝える。二つで一つの約束になる。\n映像の本の第27講で、冒頭で約束をする、と話した。サムネとタイトルは、その約束の、さらに前にある最初の約束だ。だから、サムネで約束したものは、動画の冒頭ですぐに見せる。そうすると、見る人は、選んでよかったと感じる。",
+   "fig": {
+    "cap": "スマホでは、サムネは親指ほどの大きさで、ほかの動画と並ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サムネが見られる場面</text><rect x=\"200\" y=\"64\" width=\"200\" height=\"250\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\" rx=\"14\"/><rect x=\"214\" y=\"80\" width=\"172\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"214\" y=\"156\" width=\"172\" height=\"48\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"214\" y=\"232\" width=\"172\" height=\"48\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"214\" y=\"132\" width=\"120\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"214\" y=\"208\" width=\"120\" height=\"8\" fill=\"#C9C2B6\"/><rect x=\"214\" y=\"284\" width=\"120\" height=\"8\" fill=\"#C9C2B6\"/><text x=\"300\" y=\"186\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">選ばれる一枚</text><text x=\"110\" y=\"140\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一瞬で</text><text x=\"110\" y=\"166\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">何の動画か</text><text x=\"490\" y=\"140\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">まわりの中で</text><text x=\"490\" y=\"166\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目に止まるか</text></svg>"
+   }
+  },
+  {
+   "h": "主役は、二つまで",
+   "body": "サムネで最初に決めるのは、何を主役にするかだ。\n主役は、二つまでにする。いちばん多い組み合わせは、人の顔と、もう一つの何かだ。ゴルフなら、驚いた顔と、池の上のボール。新しいクラブの紹介なら、そのクラブと、それを握る人の表情。\n人の顔が強いのは、人の目は、顔、とくに目と表情に、真っ先に引き寄せられるからだ。驚き、笑い、悔しさ。気持ちがはっきり分かる表情は、それだけで、何かが起きたと伝える。撮影のときに、サムネ用の表情を、あらかじめ撮っておくといい。\nもう一つの主役は、何についての動画かを示すものにする。道具、場所、数字、結果。顔と、何についてかの二つがあれば、見る人の頭の中に、小さな物語が生まれる。\n三つ、四つと主役を増やすと、小さな画面では、どれも目に入らなくなる。第21講で話した引き算を思い出してほしい。背景はぼかすか、暗くするか、単純な色にして、主役だけを浮かび上がらせる。主役は、画面の三分の一以上の大きさで置く。",
+   "fig": {
+    "cap": "主役は、顔と、何についてかの二つまで。背景は引き算する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">主役を絞る</text><rect x=\"60\" y=\"80\" width=\"220\" height=\"124\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"160\" r=\"16\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"174\" cy=\"120\" r=\"16\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"216\" cy=\"160\" r=\"16\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"120\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"170\" y=\"232\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">主役が五つ</text><rect x=\"320\" y=\"80\" width=\"220\" height=\"124\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"385\" cy=\"142\" r=\"40\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"385\" y=\"149\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">顔</text><rect x=\"450\" y=\"110\" width=\"64\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"149\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">物</text><text x=\"430\" y=\"232\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">主役は二つ、背景は単純</text><line x1=\"286\" y1=\"142\" x2=\"308\" y2=\"142\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,142 304.996,146.35 304.996,137.65\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "文字は、七字前後",
+   "body": "サムネに文字を入れるなら、七字前後にする。\n理由は二つある。一つは、小さな画面で読める大きさにすると、それ以上は入らないからだ。もう一つは、一瞬で読めるのが、そのくらいの量だからだ。映像の本の第24講で、テロップは一瞬で読める量にする、と話した。サムネの文字は、それよりさらに短くていい。\n書く言葉は、タイトルと同じにしない。タイトルが中身を説明するなら、サムネの文字は、気持ちや結果を一言で言う。たとえば、タイトルが、百切りに挑戦した結果、なら、サムネの文字は、まさかの結末、のように。\n文字の作り方は、第14講で話した、文字を絵として扱う考え方が役に立つ。太い書体を選び、背景との明るさの差をはっきりつける。写真の上に置くなら、文字に太いふちどりをつけるか、文字の後ろに帯を敷く。第18講のコントラストの考え方そのままだ。\n文字の色は、一つか二つまで。いちばん言いたい一語だけを、チャンネルの色で強める。第27講の、トンマナを思い出してほしい。毎回、同じ書体と同じ色の使い方にしておくと、サムネだけで、あのチャンネルだと分かるようになる。",
+   "fig": {
+    "cap": "文字は七字前後。太い書体、ふちどりか帯、強める色は一語だけ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サムネの文字</text><rect x=\"60\" y=\"84\" width=\"220\" height=\"124\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"128\" font-size=\"15\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">百切りに挑戦した</text><text x=\"170\" y=\"152\" font-size=\"15\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">結果がまさかの</text><text x=\"170\" y=\"176\" font-size=\"15\" font-weight=\"400\" fill=\"#141414\" text-anchor=\"middle\">展開になりました</text><rect x=\"320\" y=\"84\" width=\"220\" height=\"124\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"336\" y=\"152\" width=\"188\" height=\"42\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"430\" y=\"180\" font-size=\"24\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">まさかの結末</text><text x=\"170\" y=\"236\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">長くて読めない</text><text x=\"430\" y=\"236\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">七字前後で、一語を強く</text><line x1=\"286\" y1=\"146\" x2=\"308\" y2=\"146\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"314,146 304.996,150.35 304.996,141.65\" fill=\"#141414\"/></svg>"
+   }
+  },
+  {
+   "h": "縮小して、確かめる",
+   "body": "サムネは、作っている画面と、見られる画面の大きさが、まるで違う。\nパソコンで作業していると、サムネは画面いっぱいに大きく見える。細かい文字も、小さな表情も、よく見える。でも、見る人のスマホでは、その何分の一かの大きさだ。だから、作ったら必ず、縮小して確かめる。\n確かめ方は簡単だ。作業中のサムネを、幅が百数十ピクセルほどになるまで縮めて表示する。あるいは、スマホに送って、実際のおすすめの並びに近い大きさで見る。そして、三つのことを確かめる。何の動画か、一瞬で分かるか。表情は見えるか。文字は読めるか。\nもう一つ、右下を空けておくことも忘れない。YouTubeでは、サムネの右下に、動画の長さが重なって表示される。そこに大事な文字や顔を置くと、隠れてしまう。\nそして、まわりに並べて確かめる。自分のサムネを、同じジャンルのほかの動画のサムネと並べてみる。似た色、似た構図ばかりの中では、目に止まらない。まわりが明るい色ばかりなら、少し暗く、まわりが文字だらけなら、文字を減らす。違いが、目に止まる理由になる。",
+   "fig": {
+    "cap": "小さくして、何の動画か・表情・文字を確かめる。右下は長さで隠れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">縮小して確かめる</text><rect x=\"50\" y=\"80\" width=\"280\" height=\"158\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"160\" r=\"44\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"200\" y=\"116\" width=\"110\" height=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"255\" y=\"143\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">結末</text><rect x=\"262\" y=\"210\" width=\"60\" height=\"22\" fill=\"#141414\"/><text x=\"292\" y=\"226\" font-size=\"14\" font-weight=\"400\" fill=\"#FFFFFF\" text-anchor=\"middle\">12:34</text><line x1=\"340\" y1=\"160\" x2=\"374\" y2=\"160\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"380,160 370.996,164.35 370.996,155.65\" fill=\"#141414\"/><rect x=\"392\" y=\"126\" width=\"100\" height=\"56\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"420\" cy=\"156\" r=\"16\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"446\" y=\"136\" width=\"38\" height=\"16\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"1\"/><rect x=\"462\" y=\"170\" width=\"26\" height=\"10\" fill=\"#141414\"/><text x=\"442\" y=\"214\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">この大きさで</text><text x=\"442\" y=\"236\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">分かるか</text><text x=\"190\" y=\"268\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">右下は動画の長さで隠れる</text></svg>"
+   }
+  },
+  {
+   "h": "作って、比べて、直す",
+   "body": "最後に、サムネを作る順番と、作ったあとの話をしておく。\nまず、撮る前に考える。映像の本の第5講で、撮る前に仮のタイトルとサムネを考える、と話した。サムネに使う表情や、道具の画は、撮影のときにしか撮れない。だから、サムネ用の一枚を、現場で意識して撮っておく。\n次に、一案だけで決めない。主役の組み合わせや、文字の言葉を変えて、二つか三つの案を作る。次の第29講で、案の出し方を詳しく話す。\nそして、公開したあとに比べる。YouTube Studioには、サムネを複数登録して、どれがよく見られたかを比べる機能がある。テストと比較と呼ばれている。使えるときは使ってみるといい。使わない場合も、クリック率の数字を、同じチャンネルの過去の動画と比べることはできる。\nただし、クリック率だけを追わない。強すぎる約束で選ばれても、中身が追いつかなければ、見る人はすぐに離れる。映像の本の第27講で話した維持率と、一緒に見る。選ばれて、最後まで見てもらえたサムネが、良いサムネだ。",
+   "fig": {
+    "cap": "撮る前に考え、複数案を作り、公開後にクリック率と維持率で比べる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サムネを作る順番</text><rect x=\"40\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"95.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">撮る前に</text><text x=\"95.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">考える</text><line x1=\"153.5\" y1=\"162\" x2=\"167.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"173.5,162 164.496,166.35 164.496,157.65\" fill=\"#141414\"/><text x=\"95.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">表情を撮っておく</text><rect x=\"176.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"231.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">二、三案</text><text x=\"231.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">作る</text><line x1=\"290\" y1=\"162\" x2=\"304\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"310,162 300.996,166.35 300.996,157.65\" fill=\"#141414\"/><text x=\"231.75\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">主役と文字を変える</text><rect x=\"313\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"368.25\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">公開後に</text><text x=\"368.25\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">比べる</text><line x1=\"426.5\" y1=\"162\" x2=\"440.5\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"446.5,162 437.496,166.35 437.496,157.65\" fill=\"#141414\"/><text x=\"368.25\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">クリック率と維持率</text><rect x=\"449.5\" y=\"120\" width=\"110.5\" height=\"84\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"504.75\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">次の一本へ</text><text x=\"504.75\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">生かす</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "サムネはタイトルと一組で働く最初の約束。一瞬で何の動画か分かり、まわりの中で目に止まるか",
+  "主役は顔と、何についてかの二つまで。文字は七字前後で、太く、明るさの差をつけ、一語だけ強める",
+  "縮小して確かめ、右下は空ける。複数案を作り、公開後はクリック率と維持率を一緒に見る"
+ ],
+ "practice": {
+  "title": "サムネを縮めて並べる",
+  "body": "自分の動画のサムネを一枚選び、幅百五十ピクセルほどに縮めて、同じジャンルの人気動画のサムネ五枚と並べた画像を作る。何の動画か一瞬で分かるか、表情は見えるか、文字は読めるかを確かめる。足りない所があれば、主役を二つに減らす、文字を七字前後に縮める、背景を単純にする、のどれか一つを直した版を作り、並べ直して見比べる。"
+ },
+ "books": [
+  {
+   "title": "ノンデザイナーズ・デザインブック",
+   "who": "ロビン・ウィリアムズ",
+   "why": "近接・整列・反復・対比の四つの原則で、小さな画面でも伝わる配置の考え方を、例で確かめられる"
+  },
+  {
+   "title": "Hook Point",
+   "who": "ブレンダン・ケイン",
+   "why": "三秒で選ばれる世界で、最初の一瞬に何を見せるかを、SNSやYouTubeの例で考えられる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "サムネイル",
+   "d": "動画の内容を一枚の画で示す、小さな表紙の画像。YouTubeでは横長の十六対九で作る。"
+  },
+  {
+   "w": "クリック率",
+   "d": "サムネが表示された回数のうち、実際に選ばれて再生された割合。"
+  },
+  {
+   "w": "ふちどり",
+   "d": "文字のまわりに、別の色の線をつける加工。写真の上でも文字を読みやすくする。"
+  }
+ ]
+}

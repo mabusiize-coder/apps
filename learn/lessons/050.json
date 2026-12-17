@@ -1,0 +1,101 @@
+{
+ "no": 50,
+ "book": "video",
+ "n": 25,
+ "part": "第4部 編集の基本",
+ "date": "2026-12-17",
+ "title": "効果音と音のミックス",
+ "kicker": "声を主役に、音は脇を固める",
+ "lead": "第16講で、撮影の現場で音を守る話をした。今日は、その音を、編集で仕上げる話だ。声、効果音、音楽、環境音。動画の音は、いくつもの層が重なってできている。それぞれは良い音でも、重ね方を間違えると、声が聞き取れない、効果音がうるさい、急に音が大きくなる、といったことが起きる。見る人は、画の粗さには目をつぶっても、音のストレスには敏感だ。今日は、効果音の使い方、声を主役にする重ね方、そして音の大きさの基準を話す。",
+ "review": [
+  {
+   "q": "テロップを読む速さの目安は、一秒に何文字までだったか。",
+   "a": "一秒に四文字まで。短いテロップでも一秒は出しておく。"
+  },
+  {
+   "q": "瞬きの位置で切ると、なぜカットに気づかれにくいのだったか。",
+   "a": "瞬きは考えや気持ちの区切りで起きやすく、その頭の句読点と切れ目が合うから。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "効果音は、控えめに",
+   "body": "効果音は、YouTubeの編集でよく使われる道具だ。ぴこん、という強調の音。しゅっ、という画面が切り替わる音。どん、という落ちの音。うまく使えば、笑いや驚きをはっきりさせ、テンポを作る。\nでも、効果音は、使いすぎると逆効果になる。テロップのたびに、ぴこん。カットのたびに、しゅっ。十秒に一回、何かが鳴っていると、見る人の耳はだんだん疲れてくる。そして、本当に大事な所で鳴らしても、もう効かない。デザインの本で何度も話した、アクセントは少ないから効く、という話は、音でもまったく同じだ。\n目安として、強調の効果音は、一場面に一回、ここぞという所だけにする。画面の切り替えの音は、場面が大きく変わる所だけ。毎回のカットには付けない。\nもう一つ、効果音には種類がある。漫画的な音と、本物の音だ。ゴルフの動画なら、ボールを打つ音、カップに落ちる音、カートが走る音。こうした本物の音をくっきり聞かせるほうが、漫画的な音を足すより、現場の臨場感が伝わることが多い。撮影で録れていなければ、あとから足すこともできる。",
+   "fig": {
+    "cap": "効果音は少ないから効く。本物の音をくっきり聞かせるのも手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">効果音の量</text><text x=\"80\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">多すぎ</text><rect x=\"170\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"206\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"242\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"278\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"314\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"350\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"386\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"422\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"458\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"494\" y=\"82\" width=\"24\" height=\"28\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"330\" y=\"136\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">耳が疲れ、大事な所で効かない</text><text x=\"80\" y=\"196\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"start\">ここぞ</text><line x1=\"170\" y1=\"192\" x2=\"530\" y2=\"192\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><rect x=\"340\" y=\"174\" width=\"30\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"355\" y=\"236\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">一場面に一回</text><text x=\"300\" y=\"284\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">漫画の音より、打つ音・カップの音を</text></svg>"
+   }
+  },
+  {
+   "h": "音にも、順位がある",
+   "body": "デザインの本の第1講で、一位は一つだけ、と話した。音にも、同じ考え方がある。\n動画の音の層には、順位をつける。ほとんどの場面で、一位は声だ。出演者が何を言っているかが聞き取れなければ、話は伝わらない。二位は、意味のある効果音や本物の音。三位は、音楽。四位は、環境音。\n順位が決まれば、重ね方も決まる。声が出ているあいだは、音楽を下げる。声が終わったら、音楽を戻す。この上げ下げを、ダッキングという。英語で、さっと身をかがめる、という意味の言葉から来ている。Premiereには、声のある所で自動的に音楽を下げてくれる機能もある。\nどれくらい下げるか。決まった数字はないが、声に比べて、音楽がはっきり一段奥に聞こえるくらいまで下げる。目を閉じて聞いて、言葉が一語も聞き逃さずに分かれば十分だ。迷ったら、もう少し下げる。音楽が小さすぎて困ることは、ほとんどない。\n素人の動画は、音楽が大きすぎることが多い。作っている本人は、話の中身を知っているので、音楽が大きくても言葉が聞き取れてしまうからだ。",
+   "fig": {
+    "cap": "一位は声。声が出ているあいだは音楽を下げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音の順位とダッキング</text><rect x=\"60\" y=\"82\" width=\"120\" height=\"36\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"105.76\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">1 声</text><rect x=\"60\" y=\"126\" width=\"120\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"149.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">2 本物の音</text><rect x=\"60\" y=\"170\" width=\"120\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"193.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">3 音楽</text><rect x=\"60\" y=\"214\" width=\"120\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"237.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">4 環境音</text><rect x=\"230\" y=\"120\" width=\"320\" height=\"40\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"330\" y=\"120\" width=\"140\" height=\"40\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"400\" y=\"146\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">声</text><text x=\"270\" y=\"146\" font-size=\"14\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">なし</text><polyline points=\"230,200 320,200 330,236 470,236 480,200 550,200\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"4\"/><text x=\"390\" y=\"262\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">音楽を下げる</text><text x=\"300\" y=\"306\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">目を閉じて、一語も聞き逃さないか</text></svg>"
+   }
+  },
+  {
+   "h": "声を、聞きやすく整える",
+   "body": "一位の声を、もう少し聞きやすくする方法も知っておきたい。\n一つ目は、低い音を削ることだ。声の録音には、風や空調や、マイクに触れた振動などの、ごく低いうなりが混ざっていることが多い。人の声にとっては要らない音だ。低い所だけを削るフィルターをかけると、声がすっきりする。どこから削るかは声によって違うが、男性の声なら八十ヘルツくらい、女性の声ならもう少し上から削り始めるのが、よくある目安だ。削りすぎると、声が細く薄くなるので、耳で確かめながら決める。\n二つ目は、大きさの波をならすことだ。人の声は、大きい所と小さい所の差が大きい。笑うと急に大きくなり、つぶやくと急に小さくなる。コンプレッサーという処理をかけると、この差がほどよく縮まり、小さな声も聞き取りやすくなる。\n三つ目は、雑音を減らすことだ。Premiereには、声の後ろの雑音を減らす機能がある。ただし、強くかけすぎると、声がもごもごした、水の中のような音になる。少しずつ強めて、声が不自然になる手前で止める。\nどの処理も、かけすぎより、かけ足りないほうが安全だ。現場で良い音を録っておくことが、結局いちばんの近道になる。",
+   "fig": {
+    "cap": "低い音を削る・波をならす・雑音を減らす。どれも、かけすぎない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">声を整える三つの処理</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">低い音を</text><text x=\"118\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">削る</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">男性の声は約80Hzから</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">波を</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ならす</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">小さな声も聞こえる</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">雑音を</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">減らす</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">不自然になる手前で</text></svg>"
+   }
+  },
+  {
+   "h": "大きさの基準、マイナス十四",
+   "body": "最後に、動画全体の音の大きさの話をしよう。\nテレビ番組を見ていて、コマーシャルになった途端に音が大きくなって驚いた経験があるかもしれない。こうしたばらつきをなくすために、放送の世界では、人の耳が感じる大きさで音を測る、ラウドネスという物差しが使われるようになった。単位はLUFSで、ラフスと読むことが多い。\nYouTubeも、動画の音の大きさをそろえる仕組みを持っている。とても大きな音の動画は、再生するときに自動的に下げられる。公式に細かい数字は出していないが、測った人たちの報告から、マイナス十四LUFS前後が目安としてよく使われている。\nつまり、音を大きくしすぎても、YouTubeに下げられるだけで、得をしない。むしろ、大きくするために音をつぶしていると、下げられたときに、平たく迫力のない音になる。目安としては、動画全体の平均を、マイナス十四LUFS前後にそろえ、いちばん大きな瞬間の山も、ゼロの手前、マイナス一くらいで止めておくといい。Premiereには、ラウドネスを測るメーターがあり、書き出しのときに自動でそろえる設定もある。",
+   "fig": {
+    "cap": "全体の平均はマイナス14LUFS前後、一番大きな山はマイナス1くらいで止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ラウドネスの目安</text><rect x=\"80\" y=\"90\" width=\"60\" height=\"200\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"80\" y=\"170\" width=\"60\" height=\"120\" fill=\"#1F4FD8\"/><rect x=\"80\" y=\"90\" width=\"60\" height=\"200\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"70\" y1=\"170\" x2=\"150\" y2=\"170\" stroke=\"#E8452C\" stroke-width=\"3\"/><text x=\"160\" y=\"176\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">−14 LUFS</text><line x1=\"70\" y1=\"98\" x2=\"150\" y2=\"98\" stroke=\"#141414\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"160\" y=\"104\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">山は −1 まで</text><text x=\"400\" y=\"170\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">大きすぎる音は</text><text x=\"400\" y=\"196\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">YouTubeに下げられる</text><text x=\"400\" y=\"236\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">上げても得をしない</text></svg>"
+   }
+  },
+  {
+   "h": "いろいろな耳で、確かめる",
+   "body": "最後に、仕上げの確かめ方を話しておく。\n音の仕上げは、ヘッドホンでやることが多い。細かい雑音まで聞こえるからだ。でも、見る人の多くは、スマホのスピーカーや、安いイヤホンで聞いている。ヘッドホンでちょうどいい音が、スマホのスピーカーでは、声がこもって聞こえたり、音楽の低い音がまったく聞こえなかったりする。\nだから、書き出したら、少なくとも三つの耳で聞く。ヘッドホン、スマホのスピーカー、そして小さな音量。小さな音量で聞くのは、電車の中や夜に見る人の耳を想像するためだ。音を絞っても、言葉が聞き取れるか。効果音だけが飛び出して聞こえないか。\n第21講で話した、音のつなぎ目も、ここで最後に確かめる。場面が変わるたびに、後ろの音が急に変わっていないか。ぷつっという雑音が残っていないか。\nディレクターとしては、音の確認を、画の確認と別にやる時間をとるといい。画面を見ながらだと、目に気を取られて、音の問題に気づきにくい。目を閉じて、ラジオとして一本を聞き通す。第21講で、会話は音から組むと話したが、仕上げもまた、音だけで確かめるのがいちばん確かだと思う。",
+   "fig": {
+    "cap": "ヘッドホン、スマホのスピーカー、小さな音量の三つで聞く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">三つの耳で確かめる</text><rect x=\"40\" y=\"90\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ヘッドホン</text><rect x=\"220\" y=\"90\" width=\"160\" height=\"70\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"119.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">スマホの</text><text x=\"300\" y=\"142.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">スピーカー</text><rect x=\"400\" y=\"90\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">小さな音量</text><text x=\"120\" y=\"190\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">細かい雑音</text><text x=\"300\" y=\"190\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">声がこもらないか</text><text x=\"480\" y=\"190\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">言葉が聞こえるか</text><text x=\"300\" y=\"250\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">最後に、目を閉じてラジオとして聞き通す</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "効果音は少ないから効く。強調は一場面に一回、切り替えの音は大きな変わり目だけ",
+  "音の一位は声。声が出ているあいだは音楽を下げ、低い音を削り、波をならし、雑音は控えめに減らす",
+  "全体はマイナス14LUFS前後、山はマイナス1まで。ヘッドホン・スマホ・小さな音量の三つで聞く"
+ ],
+ "practice": {
+  "title": "音だけで一本を聞く",
+  "body": "自分の最近の動画を一本、画面を見ずに、スマホのスピーカーで最後まで聞く。言葉が聞き取りにくかった所、音楽が大きすぎた所、効果音がうるさかった所に、時刻をメモする。次に、Premiereで動画全体のラウドネスを測り、マイナス14前後になっているかを確かめる。メモした所のうち一か所を直し、直す前と後をスマホで聞き比べる。"
+ },
+ "books": [
+  {
+   "title": "Audio Post Production for Television and Film",
+   "who": "ヒラリー・ワイアット、ティム・エイミス",
+   "why": "声・効果音・音楽の重ね方やラウドネスなど、音の仕上げの実務を体系的にまとめている"
+  },
+  {
+   "title": "The Sound Effects Bible",
+   "who": "リック・ヴィアーズ",
+   "why": "効果音の録り方、作り方、使い方を、実例とともに幅広く学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ダッキング",
+   "d": "声などの大事な音が出ているあいだ、音楽などの音を自動的に下げること。声が終わると元に戻す。"
+  },
+  {
+   "w": "コンプレッサー",
+   "d": "音の大きい所を抑えて、大きい所と小さい所の差を縮める処理。小さな声も聞き取りやすくなる。"
+  },
+  {
+   "w": "ラウドネス",
+   "d": "人の耳が感じる音の大きさ。放送や配信では、これをそろえて番組ごとの音量差をなくしている。"
+  },
+  {
+   "w": "LUFS",
+   "d": "ラウドネスの単位。YouTubeの目安としてはマイナス14LUFS前後がよく使われる。"
+  }
+ ]
+}

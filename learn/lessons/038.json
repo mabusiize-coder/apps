@@ -1,0 +1,97 @@
+{
+ "no": 38,
+ "book": "video",
+ "n": 19,
+ "part": "第4部 編集の基本",
+ "date": "2026-12-17",
+ "title": "なぜ切るのか：カットの原理",
+ "kicker": "切るのは、気持ちが動いたとき",
+ "lead": "今日から第4部、編集の基本に入る。編集とは、つまるところ、どこで切って、何をつなぐかを決める仕事だ。けれど、どこで切るべきかを、言葉で説明できる人は意外に少ない。なんとなく、気持ちいい所で切っている。その、なんとなくの中身を、言葉にした人がいる。アメリカの映画編集者、ウォルター・マーチだ。今日は、彼が示した六つの基準を手がかりに、カットの原理を考える。その一番上にあるのは、技術ではなく、感情だ。",
+ "review": [
+  {
+   "q": "ゴルフでボールを追うカメラは、どこに置くのが基本だったか。追うときに避けることは。",
+   "a": "打つ人の真後ろ、飛ぶ線の上に望遠で置く。追いながらズームはしない。"
+  },
+  {
+   "q": "カメラを動かす理由は、三つのうちどれだったか。",
+   "a": "追う、見せる、気持ちの三つ。撮る前に理由を一言でカメラマンに伝える。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "なぜ、切るのか",
+   "body": "そもそも、なぜ切るのか。カメラを回しっぱなしにしておけば、現実はそのまま記録できる。それなのに、映画が生まれてすぐに、人はフィルムを切ってつなぎ始めた。\n理由は、人の頭の働き方にある。私たちは、ふだんの生活でも、目に入るものを全部見ているわけではない。話している人の顔を見て、次に相手の顔を見て、ふと窓の外を見る。視線はぽんぽんと飛び、そのあいだのことは、頭がほとんど捨てている。カットは、この視線の飛び方を、画面の上で再現しているのだと思う。\nだから、良いカットは、見ている人に気づかれない。ちょうど見たいと思ったものに、ちょうど見たいときに切り替わる。悪いカットは、引っかかる。まだ見ていたかったのに切られる。もう見飽きたのに切られない。\n編集の仕事は、見ている人の気持ちの先回りをすることだ。次に何が見たいか。いつそれが見たいか。それを読み当てたとき、カットは消えて、物語だけが残る。",
+   "fig": {
+    "cap": "カットは、人の視線の飛び方を画面の上で再現している",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">なぜ切るのか</text><rect x=\"50\" y=\"110\" width=\"140\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"162.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">話す人</text><rect x=\"230\" y=\"110\" width=\"140\" height=\"90\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"162.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">聞く人</text><rect x=\"410\" y=\"110\" width=\"140\" height=\"90\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"162.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">窓の外</text><line x1=\"196\" y1=\"155\" x2=\"218\" y2=\"155\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"224,155 214.996,159.35 214.996,150.65\" fill=\"#141414\"/><line x1=\"376\" y1=\"155\" x2=\"398\" y2=\"155\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"404,155 394.996,159.35 394.996,150.65\" fill=\"#141414\"/><text x=\"300\" y=\"240\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">視線はぽんぽんと飛ぶ。あいだは頭が捨てている</text><text x=\"300\" y=\"282\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">見たいものに、見たいときに切り替える</text></svg>"
+   }
+  },
+  {
+   "h": "六つの基準",
+   "body": "マーチは、その著書『映画の瞬き』の中で、理想のカットが満たすべき六つの基準を挙げている。\n一つ目は、感情。そのカットが、その瞬間の気持ちに正直か。二つ目は、ストーリー。物語を前に進めているか。三つ目は、リズム。切るタイミングが、気持ちよく、意味のある拍になっているか。四つ目は、目線の流れ。見ている人の目が、前の画で見ていた場所から、次の画の見るべき場所へ自然に移るか。五つ目は、画面の平面の約束。つまり、左右の向きや、第10講で話した百八十度のルールが守られているか。六つ目は、空間の連続。場所の中で、人や物がどこにいるかが分かるか。\nおもしろいのは、マーチがそれぞれに重みをつけていることだ。感情が五十一パーセント、ストーリーが二十三、リズムが十、目線が七、平面が五、空間が四。上の三つだけで八割を超える。\nこの数字が言いたいのは、上のものほど大事で、下のものは上のもののために譲ってよい、ということだ。",
+   "fig": {
+    "cap": "マーチの六つの基準。上の三つで八割を超える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ウォルター・マーチの六つの基準</text><text x=\"150\" y=\"97.6667\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">感情</text><rect x=\"160\" y=\"80\" width=\"370\" height=\"23.3333\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"538\" y=\"97.6667\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">51%</text><text x=\"150\" y=\"133\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">ストーリー</text><rect x=\"160\" y=\"115.333\" width=\"166.863\" height=\"23.3333\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"334.863\" y=\"133\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">23%</text><text x=\"150\" y=\"168.333\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">リズム</text><rect x=\"160\" y=\"150.667\" width=\"72.549\" height=\"23.3333\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"240.549\" y=\"168.333\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">10%</text><text x=\"150\" y=\"203.667\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">目線の流れ</text><rect x=\"160\" y=\"186\" width=\"50.7843\" height=\"23.3333\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"218.784\" y=\"203.667\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">7%</text><text x=\"150\" y=\"239\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">平面の約束</text><rect x=\"160\" y=\"221.333\" width=\"36.2745\" height=\"23.3333\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"204.275\" y=\"239\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">5%</text><text x=\"150\" y=\"274.333\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"end\">空間の連続</text><rect x=\"160\" y=\"256.667\" width=\"29.0196\" height=\"23.3333\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"197.02\" y=\"274.333\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">4%</text></svg>"
+   }
+  },
+  {
+   "h": "感情は、すべてに勝つ",
+   "body": "六つのうち、感情が半分以上を占める。これは、どういうことか。\nたとえば、二人の会話の場面を編集している。ある一言のあとで、相手の顔に切り替えたい。ところが、いちばん表情のいいカットでは、相手の手の位置が前のカットと少し違っている。つながりの約束が崩れる。\nこのとき、どちらを選ぶか。マーチの答えは明快だ。感情を選ぶ。手の位置がずれていることに気づく人は、ほとんどいない。でも、表情の違いは、全員の胸に届く。見ている人は、手ではなく、気持ちを見ているからだ。\nゴルフの動画でも同じことがある。パットが外れた瞬間の、悔しそうな顔。ところが、そのカットはピントが少し甘い。別のカットはピントは完璧だが、表情はもう落ち着いている。迷わず、ピントの甘いほうを使う。\n素人は、技術的な正しさを守ろうとして、気持ちを取りこぼす。プロは、気持ちを守るためなら、下の基準を平気で譲る。技術は、感情を運ぶための乗り物にすぎないのだと思う。",
+   "fig": {
+    "cap": "表情とつながりが両立しないなら、感情を選ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">迷ったら、感情</text><rect x=\"60\" y=\"90\" width=\"210\" height=\"110\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"165\" y=\"139.33\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">表情は最高</text><text x=\"165\" y=\"163.63\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">手の位置がずれる</text><rect x=\"330\" y=\"90\" width=\"210\" height=\"110\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"435\" y=\"139.33\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">つながり完璧</text><text x=\"435\" y=\"163.63\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">表情は平ら</text><text x=\"165\" y=\"232\" font-size=\"18\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">こちらを選ぶ</text><text x=\"435\" y=\"232\" font-size=\"18\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">選ばない</text><text x=\"300\" y=\"288\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見る人は、手ではなく気持ちを見ている</text></svg>"
+   }
+  },
+  {
+   "h": "瞬きの位置で切る",
+   "body": "マーチの本の題名は、瞬きだ。なぜ瞬きなのか。\n彼は、人が瞬きをするタイミングに注目した。人は、ひとつの考えがまとまったとき、あるいは気持ちが切り替わるときに瞬きをしやすい。話を聞いていて、なるほど、と腑に落ちた瞬間。驚いて、次の考えに移る瞬間。瞬きは、頭の中の句読点のようなものだ、というのが彼の考えだ。\nだとすると、カットを置く場所も見えてくる。見ている人が瞬きをしたくなる所、つまり、一つの考えや気持ちが区切れる所で切ればいい。そこで切ると、見ている人はカットに気づかない。自分で瞬きをしたのと同じだからだ。\n逆に、まだ考えている途中、気持ちが動いている途中で切ると、頭の句読点と合わないので、引っかかる。\n実際の編集では、自分が瞬きをするタイミングを手がかりにする編集者もいる。素材を見ていて、自然にまばたきした所に印をつける。理屈ではなく、体で切る位置を探すやり方だ。出演者の瞬きも、参考になる。話し手が一区切りで瞬きをした所は、切るのにいい場所であることが多い。",
+   "fig": {
+    "cap": "考えや気持ちが区切れる所が、瞬きの位置であり、切る位置",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">頭の句読点で切る</text><rect x=\"50\" y=\"120\" width=\"500\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"50\" y=\"120\" width=\"170\" height=\"50\" fill=\"#1F4FD8\"/><rect x=\"220\" y=\"120\" width=\"160\" height=\"50\" fill=\"#5B7FE6\"/><rect x=\"380\" y=\"120\" width=\"170\" height=\"50\" fill=\"#1F4FD8\"/><rect x=\"50\" y=\"120\" width=\"500\" height=\"50\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"220\" y1=\"104\" x2=\"220\" y2=\"186\" stroke=\"#E8452C\" stroke-width=\"4\"/><line x1=\"380\" y1=\"104\" x2=\"380\" y2=\"186\" stroke=\"#E8452C\" stroke-width=\"4\"/><text x=\"220\" y=\"96\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">瞬き</text><text x=\"380\" y=\"96\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">瞬き</text><text x=\"135\" y=\"152\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">考え1</text><text x=\"300\" y=\"152\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">考え2</text><text x=\"465\" y=\"152\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">考え3</text><text x=\"300\" y=\"226\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">区切れで切ると、カットに気づかない</text><text x=\"300\" y=\"262\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">途中で切ると、引っかかる</text></svg>"
+   }
+  },
+  {
+   "h": "切る前に、自分に聞くこと",
+   "body": "最後に、今日の話を、編集の手元で使える形にしておく。\nカットの位置に迷ったら、上から順に、自分に聞く。今、見ている人はどんな気持ちか。このカットで、その気持ちは強まるか。次に、話は前に進むか。そして、タイミングは気持ちいいか。ここまでで答えが出れば、目線や向きのずれは、ほとんど問題にならない。\n外注の編集者に修正を頼むときも、この順番が役に立つ。ここ、つながりが変です、と言うより、ここで悔しさが一度切れてしまうので、もう一拍、顔を残してほしい、と言うほうが、相手は判断しやすい。第9講で、指示より先に、なぜを渡すと話した。感情という言葉は、その、なぜをいちばん短く伝える道具になる。\nディレクターとして編集を見るときも同じだ。技術のあら探しより先に、自分の気持ちが動いたかどうかを確かめる。通して見て、どこで心が離れたか。そこが、直すべき場所だ。\nカットは、気持ちの通り道を作る仕事だと思う。",
+   "fig": {
+    "cap": "迷ったら上から順に聞く。直す指示も、感情の言葉で",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">カットに迷ったら</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">気持ちは</text><text x=\"118\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">強まるか</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">いちばん大事</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">話は</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">進むか</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">次に大事</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">拍は</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">気持ちいいか</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ここまでで答えを</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">目線や向きのずれは、そのあとで</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "カットは人の視線の飛び方の再現。見たいものに、見たいときに切り替えると、カットは消える",
+  "マーチの六つの基準は感情51・ストーリー23・リズム10・目線7・平面5・空間4。下は上に譲ってよい",
+  "考えや気持ちが区切れる瞬きの位置で切る。修正の指示も、どんな気持ちを守りたいかで伝える"
+ ],
+ "practice": {
+  "title": "一場面を感情で切り直す",
+  "body": "自分が編集した動画から、出演者の会話かリアクションの場面を一分選ぶ。音を聞きながら、自分が自然に瞬きをした所に印をつけ、今のカット位置と比べる。ずれている所があれば、感情、ストーリー、リズムの順にどちらが良いかを考えて、一か所だけ切り直す。最後に、変えた理由を、どんな気持ちを守ったかの言葉で一文にする。"
+ },
+ "books": [
+  {
+   "title": "映画の瞬き 映像編集という仕事",
+   "who": "ウォルター・マーチ",
+   "why": "六つの基準と瞬きの考え方が生まれた本。編集の判断を言葉にする手がかりになる"
+  },
+  {
+   "title": "The Technique of Film and Video Editing",
+   "who": "ケン・ダンシガー",
+   "why": "カットの考え方の歴史と理論を、名作の実例で体系的にたどれる教科書"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ウォルター・マーチ",
+   "d": "アメリカの映画編集者・音響デザイナー。『地獄の黙示録』などで知られ、編集の理論を語った著書も多い。"
+  },
+  {
+   "w": "百八十度のルール",
+   "d": "向かい合う二人を結ぶ線を越えずにカメラを置く決まり。越えると左右の向きが入れ替わり、見る人が混乱する。"
+  },
+  {
+   "w": "目線の流れ",
+   "d": "見ている人の目が、画面のどこを見ているかの動き。前の画で見ていた位置の近くに、次の画の見せたいものを置くと自然につながる。"
+  }
+ ]
+}

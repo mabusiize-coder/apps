@@ -1,0 +1,101 @@
+{
+ "no": 46,
+ "book": "video",
+ "n": 23,
+ "part": "第4部 編集の基本",
+ "date": "2026-12-17",
+ "title": "音楽と編集のリズム",
+ "kicker": "拍に乗り、ときどき外す",
+ "lead": "BGMをつけると、動画は急にそれらしくなる。けれど、同じ曲を使っても、編集の上手な人と、そうでない人では、仕上がりがまるで違う。上手な人の動画は、カットが音楽と呼吸を合わせている。画が変わる瞬間が、拍と重なり、盛り上がりが、曲のサビと重なる。そして、ここぞという所では、わざと音楽を外す。今日は、拍で切ること、あえて外すこと、そして音楽の構成を読むことを話す。",
+ "review": [
+  {
+   "q": "アクションつなぎで、動きを数コマ重ねるのはなぜだったか。",
+   "a": "画が変わった瞬間、見る人の目は新しい画の中で動きの場所を探すので、少し重ねたほうがなめらかに見えるから。"
+  },
+  {
+   "q": "屋外ロケで、顔をきれいに見せたい場面は、いつ撮るのだったか。",
+   "a": "朝か夕方の、太陽が低く光が柔らかい時間。真上から光が来る昼は、プレーや移動を撮る。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "拍の長さを、コマで知る",
+   "body": "音楽に合わせて切るには、まず、拍の長さを知る必要がある。\n曲の速さは、BPMという数字で表される。一分間に何拍あるか、という意味だ。百二十BPMの曲なら、一分に百二十拍。つまり、一拍は〇・五秒だ。九十BPMなら約〇・六七秒、百五十BPMなら〇・四秒になる。一拍の秒数は、六十をBPMで割れば出る。\nこれを、動画のコマに直しておくと便利だ。一秒三十コマの動画で、百二十BPMの曲なら、一拍はちょうど十五コマになる。一小節が四拍なら、六十コマ、つまり二秒だ。\n編集ソフトでは、曲を聞きながら、拍の頭に印をつけていく方法がよく使われる。Premiereなら、再生しながら印をつけるキーを拍に合わせて押していけば、タイムラインの上に拍の目盛りができる。この目盛りがあれば、カットを置く場所が目で見える。\n素人は、なんとなく耳で合わせようとして、少しずつずれていく。プロは、まず拍の目盛りを作ってから切り始める。この下ごしらえに数分かけるだけで、そのあとの作業がずっと速く、正確になる。",
+   "fig": {
+    "cap": "一拍の秒数は60÷BPM。120BPMなら0.5秒、30コマの動画で15コマ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">拍の長さを知る</text><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"170\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"120\" y1=\"110\" x2=\"120\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"180\" y1=\"110\" x2=\"180\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"240\" y1=\"110\" x2=\"240\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"300\" y1=\"110\" x2=\"300\" y2=\"170\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"360\" y1=\"110\" x2=\"360\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"420\" y1=\"110\" x2=\"420\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"480\" y1=\"110\" x2=\"480\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"540\" y1=\"110\" x2=\"540\" y2=\"170\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"60\" y1=\"140\" x2=\"540\" y2=\"140\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"90\" y=\"200\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">0.5秒</text><text x=\"300\" y=\"98\" font-size=\"17\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">1小節＝4拍＝2秒</text><rect x=\"90\" y=\"230\" width=\"420\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"264.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">120BPM ＝ 1拍0.5秒 ＝ 15コマ（30fps）</text></svg>"
+   }
+  },
+  {
+   "h": "拍で切る、でも全部では切らない",
+   "body": "拍の目盛りができたら、カットを拍の頭に置いていく。画が変わる瞬間と、拍が重なると、見る人は、理由は分からないまま、気持ちよさを感じる。\nただし、すべての拍で切る必要はない。一拍ごとに画を変えると、百二十BPMなら〇・五秒ごとに画が変わり、目が追いつかない。ふつうは、二拍ごと、四拍ごと、つまり一小節ごとくらいの間隔で切る。速さを出したい所だけ、拍ごとに細かく切る。緩急は、ここでもつけられる。\n強い拍を選ぶのもこつだ。四拍のうち、一拍目は特に強く感じられることが多い。大きな切り替えは、小節の頭の強い拍に置く。小さな切り替えは、弱い拍でもいい。\nもう一つ、編集者のあいだでよく言われることがある。拍とぴったり同じコマで切るより、一、二コマだけ手前で切ったほうが、合って感じられることがある、というものだ。人の目と耳の受け取り方には、わずかな差があるからだと言われる。ただ、これは決まりではない。最後は、通して見て、自分の体が気持ちいいと感じる位置を選ぶ。第20講で話した、自分の呼吸で測るやり方と同じだ。",
+   "fig": {
+    "cap": "切るのは二拍か四拍ごと。大きな切り替えは小節の頭の強い拍に",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">拍で切る</text><line x1=\"60\" y1=\"120\" x2=\"60\" y2=\"150\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"90\" y1=\"120\" x2=\"90\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"150\" y1=\"120\" x2=\"150\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"180\" y1=\"120\" x2=\"180\" y2=\"150\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"210\" y1=\"120\" x2=\"210\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"240\" y1=\"120\" x2=\"240\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"300\" y1=\"120\" x2=\"300\" y2=\"150\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"330\" y1=\"120\" x2=\"330\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"360\" y1=\"120\" x2=\"360\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"390\" y1=\"120\" x2=\"390\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"420\" y1=\"120\" x2=\"420\" y2=\"150\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"450\" y1=\"120\" x2=\"450\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"480\" y1=\"120\" x2=\"480\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"510\" y1=\"120\" x2=\"510\" y2=\"150\" stroke=\"#C9C2B6\" stroke-width=\"2\"/><line x1=\"540\" y1=\"120\" x2=\"540\" y2=\"150\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"60\" y=\"170\" width=\"120\" height=\"46\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"180\" y=\"170\" width=\"120\" height=\"46\" fill=\"#5B7FE6\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"300\" y=\"170\" width=\"120\" height=\"46\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"420\" y=\"170\" width=\"120\" height=\"46\" fill=\"#5B7FE6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"60\" y=\"106\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">強</text><text x=\"180\" y=\"106\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">強</text><text x=\"300\" y=\"106\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">強</text><text x=\"420\" y=\"106\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">強</text><text x=\"300\" y=\"250\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">小節の頭で切る</text><text x=\"300\" y=\"282\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">速さを出したい所だけ、拍ごとに</text></svg>"
+   }
+  },
+  {
+   "h": "音楽の構成を読む",
+   "body": "一つの拍だけでなく、曲全体の形を読むことも大切だ。\n多くの曲には、構成がある。静かな前奏。少しずつ高まる部分。いちばん盛り上がるサビ。そして、また静かになる部分。ポップスなら、八小節や十六小節のまとまりで、こうした部分が切り替わることが多い。\n編集では、この曲の形と、動画の形を重ねる。いちばん見せたい場面を、サビの頭に合わせる。場面が切り替わる所を、曲の部分の切り替わりに合わせる。たとえば、ゴルフのハイライトなら、前奏のあいだに場所と人を見せ、高まる部分で緊張のあるショットを重ね、サビの頭で、いちばんのナイスショットやバーディーを見せる。\n曲の長さと、場面の長さが合わないこともよくある。そのときは、曲のほうを編集する。同じ構成の部分を一つ抜いたり、くり返したりして、長さを合わせる。継ぎ目は、拍の頭どうしで切ってつなぎ、短いクロスフェードをかけると目立たない。\n曲の形を読むことは、第3講で話した、構成の型を読むことと同じだ。音楽にも、起承転結がある。",
+   "fig": {
+    "cap": "曲の形と動画の形を重ね、いちばん見せたい場面をサビの頭に",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音楽の構成を読む</text><polyline points=\"60,250 160,230 260,180 300,110 420,110 460,200 540,240\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><text x=\"110\" y=\"278\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">前奏</text><text x=\"220\" y=\"278\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">高まる</text><text x=\"360\" y=\"278\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">サビ</text><text x=\"500\" y=\"278\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">静か</text><line x1=\"300\" y1=\"90\" x2=\"300\" y2=\"260\" stroke=\"#E8452C\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><text x=\"300\" y=\"80\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">見せたい場面</text><text x=\"110\" y=\"214\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">場所・人</text><text x=\"220\" y=\"154\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">緊張のショット</text><text x=\"370\" y=\"136\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">バーディー</text></svg>"
+   }
+  },
+  {
+   "h": "あえて、外す",
+   "body": "拍に合わせることを覚えたら、次は、あえて外すことを覚えたい。\nずっと拍に合っている編集は、気持ちいいけれど、だんだん単調になる。見る人は、次に何が来るか、体で予想できてしまうからだ。そこで、ときどき予想を裏切る。\nいちばん強い外し方は、音楽を止めることだ。盛り上がっていた曲が、ぴたりと止まる。静けさの中で、ボールがカップの縁を回る音だけが聞こえる。あるいは、誰かのひとことだけが響く。音楽が止まった瞬間、見る人の注意は、いっきに画面に集まる。バラエティでいえば、オチの直前に音楽を切る、おなじみの手だ。\n拍からわざとずらして切る、というやり方もある。落ち着かない気持ち、焦り、不安を表したい場面では、カットを拍からずらすと、そのざわざわした感じが伝わる。\nもう一つ、話している場面では、音楽を下げる。声が主役のときに、音楽が同じ大きさで鳴っていると、言葉が聞き取りにくい。声が出たら音楽をすっと下げ、声が終わったら戻す。この上げ下げも、音楽との付き合い方の一つだ。",
+   "fig": {
+    "cap": "合わせ続けると単調になる。止める、ずらす、声の下で下げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">あえて外す三つの方法</text><rect x=\"40\" y=\"96\" width=\"160\" height=\"70\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"138.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">止める</text><rect x=\"220\" y=\"96\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"138.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ずらす</text><rect x=\"400\" y=\"96\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"138.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">下げる</text><text x=\"120\" y=\"196\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">静けさに注意が集まる</text><text x=\"300\" y=\"196\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">焦り・不安を出す</text><text x=\"480\" y=\"196\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">声が主役のとき</text><text x=\"120\" y=\"222\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">オチの直前</text><text x=\"300\" y=\"222\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">拍から外して切る</text><text x=\"480\" y=\"222\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">終わったら戻す</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ときどき予想を裏切ると、単調にならない</text></svg>"
+   }
+  },
+  {
+   "h": "曲を選ぶ、権利を守る",
+   "body": "最後に、曲の選び方と、権利の話をしておく。\n曲を選ぶときは、第1講で決めた、見終わった人に残したい気持ちの一語に戻る。楽しい、悔しい、しみじみ。その一語に合う曲を選ぶ。好きな曲や、流行っている曲を選ぶと、動画の気持ちと曲の気持ちがずれることがある。そのときは、曲のほうが強いので、動画が曲に引っ張られてしまう。\n速さも見る。BPMが速い曲は、カットも速くしたくなる。のんびりした散歩のような場面に、速い曲を合わせると、画と音が別々の方向へ走る。\nそして、権利。YouTubeで使う曲は、使っていいと許された曲でなければならない。好きな歌手の曲を勝手に使うと、動画に広告がつかなくなったり、音が消されたり、公開が止められたりすることがある。YouTubeのオーディオライブラリや、使用料を払って使える音楽のサービスから選ぶ。そのとき、使える範囲が、YouTubeでの公開や、広告のつく動画を含んでいるかを、必ず確かめる。\nディレクターとしては、使った曲の名前と出どころを、毎回、一覧に残しておくといい。あとで問い合わせが来たとき、すぐに答えられる。",
+   "fig": {
+    "cap": "気持ちの一語と速さで選び、使っていい曲を、記録を残して使う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">曲の選び方</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">気持ちの</text><text x=\"118\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">一語で選ぶ</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">好きな曲より、合う曲</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">速さを</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">合わせる</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">画と音を同じ方向へ</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">権利を確かめ</text><text x=\"482\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">記録する</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">出どころを一覧に</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "一拍の秒数は60÷BPM。拍の目盛りを先に作り、二拍か四拍ごと、小節の頭の強い拍で切る",
+  "曲の構成を読み、いちばん見せたい場面をサビの頭に重ねる。長さは曲のほうを拍の頭で編集する",
+  "ときどき音楽を止め、ずらし、声の下で下げて外す。曲は気持ちの一語で選び、権利を確かめて記録する"
+ ],
+ "practice": {
+  "title": "三十秒のハイライト",
+  "body": "過去のロケ素材から、ナイスショットやリアクションを八つほど選ぶ。使ってよい曲を一曲決め、BPMを調べて、拍の頭に印をつける。前奏・高まる・サビの三つの部分を聞き分け、いちばんの一打をサビの頭に置く。切るのは二拍か四拍ごと。最後に、どこか一か所だけ音楽を止め、静けさの中の音を聞かせて、止めない版と見比べる。"
+ },
+ "books": [
+  {
+   "title": "Grammar of the Edit",
+   "who": "ロイ・トンプソン、クリストファー・ボーエン",
+   "why": "音とカットの関係やリズムの作り方など、編集の基本の文法をまとめた入門書"
+  },
+  {
+   "title": "映画の瞬き 映像編集という仕事",
+   "who": "ウォルター・マーチ",
+   "why": "リズムを感情と物語の次に置く考え方から、音楽に合わせる意味を考え直せる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "BPM",
+   "d": "一分間の拍の数。曲の速さを表す。60をBPMで割ると、一拍の秒数になる。"
+  },
+  {
+   "w": "小節",
+   "d": "曲を、決まった数の拍ごとに区切った単位。四拍で一小節の曲が多い。"
+  },
+  {
+   "w": "サビ",
+   "d": "曲の中で、いちばん盛り上がる部分。動画では、いちばん見せたい場面を重ねることが多い。"
+  },
+  {
+   "w": "オーディオライブラリ",
+   "d": "YouTubeが用意している、動画に使ってよい音楽や効果音の集まり。曲ごとに使える条件が書かれている。"
+  }
+ ]
+}

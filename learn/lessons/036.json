@@ -1,0 +1,101 @@
+{
+ "no": 36,
+ "book": "video",
+ "n": 18,
+ "part": "第3部 撮影",
+ "date": "2026-12-17",
+ "title": "屋外ロケの実践",
+ "kicker": "太陽と風と、白い小さな球",
+ "lead": "撮影の部の最後は、屋外ロケの実践だ。ここまで、光、色、露出、音、カバレッジと、一つずつ話してきた。屋外では、それが全部いっぺんに押し寄せてくる。しかも、太陽は動き、風は吹き、出演者は歩き、ボールは一瞬で空に消える。ゴルフ場は、映像の現場としては、かなり難しい場所の一つだと思う。今日は、太陽の位置の読み方、風への備え、そしてボールを追う画の撮り方を、順に見ていく。",
+ "review": [
+  {
+   "q": "編集で困らないために揃える、三種類の画は。",
+   "a": "引き、寄り、インサート。インサートは手元や物の画で、言葉を詰めるときにはさめる。"
+  },
+  {
+   "q": "写る遠近感を決めるのは、レンズの焦点距離か、カメラとの距離か。",
+   "a": "カメラと被写体の距離。先に立つ位置を決め、レンズは大きさを合わせるために使う。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "太陽は、時間とともに動く照明",
+   "body": "屋外の照明は、太陽一つだ。しかも、その照明は、一日かけてゆっくり動き、明るさも色も変わる。\n朝と夕方は、太陽が低い。光は斜めから入り、長い影ができ、色は暖かい。顔に立体感が出て、芝の凹凸も浮かび上がる。日の出のあとと日の入りの前の時間は、とくに柔らかく美しく、マジックアワーやゴールデンアワーと呼ばれる。\n昼に近づくと、太陽は真上に来る。第14講で話したように、真上からの光は、目元を暗く落とす。帽子をかぶった出演者なら、つばの影で顔の上半分が沈む。いちばん撮りにくい時間だ。\nだから、ロケの計画は、太陽の動きから逆算する。顔をきれいに見せたいオープニングや、話をじっくり聞く場面は、朝か夕方に置く。昼のあいだは、プレーの画や、移動の画を多めにする。日の出と日の入りの時刻は、天気予報のアプリですぐ分かる。太陽の方角を地図の上で見られるアプリもある。前の日に、ホールの向きと太陽の方角を重ねておくと、当日の迷いが減る。",
+   "fig": {
+    "cap": "朝夕は低く柔らかい光、昼は真上から硬い光。顔の場面は朝夕に",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">太陽の位置で、撮るものを決める</text><polyline points=\"60,260 160,140 300,96 440,140 540,260\" fill=\"none\" stroke=\"#C9C2B6\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"226\" r=\"18\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"96\" r=\"18\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"510\" cy=\"226\" r=\"18\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"40\" y1=\"270\" x2=\"560\" y2=\"270\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"90\" y=\"298\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">朝：柔らかい</text><text x=\"300\" y=\"150\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">昼：真上・硬い</text><text x=\"510\" y=\"298\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">夕：柔らかい</text><text x=\"300\" y=\"206\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">顔の場面は朝夕、プレーは昼</text></svg>"
+   }
+  },
+  {
+   "h": "太陽を、うしろに回す",
+   "body": "では、当日の現場では、どこにカメラを置くのか。\n基本は、出演者が太陽を背にするように立ってもらうことだ。第14講で話した逆光の使い方だ。顔は日陰になるが、光が均一で柔らかくなり、髪や肩の輪郭が明るく光る。顔の暗さは、露出を顔に合わせるか、レフ板で光を返して補う。第15講の、ゼブラで顔を測る方法がここで生きる。\n逆に、太陽を正面から浴びると、出演者はまぶしくて目を細める。表情が硬くなり、顔に強い影も出る。インタビューでいちばん避けたい形だ。\n場所を動かせない場面もある。ティーグラウンドの向きは決まっているからだ。そのときは、カメラの位置で工夫する。打つ人の正面から撮るか、後ろから撮るか、横から撮るか。太陽の向きを見て、顔が明るく、背景が白く飛ばない位置を選ぶ。空が白く飛びそうなら、空を画面に入れない角度に変える。低い位置から見上げず、少し高い位置から芝を背景にするだけで、ずいぶん楽になる。",
+   "fig": {
+    "cap": "出演者に太陽を背負ってもらい、顔はレフ板で返す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">太陽は、出演者のうしろへ</text><circle cx=\"110\" cy=\"110\" r=\"26\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"110\" y=\"166\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">太陽</text><line x1=\"150\" y1=\"120\" x2=\"244.429\" y2=\"157.772\" stroke=\"#F4C744\" stroke-width=\"4\"/><polygon points=\"250,160 240.024,160.694 243.255,152.617\" fill=\"#F4C744\"/><circle cx=\"290\" cy=\"176\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"290\" y=\"234\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">出演者</text><rect x=\"440\" y=\"150\" width=\"70\" height=\"50\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"475\" y=\"234\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">カメラ</text><line x1=\"430\" y1=\"176\" x2=\"336\" y2=\"176\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"330,176 339.004,171.65 339.004,180.35\" fill=\"#141414\"/><rect x=\"330\" y=\"250\" width=\"90\" height=\"16\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"375\" y=\"292\" font-size=\"16\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">レフ板で顔へ</text><line x1=\"360\" y1=\"248\" x2=\"314.594\" y2=\"209.859\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"310,206 319.692,208.461 314.097,215.122\" fill=\"#555\"/></svg>"
+   }
+  },
+  {
+   "h": "風に、先回りする",
+   "body": "屋外のもう一つの相手は、風だ。\n音への備えは、第16講で話した。ピンマイクにもガンマイクにも、毛のついた風よけのカバーをつける。それに加えて、風は画にも影響する。\nまず、カメラが揺れる。三脚に重りを下げる、背の高さを低めにする、望遠で撮るときはとくにしっかり固定する。強い風の中では、手持ちの望遠は、ほとんど使い物にならない。\n次に、出演者の髪や服が乱れる。これは止められないが、カットごとに見え方が大きく変わると、つないだときに気になる。寄りの画を撮る前に、ひとこと声をかけて整えてもらう。\nそして、風はプレーそのものを変える。ボールが流され、予定どおりの所に落ちない。これは、ゴルフの動画では、むしろ面白さの種になる。風が強い日は、それ自体を話題にして、旗のなびく画や、芝を投げて風を読む手元のインサートを撮っておくといい。天気の条件を、敵ではなく、物語の材料に変える。ディレクターの腕の見せ所だと思う。",
+   "fig": {
+    "cap": "風は音と画とプレーを変える。強い日は物語の材料にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">風への三つの備え</text><rect x=\"40\" y=\"90\" width=\"160\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"129.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">音</text><rect x=\"220\" y=\"90\" width=\"160\" height=\"64\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"129.2\" font-size=\"20\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">画</text><rect x=\"400\" y=\"90\" width=\"160\" height=\"64\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"129.2\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">プレー</text><text x=\"120\" y=\"186\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">風よけのカバー</text><text x=\"300\" y=\"186\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">三脚を低く・重り</text><text x=\"480\" y=\"186\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">話題にする</text><text x=\"120\" y=\"212\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\"></text><text x=\"300\" y=\"212\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">髪と服を整える</text><text x=\"480\" y=\"212\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">旗・芝を投げる手元</text><text x=\"300\" y=\"312\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">天気を、敵ではなく材料に</text></svg>"
+   }
+  },
+  {
+   "h": "ボールを追う画",
+   "body": "ゴルフの動画で、いちばん難しいのがボールを追う画だ。白く小さな球が、時速二百キロ前後の速さで飛び出し、空に溶ける。\n基本の置き方は、打つ人の真後ろ、飛ぶ方向の線の上に、望遠のカメラを据えることだ。後ろから見ると、ボールは画面の中であまり横に動かず、まっすぐ遠ざかっていく。だから、画面から外れにくい。最初は少し広めに構えておき、ボールが飛び出したら、ゆっくりパンして追う。追いながらズームはしない。ズームと首振りを一度にすると、たいてい見失う。\nもう一つ大切なのは、ボールそのものより、ボールが飛んでいく先を見せることだ。グリーン側に二台目のカメラがあれば、ボールが落ちて転がる画が撮れる。一台しかないなら、打つ人の顔のリアクションを確実に押さえる。見ている人は、ボールの行方を、出演者の表情から知ることができる。\nそして、安全。打つ人の前には絶対に立たない。打つ瞬間は音を立てない。ほかの組の邪魔をしない。撮影はゴルフ場の許可のうえで成り立っていることを、チーム全員で共有しておく。",
+   "fig": {
+    "cap": "真後ろの望遠で追い、グリーン側か表情で行方を見せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ボールを追うカメラの位置</text><line x1=\"300\" y1=\"300\" x2=\"300\" y2=\"80\" stroke=\"#C9C2B6\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><circle cx=\"300\" cy=\"256\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"345\" y=\"262\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">打つ人</text><rect x=\"282\" y=\"278\" width=\"36\" height=\"26\" fill=\"#1F4FD8\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"220\" y=\"296\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"end\">望遠で真後ろ</text><circle cx=\"300\" cy=\"92\" r=\"30\" fill=\"#7FA86A\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"345\" y=\"98\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">グリーン</text><rect x=\"380\" y=\"110\" width=\"36\" height=\"26\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"430\" y=\"130\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"start\">2台目</text><text x=\"150\" y=\"170\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">追いながら</text><text x=\"150\" y=\"192\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">ズームしない</text><rect x=\"430\" y=\"200\" width=\"140\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"500\" y=\"233.4\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">前に立たない</text></svg>"
+   }
+  },
+  {
+   "h": "一日の段取りを、光で組む",
+   "body": "最後に、ここまでの話を、ロケ一日の段取りにまとめておく。\n前の日。天気、風の強さ、日の出と日の入りの時刻を調べる。コースの図に、ホールの向きと太陽の方角を書き込む。第6講の香盤表に、光のいい時間を色で塗っておく。\n朝いちばん。撮り始める前に、色温度を固定し、白を撮り、顔の明るさを合わせる。マイクの音をヘッドホンで聞く。そして、オープニングの話を、柔らかい光のうちに撮る。\n昼。プレーの画を中心に、ショットリストの上の段から撮っていく。太陽が真上の時間は、日陰でのトークや、移動の画、インサートを撮りためるのにも向いている。\n夕方。もう一度、光がよくなる。締めの話や、振り返りのトークは、ここに置く。日の入り前の長い影と暖かい色は、終わりの気分にもよく合う。\n第8講で話したように、現場では途中の関所で、予定と今のずれを見る。屋外ロケでは、その関所に、光と風の確認も加えておくといいと思う。",
+   "fig": {
+    "cap": "朝はトーク、昼はプレーとインサート、夕方は締め。光で一日を組む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ロケ一日の段取り</text><rect x=\"50\" y=\"110\" width=\"500\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"50\" y=\"110\" width=\"130\" height=\"60\" fill=\"#F4C744\"/><rect x=\"180\" y=\"110\" width=\"240\" height=\"60\" fill=\"#C9C2B6\"/><rect x=\"420\" y=\"110\" width=\"130\" height=\"60\" fill=\"#F4C744\"/><rect x=\"50\" y=\"110\" width=\"500\" height=\"60\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"115\" y=\"146\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">朝</text><text x=\"300\" y=\"146\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">昼</text><text x=\"485\" y=\"146\" font-size=\"18\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">夕方</text><text x=\"115\" y=\"204\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">オープニング</text><text x=\"300\" y=\"204\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">プレー・移動・インサート</text><text x=\"485\" y=\"204\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">締めのトーク</text><text x=\"115\" y=\"230\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">柔らかい光</text><text x=\"300\" y=\"230\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">硬い光</text><text x=\"485\" y=\"230\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">長い影</text><text x=\"300\" y=\"288\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">関所ごとに、光と風も確かめる</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "太陽は動く照明。顔を見せる場面は朝夕の柔らかい光に置き、真上の昼はプレーと移動を撮る",
+  "出演者に太陽を背負ってもらい、顔はレフ板と露出で補う。風は音・画・プレーを変えるので先回りする",
+  "ボールは真後ろの望遠で追い、ズームしない。行方はグリーン側の画か表情で見せ、安全を最優先に"
+ ],
+ "practice": {
+  "title": "次のロケの光の地図",
+  "body": "次に撮る予定のゴルフ場の図か航空写真を用意する。撮影日の日の出と日の入りの時刻を調べ、各ホールのティーの向きと、朝・昼・夕方の太陽の方角を書き込む。そのうえで、オープニングと締めのトークをどのホールのどの時間に撮るかを決め、ボールを追うカメラを置く位置を三ホール分、印をつける。"
+ },
+ "books": [
+  {
+   "title": "The Filmmaker's Handbook",
+   "who": "スティーブン・アッシャー、エドワード・ピンカス",
+   "why": "屋外での光の扱いや撮影の段取りまで、現場の技術を網羅した定番の手引き"
+  },
+  {
+   "title": "Painting with Light",
+   "who": "ジョン・オルトン",
+   "why": "太陽や自然光を読んで画を作る考え方を、名撮影監督の言葉で学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "ゴールデンアワー",
+   "d": "日の出のあとと日の入りの前の、太陽が低い時間帯。光が柔らかく暖かい色になり、人も景色も美しく写る。"
+  },
+  {
+   "w": "レフ板",
+   "d": "光を反射させて、影になった部分を明るくする板。白や銀の面で太陽の光を顔に返す。"
+  },
+  {
+   "w": "パン",
+   "d": "カメラの位置を変えずに、首を振るように横へ向きを変える動き。動くものを追うときに使う。"
+  },
+  {
+   "w": "香盤表",
+   "d": "撮影の一日の予定を、場面・時間・人・物ごとに並べた表。いつどこで何を撮るかを全員で共有する。"
+  }
+ ]
+}

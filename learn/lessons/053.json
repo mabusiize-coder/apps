@@ -1,0 +1,97 @@
+{
+ "no": 53,
+ "book": "design",
+ "n": 27,
+ "part": "第7部 プロとして",
+ "date": "2026-12-17",
+ "title": "ブランドとトーン＆マナー",
+ "kicker": "どこで会っても、同じ人に見える",
+ "lead": "今日から最後の第7部、プロとして、に入る。最初は、ブランドの話だ。ブランドというと、高級な有名ブランドを思い浮かべるかもしれない。でも、ここで言うブランドは、もっと身近なものだ。一つのチャンネル、一つの店、一人の作り手が、見る人の頭の中に残す、まとまった印象のこと。その印象を揃えるための考え方が、トーン＆マナーだ。今日は、トンマナの決め方、ロゴの考え方、そしてそれを人に渡すためのガイドラインを話す。",
+ "review": [
+  {
+   "q": "ランディングページの四つの部分は何だったか。",
+   "a": "ファーストビュー、共感、根拠、行動。見る人の頭に浮かぶ問いの順に答えていく。"
+  },
+  {
+   "q": "押せるものを押せそうに見せる手がかりは、何と呼ぶのだったか。スマホで押せる部分の大きさの目安は。",
+   "a": "シグニファイア。アップルの指針では44ポイント四方以上。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "トンマナは、人柄のようなもの",
+   "body": "トーン＆マナー、略してトンマナは、日本の広告やデザインの現場でよく使われる言葉だ。その作品やブランドの、雰囲気と作法の一貫性を指す。\n人にたとえると分かりやすい。仲のいい友だちは、会うたびに服が違っても、話し方や笑い方、ものの選び方で、その人だと分かる。ある日は大声で冗談を言い、次の日は急に丁寧な敬語で話しだしたら、何かあったのかと心配になる。ブランドも同じで、サムネイルでは元気いっぱいなのに、動画の中は静かで上品、Webのページは事務的、というように、場所ごとに人柄が変わると、見る人は、どれが本当の顔なのか分からなくなる。\nトンマナを揃えるとは、色や書体を揃えることだけではない。言葉づかい、写真の雰囲気、余白の量、動きの速さ、効果音の選び方。見る人が触れるすべての所で、同じ人柄が感じられるようにすることだ。\n第17講で、ブランドの色は使い続けて育てる、と話した。トンマナは、その考えを、色だけでなく、すべての表現に広げたものだと言える。",
+   "fig": {
+    "cap": "サムネ・動画・Web・言葉。どこで会っても同じ人柄に",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">トーン＆マナー</text><circle cx=\"300\" cy=\"180\" r=\"56\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"186\" font-size=\"20\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">人柄</text><rect x=\"60\" y=\"80\" width=\"130\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"125\" y=\"109.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">サムネイル</text><rect x=\"410\" y=\"80\" width=\"130\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"475\" y=\"109.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">動画の中</text><rect x=\"60\" y=\"250\" width=\"130\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"125\" y=\"279.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">Webのページ</text><rect x=\"410\" y=\"250\" width=\"130\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"475\" y=\"279.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">言葉づかい</text><line x1=\"190\" y1=\"104\" x2=\"250\" y2=\"150\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"410\" y1=\"104\" x2=\"350\" y2=\"150\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"190\" y1=\"274\" x2=\"250\" y2=\"214\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"410\" y1=\"274\" x2=\"350\" y2=\"214\" stroke=\"#141414\" stroke-width=\"2\"/></svg>"
+   }
+  },
+  {
+   "h": "形容詞で、人柄を決める",
+   "body": "では、トンマナはどうやって決めるのか。いちばん手軽で、よく効くのは、形容詞で決める方法だ。\nまず、そのブランドの人柄を表す形容詞を三つ選ぶ。たとえば、ゴルフのバラエティのチャンネルなら、明るい、気さく、本気。三つにしぼるのがこつだ。十個並べると、どれも大事に見えて、何も決まらない。\n次に、それぞれに、そうではないもの、を一つずつ添える。明るい、でも、騒がしくはない。気さく、でも、なれなれしくはない。本気、でも、堅苦しくはない。この、ではないもの、が、実はとても大事だ。明るい、だけだと、人によっては、蛍光色だらけの派手なサムネイルを思い浮かべる。騒がしくはない、と添えることで、明るさの幅が決まる。\nこの六つの言葉ができたら、迷ったときの物差しになる。この色は、明るいけれど、騒がしくないか。このテロップの言葉は、気さくだけど、なれなれしくないか。この効果音は、本気の空気を壊していないか。\n第1講で、作る前に一行を書く、と話した。トンマナの六つの言葉は、ブランド全体のための一行だ。",
+   "fig": {
+    "cap": "人柄を三つの形容詞と、それぞれの「ではないもの」で決める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">六つの言葉で人柄を決める</text><text x=\"170\" y=\"86\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">である</text><text x=\"430\" y=\"86\" font-size=\"18\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">ではない</text><rect x=\"90\" y=\"104\" width=\"160\" height=\"46\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"133.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">明るい</text><rect x=\"350\" y=\"104\" width=\"160\" height=\"46\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"133.48\" font-size=\"18\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">騒がしい</text><text x=\"300\" y=\"134\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">≠</text><rect x=\"90\" y=\"164\" width=\"160\" height=\"46\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"193.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">気さく</text><rect x=\"350\" y=\"164\" width=\"160\" height=\"46\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"193.48\" font-size=\"18\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">なれなれしい</text><text x=\"300\" y=\"194\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">≠</text><rect x=\"90\" y=\"224\" width=\"160\" height=\"46\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"170\" y=\"253.48\" font-size=\"18\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">本気</text><rect x=\"350\" y=\"224\" width=\"160\" height=\"46\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"430\" y=\"253.48\" font-size=\"18\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">堅苦しい</text><text x=\"300\" y=\"254\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">≠</text></svg>"
+   }
+  },
+  {
+   "h": "ロゴは、小さくても分かるもの",
+   "body": "ブランドの顔になるのが、ロゴだ。ロゴについて、プロが大事にしている考えがいくつかある。\n一つ目は、ロゴは、それだけで全部を語ろうとしなくていい、ということだ。アメリカのデザイナー、ポール・ランドは、ロゴの意味は、それが表すものの質から生まれる、という趣旨のことを語っている。ロゴは、最初はただの形だ。その形を目にするたびに、良い動画、良い体験が重なっていくことで、だんだん意味が満ちていく。だから、ロゴの中に、ゴルフも、笑いも、仲間も、全部描き込もうとしなくていい。\n二つ目は、小さくても分かることだ。ロゴは、スマホのアイコンの大きさで、YouTubeのチャンネルの丸い枠の中で、テロップの隅で使われる。細かい線や小さな文字は、小さくすると潰れて消える。いちばん小さく使われる大きさで、形が分かるかを確かめる。\n三つ目は、一色でも成り立つことだ。白一色、黒一色で抜いても、そのロゴだと分かるか。動画の上に白で重ねる、はんこのように一色で使う、といった場面は、思った以上に多い。色に頼らず、形だけで立つロゴは、どこに置いても強い。",
+   "fig": {
+    "cap": "いちばん小さく使う大きさで分かるか、一色でも成り立つか",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ロゴの考え方</text><circle cx=\"120\" cy=\"170\" r=\"60\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"120\" y=\"182\" font-size=\"34\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">N</text><circle cx=\"250\" cy=\"170\" r=\"30\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"250\" y=\"177\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">N</text><circle cx=\"330\" cy=\"170\" r=\"15\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"430\" cy=\"170\" r=\"40\" fill=\"#141414\"/><text x=\"430\" y=\"182\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">N</text><circle cx=\"520\" cy=\"170\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"520\" y=\"182\" font-size=\"24\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">N</text><text x=\"225\" y=\"250\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">小さくても分かるか</text><text x=\"475\" y=\"250\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">一色でも立つか</text><text x=\"300\" y=\"296\" font-size=\"16\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">意味は、使い続けるうちに満ちていく</text></svg>"
+   }
+  },
+  {
+   "h": "ガイドラインで、人に渡す",
+   "body": "トンマナもロゴも、自分の頭の中にあるだけでは、人に伝わらない。チームが大きくなり、外注の編集者やデザイナーが増えるほど、決めたことは少しずつずれていく。そこで、ガイドラインを作る。ブランドの決めごとをまとめた冊子のようなものだ。\nガイドラインに入れるものは、だいたい決まっている。一つ目、ブランドの人柄。六つの言葉だ。二つ目、ロゴの使い方。いくつかの形、まわりに空けておく余白、いちばん小さく使える大きさ、やってはいけない使い方。三つ目、色。役割ごとの色と、その番号。四つ目、書体と文字の大きさの段。五つ目、写真や映像の雰囲気。六つ目、言葉づかい。\n大事なのは、良い例と悪い例を、必ず並べて見せることだ。ロゴを斜めに傾けない、影をつけない、色を変えない。言葉で書くより、悪い例を一つ見せたほうが、ずっと早く伝わる。第2講以来、何度も、悪い例と良い例を並べてきたのと同じだ。\nそして、ガイドラインは、一度作って終わりではない。第4講で話したように、使いながら直して育てる。迷った場面が出てきたら、その答えを一行足していく。",
+   "fig": {
+    "cap": "人柄・ロゴ・色・書体・写真・言葉を、良い例と悪い例で渡す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">ガイドラインの中身</text><rect x=\"60\" y=\"70\" width=\"280\" height=\"240\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"80\" y=\"104\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">1  人柄の六つの言葉</text><text x=\"80\" y=\"138\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">2  ロゴの使い方</text><text x=\"80\" y=\"172\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">3  色と番号</text><text x=\"80\" y=\"206\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">4  書体と大きさの段</text><text x=\"80\" y=\"240\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">5  写真・映像の雰囲気</text><text x=\"80\" y=\"274\" font-size=\"16\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"start\">6  言葉づかい</text><rect x=\"380\" y=\"90\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"460\" y=\"131.48\" font-size=\"18\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">良い例</text><rect x=\"380\" y=\"190\" width=\"160\" height=\"70\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"460\" y=\"231.48\" font-size=\"18\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">悪い例</text><text x=\"460\" y=\"290\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">必ず並べる</text></svg>"
+   }
+  },
+  {
+   "h": "小さなチャンネルこそ、揃える",
+   "body": "最後に、こう思う人もいるかもしれない。ガイドラインなんて、大きな会社のものだ。小さなチャンネルには要らない。\n私は、逆だと思う。小さなチャンネルこそ、揃えることで得をする。大きな会社は、お金をかけて何度も広告を打てる。見る人の目に、何百回も同じロゴを見せることができる。小さなチャンネルには、それができない。見る人に出会える回数が少ないからこそ、一回一回の出会いで、同じ人柄を感じてもらう必要がある。揃っていれば、二回目に出会ったとき、あ、あのチャンネルだ、と気づいてもらえる。三回目には、名前を覚えてもらえる。\nそれに、揃えることは、作る側も楽にする。決めごとがあれば、毎回ゼロから悩まずに済む。第25講で、Figmaに決めごとを埋め込む話をした。ガイドラインとFigmaの型があれば、外注の人にも、すぐに同じトンマナで作ってもらえる。\nガイドラインといっても、最初は、一枚の紙でいい。六つの言葉、ロゴ、三つの色、二つの書体。それだけで、チャンネルの顔は、ずいぶんはっきりしてくると思う。",
+   "fig": {
+    "cap": "出会える回数が少ないほど、一回ごとに同じ人柄を感じてもらう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">小さなチャンネルこそ揃える</text><rect x=\"70\" y=\"110\" width=\"120\" height=\"80\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"130\" y=\"98\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">1回目</text><rect x=\"240\" y=\"110\" width=\"120\" height=\"80\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"300\" y=\"98\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">2回目</text><rect x=\"410\" y=\"110\" width=\"120\" height=\"80\" fill=\"#F4C744\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"470\" y=\"98\" font-size=\"15\" font-weight=\"500\" fill=\"#141414\" text-anchor=\"middle\">3回目</text><text x=\"130\" y=\"158\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">見かける</text><text x=\"300\" y=\"158\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">あ、あの</text><text x=\"470\" y=\"158\" font-size=\"15\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">名前を覚える</text><line x1=\"196\" y1=\"150\" x2=\"228\" y2=\"150\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"234,150 224.996,154.35 224.996,145.65\" fill=\"#141414\"/><line x1=\"366\" y1=\"150\" x2=\"398\" y2=\"150\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"404,150 394.996,154.35 394.996,145.65\" fill=\"#141414\"/><rect x=\"150\" y=\"230\" width=\"300\" height=\"56\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"264.12\" font-size=\"17\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">最初は一枚の紙でいい</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "トンマナは、見る人が触れるすべての所で同じ人柄を感じてもらうための、雰囲気と作法の一貫性",
+  "人柄は三つの形容詞と、それぞれの「ではないもの」で決める。ロゴは小さくても一色でも分かる形に",
+  "ガイドラインに人柄・ロゴ・色・書体・写真・言葉を、良い例と悪い例で。最初は一枚の紙でいい"
+ ],
+ "practice": {
+  "title": "一枚のガイドライン",
+  "body": "自分が関わるチャンネルの人柄を表す形容詞を三つ選び、それぞれに「ではないもの」を一つずつ添える。次に、ロゴをスマホのアイコンの大きさと、白一色で表示して、形が分かるかを確かめる。最後に、六つの言葉、ロゴ、色三つ、書体二つを一枚にまとめ、良い例のサムネイルを一枚、悪い例を一枚添えて、外注の人に渡せる形で保存する。"
+ },
+ "books": [
+  {
+   "title": "Designing Brand Identity",
+   "who": "アリーナ・ウィーラー",
+   "why": "人柄の決め方からロゴ、ガイドラインまで、ブランドを作る手順を網羅した定番"
+  },
+  {
+   "title": "Branding: In Five and a Half Steps",
+   "who": "マイケル・ジョンソン",
+   "why": "ブランドの言葉と見た目をどう揃えるかを、多くの実例とともに順を追って学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "トーン＆マナー",
+   "d": "作品やブランドの雰囲気と作法の一貫性。色や書体だけでなく、言葉づかいや写真、動きまで含む。トンマナとも。"
+  },
+  {
+   "w": "ロゴ",
+   "d": "ブランドを表す記号や文字の形。小さくしても、一色にしても分かることが大切。"
+  },
+  {
+   "w": "ガイドライン",
+   "d": "ブランドの決めごとをまとめたもの。ロゴの使い方、色、書体、言葉づかいなどを、良い例と悪い例で示す。"
+  }
+ ]
+}

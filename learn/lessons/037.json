@@ -1,0 +1,97 @@
+{
+ "no": 37,
+ "book": "design",
+ "n": 19,
+ "part": "第5部 写真と図",
+ "date": "2026-12-17",
+ "title": "写真の選び方とトリミング",
+ "kicker": "写真は、撮るより選ぶほうが難しい",
+ "lead": "今日から第5部、写真と図の話に入る。サムネイルでも、Webのページでも、最初に目に入るのは、たいてい写真だ。写真は、文字よりずっと速く、ずっと多くを伝える。そのぶん、選び方と切り方を間違えると、伝えたいこととは別のことを伝えてしまう。プロのデザイナーは、写真を撮る人である前に、写真を選ぶ人であり、切る人だと思う。今日は、一枚の主役を決めること、トリミングで意味が変わること、そして何枚かの写真の色と明るさを揃えることを話す。",
+ "review": [
+  {
+   "q": "ふつうの文字のコントラスト比の目安は。大きな文字はどうだったか。",
+   "a": "ふつうの文字は4.5対1以上、大きな文字は3対1以上。"
+  },
+  {
+   "q": "和文と欧文が混ざるとき、数字はどう扱うのだったか。",
+   "a": "数字は半角にして欧文の書体で組む。和文は箱、欧文は線で揃うことを意識する。"
+  }
+ ],
+ "sections": [
+  {
+   "h": "一枚に、主役は一つ",
+   "body": "写真を選ぶとき、最初に問うことは一つだ。この写真の主役は何か。\n良い写真は、主役がすぐに分かる。人の顔なのか、ボールなのか、景色なのか。見た瞬間に、目がどこに止まればいいかが決まっている。悪い写真は、主役が二つも三つもある。あるいは、何も主役がない。第1講で、1位はひとつだけ、と話した。写真の中でも同じことが言える。\n候補が何枚もあるときは、次の順で選ぶといい。まず、表情や瞬間。喜び、悔しさ、驚き。気持ちが顔に出ている一枚は、少しピントが甘くても強い。次に、主役がはっきりしているか。背景がうるさくないか。最後に、画質。ぶれやピントは、最後に確かめる。\n素人は、きれいに写っている一枚を選ぶ。プロは、伝えたいことが写っている一枚を選ぶ。技術的に完璧でも、表情が平らな写真より、少しぶれていても目が笑っている写真のほうが、人の心を動かす。動画のサムネイル用に静止画を切り出すときも、この順番は変わらない。",
+   "fig": {
+    "cap": "選ぶ順番は、表情や瞬間、主役の明快さ、画質の順",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">写真を選ぶ順番</text><rect x=\"40\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"118\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">表情・瞬間</text><line x1=\"199\" y1=\"162\" x2=\"213\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"219,162 209.996,166.35 209.996,157.65\" fill=\"#141414\"/><text x=\"118\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">気持ちが顔に出ているか</text><rect x=\"222\" y=\"120\" width=\"156\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"156.645\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">主役が</text><text x=\"300\" y=\"179.595\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">はっきり</text><line x1=\"381\" y1=\"162\" x2=\"395\" y2=\"162\" stroke=\"#141414\" stroke-width=\"3\"/><polygon points=\"401,162 391.996,166.35 391.996,157.65\" fill=\"#141414\"/><text x=\"300\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">背景がうるさくないか</text><rect x=\"404\" y=\"120\" width=\"156\" height=\"84\" fill=\"#E8452C\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"482\" y=\"168.12\" font-size=\"17\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">画質</text><text x=\"482\" y=\"234\" font-size=\"14\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">ぶれ・ピントは最後</text></svg>"
+   }
+  },
+  {
+   "h": "トリミングで、意味が変わる",
+   "body": "写真のどこを切り取るか。これをトリミングという。同じ一枚でも、切り方で意味がまるで変わる。\nたとえば、ゴルフ場で、出演者がガッツポーズをしている写真があるとする。広く残せば、晴れた空と緑のコースと、小さな人。気持ちのいい一日、という意味になる。顔のまわりまで寄せて切れば、喜びの爆発、という意味になる。拳とカップだけに寄せれば、決めた瞬間の手応え、という意味になる。\nつまり、トリミングは、写真に見出しをつけることに近い。何を残し、何を捨てるかで、写真が何を語るかを決めている。\n寄せて切るほど、気持ちに近づく。引いて残すほど、状況が伝わる。サムネイルのように小さく見られる場所では、たいてい寄せたほうが強い。映像の本の第12講で、遠近感を決めるのは距離だという話があったが、トリミングは、撮ったあとでもう一度、見る人との距離を決め直す作業だと言える。\n迷ったら、いまより一段寄せてみる。たいていの写真は、余計なものが写りすぎている。",
+   "fig": {
+    "cap": "引けば状況、寄れば気持ち。切り方が写真の見出しになる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">同じ一枚、三つの切り方</text><rect x=\"50\" y=\"80\" width=\"500\" height=\"190\" fill=\"#A9C6E8\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"50\" y=\"190\" width=\"500\" height=\"80\" fill=\"#7FA86A\"/><rect x=\"50\" y=\"80\" width=\"500\" height=\"190\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"150\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"300\" y1=\"170\" x2=\"300\" y2=\"236\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"300\" y1=\"186\" x2=\"268\" y2=\"140\" stroke=\"#141414\" stroke-width=\"4\"/><line x1=\"300\" y1=\"186\" x2=\"332\" y2=\"140\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"70\" y=\"92\" width=\"460\" height=\"170\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"240\" y=\"112\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"4\"/><rect x=\"256\" y=\"124\" width=\"88\" height=\"58\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"4\"/><text x=\"110\" y=\"300\" font-size=\"15\" font-weight=\"500\" fill=\"#555\" text-anchor=\"middle\">広い＝気持ちいい一日</text><text x=\"300\" y=\"300\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">中＝喜び</text><text x=\"470\" y=\"300\" font-size=\"15\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">狭い＝手応え</text></svg>"
+   }
+  },
+  {
+   "h": "切ってはいけない所",
+   "body": "トリミングには、やってはいけない切り方がいくつかある。\n一つ目は、関節で切ることだ。首、手首、ひじ、ひざ、足首。体の曲がり目でちょうど切れていると、見る人は、なぜか落ち着かない。手足がちょん切られたように感じるからだ。切るなら、関節と関節のあいだ、たとえば太ももの途中や、二の腕の途中で切る。\n二つ目は、頭の上を空けすぎることだ。顔に寄せた写真で、頭の上に広い空間があると、人が画面の下に沈んで見える。映像の本の第11講で話したように、目は上の三分の一の線に置く。寄せるほど、頭の上は少なくていい。おでこが少し切れるくらいでも、顔に寄せた写真なら、かえって迫力が出る。\n三つ目は、向いている方向を詰めることだ。人が右を見ているなら、右側に空間を残す。視線の先がすぐ画面の端だと、窮屈で、行き止まりの感じがする。\nこの三つは、映像の本の構図の講で話したこととまったく同じだ。写真と映像は、切り取り方の文法を共有している。",
+   "fig": {
+    "cap": "関節で切らない。頭の上を空けすぎない。視線の先に空間を",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">避けたい三つの切り方</text><rect x=\"40\" y=\"80\" width=\"160\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"140\" r=\"30\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"90\" y=\"174\" width=\"60\" height=\"96\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"40\" y1=\"216\" x2=\"200\" y2=\"216\" stroke=\"#E8452C\" stroke-width=\"4\"/><text x=\"120\" y=\"296\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">関節で切る</text><rect x=\"220\" y=\"80\" width=\"160\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"210\" r=\"30\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"270\" y=\"244\" width=\"60\" height=\"26\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"300\" y=\"296\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">頭上が空きすぎ</text><rect x=\"400\" y=\"80\" width=\"160\" height=\"190\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"160\" r=\"30\" fill=\"#C9C2B6\" stroke=\"#141414\" stroke-width=\"3\"/><line x1=\"420\" y1=\"160\" x2=\"410\" y2=\"160\" stroke=\"#E8452C\" stroke-width=\"3\"/><polygon points=\"404,160 413.004,155.65 413.004,164.35\" fill=\"#E8452C\"/><text x=\"510\" y=\"230\" font-size=\"15\" font-weight=\"400\" fill=\"#555\" text-anchor=\"middle\">空き</text><text x=\"480\" y=\"296\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">視線の先が詰まる</text></svg>"
+   }
+  },
+  {
+   "h": "比率と、置き場所",
+   "body": "トリミングは、置き場所の形とも関係している。\nYouTubeのサムネイルは、横と縦が十六対九の横長。ショート動画やスマホの縦長の画面は、その逆の九対十六。インスタグラムでは、正方形や、横と縦が四対五の縦長の写真がよく使われる。同じ写真を、いろいろな場所で使い回すことは多い。\nそこで、撮る時点、選ぶ時点で、いちばん厳しい比率に合わせられるかを考えておく。横長の写真から縦長を切り出すと、使えるのは真ん中のごく一部だけになる。主役が画面の端にいると、縦長にしたとき切れてしまう。\nもう一つ大事なのは、文字を置く場所を残しておくことだ。サムネイルでは、写真の上に見出しの文字が載る。顔の上に文字をかぶせるわけにはいかない。だから、写真を選ぶ段階で、文字を置ける静かな空間、たとえば空や芝の広い所があるかを見る。第14講で話した、写真に重ねる文字は静かな所に置く、という原則の、一歩手前の準備だ。\n写真を選ぶことは、そのあとのレイアウトを半分決めることでもある。",
+   "fig": {
+    "cap": "横長と縦長で使える部分は違う。文字を置く静かな場所も残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">比率と、文字の置き場所</text><rect x=\"60\" y=\"90\" width=\"320\" height=\"180\" fill=\"#A9C6E8\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"60\" y=\"200\" width=\"320\" height=\"70\" fill=\"#7FA86A\"/><rect x=\"60\" y=\"90\" width=\"320\" height=\"180\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"190\" y=\"90\" width=\"60\" height=\"180\" fill=\"none\" stroke=\"#E8452C\" stroke-width=\"4\"/><circle cx=\"220\" cy=\"190\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"80\" y=\"104\" width=\"100\" height=\"60\" fill=\"none\" stroke=\"#1F4FD8\" stroke-width=\"3\"/><text x=\"130\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#1F4FD8\" text-anchor=\"middle\">文字の場所</text><text x=\"220\" y=\"296\" font-size=\"15\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"middle\">縦長に切ると、ここだけ</text><rect x=\"420\" y=\"96\" width=\"120\" height=\"52\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"128.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">横 16:9</text><rect x=\"420\" y=\"160\" width=\"120\" height=\"52\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"192.12\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">縦 9:16</text><rect x=\"420\" y=\"224\" width=\"120\" height=\"52\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"3\"/><text x=\"480\" y=\"255.76\" font-size=\"16\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">正方形 1:1</text></svg>"
+   }
+  },
+  {
+   "h": "何枚かを、ひと揃いに見せる",
+   "body": "最後は、写真を何枚も並べるときの話だ。\nWebのページや、まとめの画像で、写真を三枚、四枚と並べることがある。このとき、一枚一枚は良い写真なのに、並べるとまとまらないことがある。原因は、たいてい色と明るさのばらつきだ。一枚は朝の黄色い光、一枚は曇りの青っぽい光、一枚は暗い室内。並べると、別々の日の別々の話に見える。\n揃えるには、まず、明るさを合わせる。いちばん暗い一枚と、いちばん明るい一枚の差を縮める。次に、色の偏りを合わせる。黄色いものは少し青へ、青いものは少し黄色へ。最後に、コントラストと鮮やかさを近づける。写真の編集ソフトなら、一枚で作った設定を、ほかの写真にも写して使える。\nもう一つ、大きさの揃え方もある。顔の写真を並べるなら、顔の大きさと目の高さを揃える。並んだときに目の線が一本に通ると、それだけで整って見える。\n第5講で話した反復を、写真の上でもやっているわけだ。何枚あっても、ひと揃いに見えたとき、写真は一つのまとまった声で話し始める。",
+   "fig": {
+    "cap": "明るさ・色・顔の大きさと目の高さを揃えると、ひと揃いに見える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\" font-family=\"Noto Sans JP,sans-serif\"><rect width=\"600\" height=\"340\" fill=\"#F4EFE6\"/><text x=\"300\" y=\"46\" font-size=\"22\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">写真を揃える</text><text x=\"70\" y=\"100\" font-size=\"16\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">ばらばら</text><rect x=\"170\" y=\"72\" width=\"110\" height=\"64\" fill=\"#F2D27A\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"225\" cy=\"104\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"295\" y=\"72\" width=\"110\" height=\"64\" fill=\"#9DB3F0\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"350\" cy=\"118\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"420\" y=\"72\" width=\"110\" height=\"64\" fill=\"#555555\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"475\" cy=\"98\" r=\"26\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><text x=\"70\" y=\"214\" font-size=\"16\" font-weight=\"700\" fill=\"#E8452C\" text-anchor=\"start\">揃える</text><rect x=\"170\" y=\"186\" width=\"110\" height=\"64\" fill=\"#E9D9B8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"225\" cy=\"218\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"295\" y=\"186\" width=\"110\" height=\"64\" fill=\"#E9D9B8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"350\" cy=\"218\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><rect x=\"420\" y=\"186\" width=\"110\" height=\"64\" fill=\"#E9D9B8\" stroke=\"#141414\" stroke-width=\"2\"/><circle cx=\"475\" cy=\"218\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#141414\" stroke-width=\"2\"/><line x1=\"160\" y1=\"212\" x2=\"540\" y2=\"212\" stroke=\"#E8452C\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"350\" y=\"290\" font-size=\"17\" font-weight=\"700\" fill=\"#141414\" text-anchor=\"middle\">目の高さを一本の線に</text></svg>"
+   }
+  }
+ ],
+ "keys": [
+  "写真の主役は一つ。選ぶ順番は、表情や瞬間、主役の明快さ、画質。伝えたいことが写った一枚を選ぶ",
+  "トリミングは写真の見出し。寄るほど気持ち、引くほど状況。関節で切らず、視線の先に空間を残す",
+  "使う比率と文字の置き場所を考えて選ぶ。何枚か並べるときは明るさ・色・目の高さを揃える"
+ ],
+ "practice": {
+  "title": "一枚を三通りに切る",
+  "body": "最近の撮影素材から、出演者のリアクションが写った静止画を一枚選ぶ。それを、広く・中くらい・顔に寄せての三通りに切り、それぞれに一行の見出しをつける。次に、サムネイルの16対9の枠に入れ、文字を置く場所が残っているかを確かめる。関節で切れていないか、視線の先が詰まっていないかも見る。いちばん強い一枚を選び、理由を一文で書く。"
+ },
+ "books": [
+  {
+   "title": "The Photographer's Eye",
+   "who": "マイケル・フリーマン",
+   "why": "構図とトリミングで写真の意味がどう変わるかを、多くの作例で分解して見せてくれる"
+  },
+  {
+   "title": "なるほどデザイン",
+   "who": "筒井美希",
+   "why": "写真の切り方や置き方で、紙面やWebの印象が変わる様子を図解で学べる"
+  }
+ ],
+ "terms": [
+  {
+   "w": "トリミング",
+   "d": "写真の一部を切り取って、使う範囲を決めること。何を残し何を捨てるかで、写真の伝える意味が変わる。"
+  },
+  {
+   "w": "関節",
+   "d": "首、手首、ひじ、ひざなど、体の曲がり目。写真や映像では、ここでちょうど切ると不自然に見える。"
+  },
+  {
+   "w": "十六対九",
+   "d": "横と縦の長さの比。YouTubeの通常の動画やサムネイルは横長、ショート動画は縦長の比率になる。"
+  }
+ ]
+}
