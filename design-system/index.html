@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja" data-accent="yellow">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MAGAZINE — デザインシステム</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Noto+Sans+JP:wght@200;400;500;700;900&display=swap">
+<link rel="stylesheet" href="ds.css">
+<style>
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.sw button{border:1.5px solid var(--ink);padding:0;background:#fff;cursor:pointer;text-align:left;font:inherit;color:var(--ink)}
+.sw button i{display:block;height:44px;border-bottom:1.5px solid var(--ink)}
+.sw button span{display:block;padding:6px 8px;font:700 11px/1.4 var(--f-en);letter-spacing:.06em}
+.sw button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-1px}
+.base{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.base div{border:1px solid var(--ink);font:700 11px/1.5 var(--f-en);padding:44px 8px 6px;position:relative}
+.base div::before{content:"";position:absolute;left:0;right:0;top:0;height:38px;background:var(--c);border-bottom:1px solid var(--ink)}
+.sec{padding-top:64px}
+.sec>.sechead{margin-bottom:24px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.demo+.demo{margin-top:22px}
+.slidewrap{margin-top:16px;border:1.5px solid var(--ink);overflow:hidden;aspect-ratio:16/9;position:relative}
+.slidewrap .slide{transform-origin:0 0;position:absolute;left:0;top:0}
+.dont li{margin:6px 0;font-size:14px;line-height:1.8}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div class="in">
+    <div class="runhead"><span>SHOTA DESIGN SYSTEM</span><span>v1 · 2026</span><i></i></div>
+    <div class="kicker" style="margin-top:28px">ニュースと講義から生まれた、ぜんぶの成果物の型</div>
+    <div class="row" style="margin-top:6px"><h1 class="h-display">誌面</h1><span class="pill en" style="font-size:22px;font-weight:800">MAGAZINE</span></div>
+    <p class="lede">白い紙に黒いインク、差し色はページに1色だけ。太い見出しと細い罫線、英字の飾り数字。BRUTUSやPOPEYEのような雑誌の組み方で、ページ・資料・スライド・アプリの画面まで同じ顔にそろえます。</p>
+  </div>
+</header>
+
+<main class="in">
+<section class="sec">
+  <div class="sechead"><span>差し色は1ページ1色</span><span class="chip ac">01 COLOR</span></div>
+  <p class="body" style="margin-top:0">押すと、このページ全体の差し色が変わります。明るい7色が基本（ニュースの日替わりと同じ）。講義のように「本ごとに色を固定」したいときは赤と青を使い、上の文字は白にします。</p>
+  <div class="sw" id="sw"></div>
+  <div class="base">
+    <div style="--c:#FFFFFF">PAPER<br>#FFFFFF</div>
+    <div style="--c:#141414">INK<br>#141414</div>
+    <div style="--c:#555555">SUB<br>#555555</div>
+    <div style="--c:#999999">FAINT<br>#999999</div>
+    <div style="--c:#DCDCDC">RULE<br>#DCDCDC</div>
+    <div style="--c:#F4EFE6">CREAM<br>#F4EFE6</div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>和文 Noto Sans JP ／ 欧文・数字 Archivo</span><span class="chip ac">02 TYPE</span></div>
+  <div class="label sub">KICKER · 13px 700</div><div class="kicker">今日の特集</div>
+  <div class="label sub" style="margin-top:18px">DISPLAY · 40–64px 900</div><div class="h-display">表紙</div>
+  <div class="label sub" style="margin-top:18px">H1 · 28–44px 900</div><div class="h1">見出しは太く、短く</div>
+  <div class="label sub" style="margin-top:18px">H2 · 21–27px 900</div><div class="h2">節の見出しはこの大きさ</div>
+  <div class="label sub" style="margin-top:18px">EN BIG / OUTLINE</div><div class="en-big">Feature <span class="outline">01</span></div>
+  <div class="label sub" style="margin-top:18px">BODY · 15.5px / 行間2.05</div>
+  <p class="body dropcap" style="margin-top:4px">本文はゆったり組みます。行間は文字の2倍、字間は少しだけ空ける。読む人が急がなくていいように、余白はけちらない。大事な言葉には<span class="mark">蛍光ペンのような差し色の下線</span>を引きます。</p>
+  <p class="note">注釈・出典は12px、灰色。数字は <span class="num">1,234.5</span> のように欧文書体で桁をそろえます。</p>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>柱・ラベル・ボタン</span><span class="chip ac">03 PARTS</span></div>
+  <div class="runhead"><span>MORNING BRIEF</span><span>2026.12.22 TUE</span><i></i></div>
+  <div class="folio" style="margin-top:16px"><span>No.12</span><span>今日の特集</span><span>P.04</span></div>
+  <div class="row demo"><span class="chip">チップ</span><span class="chip ac">差し色チップ</span><span class="chip en">LABEL</span><span class="tag">NEW</span><span class="hash">経済</span></div>
+  <div class="row demo"><a class="btn" href="#">▶ 聞く</a><button class="btn line" aria-pressed="false" onclick="this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')!='true')">お気に入り</button><a class="btn ac" href="#">次の回へ</a><a class="btn sq" href="#">保存する</a></div>
+  <div class="tabs demo"><a class="on" href="#">すべて</a><a href="#">政治経済</a><a href="#">サッカー</a><a href="#">アート</a><a href="#">映画</a></div>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>箱は黒い線で囲む。影は使わず、ずらした差し色で</span><span class="chip ac">04 BOX</span></div>
+  <div class="box offset demo"><b>ずらし箱</b><div class="note" style="margin-top:4px">一番押してほしいところに1つだけ。音声プレイヤーの入口など。</div></div>
+  <div class="box tint demo" style="margin-top:34px"><span class="chip lb tilt">POINT</span><ol class="points" style="margin-top:6px"><li>差し色は1色だけ</li><li>線は黒、1〜2px</li><li>角は丸めない（丸はピルだけ）</li></ol></div>
+  <div class="panel demo"><div class="label">REVIEW</div><p style="margin-top:8px;font-size:14px">クリーム色の面は、おさらい・補足・解説の箱に。</p></div>
+  <div class="fill demo"><div class="h3">差し色でべた塗り</div><p style="margin-top:6px;font-size:14px">課題・まとめなど、章の終わりの一番大事な箱に。</p></div>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>図と数字</span><span class="chip ac">05 DATA</span></div>
+  <div class="fig"><span class="fl">FIG.1</span><div class="ft">数字は大きく、ラベルは小さく</div>
+    <div class="stats" style="margin-top:12px"><div><div class="v">38,412</div><div class="l">日経平均</div></div><div><div class="v up">+1.2%</div><div class="l">前日比</div></div><div><div class="v down">−0.4%</div><div class="l">ドル円</div></div></div>
+    <div class="bars" style="margin-top:16px">
+      <div class="hbar"><b>デザイン</b><span><i style="width:62%"></i>30講</span></div>
+      <div class="hbar hi"><b>映像</b><span><i style="width:74%"></i>36講</span></div>
+    </div>
+    <div class="fn">出典：見本の数字です</div></div>
+  <ul class="timeline demo"><li><b>10.29</b>家計簿アプリ</li><li><b>11.17</b>朝のニュース</li><li class="hi"><b>12.22</b>デザインシステム</li></ul>
+  <dl class="facts demo"><div><dt>いつ</dt><dd>毎朝 7:17</dd></div><div><dt>どこで</dt><dd>GitHub Pages</dd></div></dl>
+  <table class="tbl demo"><thead><tr><th>ITEM</th><th style="text-align:right">YEN</th></tr></thead><tbody><tr><td>食費</td><td class="n">42,300</td></tr><tr><td>美容院</td><td class="n">6,600</td></tr></tbody></table>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>目次</span><span class="chip ac">06 LIST</span></div>
+  <ol class="toc"><li><a href="#"><span class="no">01</span><span class="nm"><small>Headline</small>ヘッドライン</span><span class="note">3本</span></a></li><li><a href="#"><span class="no">02</span><span class="nm"><small>Feature</small>今日の特集</span><span class="note">3本</span></a></li></ol>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>入力</span><span class="chip ac">07 FORM</span></div>
+  <label class="field">金額<input class="input" inputmode="numeric" placeholder="1,200"></label>
+  <label class="check demo"><input type="checkbox">やった</label>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>スライド・画像は 1280×720 で同じ型</span><span class="chip ac">08 SLIDE</span></div>
+  <div class="slidewrap"><div class="slide ac">
+    <div class="runhead"><span>NAMIKI GOLF · 企画会議</span><span>2026.12</span><i></i></div>
+    <div class="kicker">第1部</div>
+    <div style="font:900 96px/1.2 var(--f-jp);letter-spacing:.06em;margin-top:8px">冬の企画、<br>3本</div>
+    <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:end"><span class="en-big outline" style="font-size:120px">01</span><span class="pill" style="font-size:22px;background:#fff">12月22日</span></div>
+  </div></div>
+</section>
+
+<section class="sec">
+  <div class="sechead"><span>やらないこと</span><span class="chip ac">09 DON'T</span></div>
+  <ul class="dont">
+    <li>グラデーション・ぼかした影・角丸カード（丸はピルとタグだけ）</li>
+    <li>差し色を2色以上使う（赤青の上げ下げ表示だけは例外）</li>
+    <li>絵文字のアイコン。アイコンは線のSVGか英字ラベルで</li>
+    <li>灰色の背景のページ。紙は白、面はクリームか淡い差し色</li>
+    <li>細すぎる本文（16px未満の長文、行間1.6未満）</li>
+  </ul>
+</section>
+<div class="foot">MAGAZINE v1 · 元デザイン：朝のニュース（news/）・毎日の講義（learn/）· ds.css をそのまま読み込めば使えます</div>
+</main>
+
+<script>
+var A=[['yellow','#FFE03A'],['pink','#FF9BBE'],['mint','#7FD8B6'],['orange','#FFA45C'],['sky','#8FCBF5'],['lilac','#C7B5FA'],['lime','#D2EC5E'],['red','#E8452C'],['blue','#1F4FD8']];
+var sw=document.getElementById('sw');
+A.forEach(function(a){var b=document.createElement('button');b.innerHTML='<i style="background:'+a[1]+'"></i><span>'+a[0].toUpperCase()+'<br>'+a[1]+'</span>';b.setAttribute('aria-pressed',a[0]=='yellow');b.onclick=function(){document.documentElement.dataset.accent=a[0];[].forEach.call(sw.children,function(c){c.setAttribute('aria-pressed',c===b)})};sw.appendChild(b)});
+function fit(){[].forEach.call(document.querySelectorAll('.slidewrap'),function(w){w.firstElementChild.style.transform='scale('+w.clientWidth/1280+')'})}
+addEventListener('resize',fit);fit();
+</script>
+</body>
+</html>
