@@ -2,7 +2,7 @@
 # Mac Studio を LINE見張りの「控え」にする（12/28）。
 # 使い方（Mac Studioのターミナルに1行貼る）:
 #   curl -fsSL https://raw.githubusercontent.com/mabusiize-coder/apps/<コミット>/tools/line_watch/install_studio.sh | bash -s <コミット>
-# 前もって、MacBookの ~/line_watch/config.json と names.json を
+# 前もって、MacBookの ~/line_watch/config.json・names.json・line_watch.py の3つを
 #   iCloud Drive の「line_watch_移し」フォルダ か Mac Studio の「ダウンロード」に置いておく（このスクリプトが ~/line_watch へ移す）。
 set -e
 REV="${1:?コミットを付けてください}"
@@ -18,11 +18,15 @@ for f in config.json names.json; do
   fi
   [ -f "$D/$f" ] || { echo "✗ $f が見つかりません（iCloud Driveの line_watch_移し か ダウンロード に置いてください）"; exit 1; }
 done
-rmdir "$ICL" 2>/dev/null || true
 
-# 2. 見張りの本体
-curl -fsSL "$SRC/line_watch.py" -o "$D/line_watch.py.new"
-mv -f "$D/line_watch.py.new" "$D/line_watch.py"
+# 2. 見張りの本体（MacBookと同じものを使う。iCloudに置いてあればそれ、なければこのリポジトリの版）
+if [ -f "$ICL/line_watch.py" ]; then mv -f "$ICL/line_watch.py" "$D/line_watch.py"
+elif [ -f "$HOME/Downloads/line_watch.py" ]; then mv -f "$HOME/Downloads/line_watch.py" "$D/line_watch.py"
+else curl -fsSL "$SRC/line_watch.py" -o "$D/line_watch.py.new" && mv -f "$D/line_watch.py.new" "$D/line_watch.py"
+fi
+grep -q -- "--backup" "$D/line_watch.py" || { echo "✗ line_watch.py が2台用の版ではありません。秘書に伝えてください"; exit 1; }
+
+rmdir "$ICL" 2>/dev/null || true
 
 # 3. python3（入っていないときにインストール画面を出さないよう、先に確かめる）
 PY=""
