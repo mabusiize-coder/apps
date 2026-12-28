@@ -182,10 +182,10 @@ var G={},JC={};  // G: curriculum/index、JC: 読み込んだ講のキャッシ�
 // 講と総復習を同じ形で扱う：{rv:true/false, id:回の番号}
 function path(rv,id){return rv?'reviews/'+('0'+id).slice(-2)+'.json':'lessons/'+('00'+id).slice(-3)+'.json';}
 function getL(rv,id){var k=(rv?'r':'n')+id;if(JC[k])return Promise.resolve(JC[k]);
-  return j(path(rv,id)).then(function(L){if(rv)L.book='review';JC[k]=L;return L;});}
+  return j(path(rv,id)).then(function(L){if(rv)L.book=L.book||'review';JC[k]=L;return L;});}
 function list(rv){return rv?G.REV.map(function(x){return{id:x.r,x:x};}):G.IDX.map(function(x){return{id:x.no,x:x};});}
 // 前後の回：講は同じ本の中で（デザイン→デザイン、映像→映像）。all=true なら通しの順
-function neighbors(rv,id,all){var a=list(rv);if(!rv&&!all){var me=G.IDX.filter(function(x){return x.no===id;})[0];if(me)a=a.filter(function(e){return e.x.book===me.book;});}
+function neighbors(rv,id,all){var a=list(rv);if(rv){var mr=G.REV.filter(function(x){return x.r===id;})[0];a=a.filter(function(e){return (e.x.book||'')===((mr&&mr.book)||'');});}if(!rv&&!all){var me=G.IDX.filter(function(x){return x.no===id;})[0];if(me)a=a.filter(function(e){return e.x.book===me.book;});}
   var i=a.findIndex(function(e){return e.id===id;});return{pv:i>0?a[i-1]:null,nx:i>=0&&i<a.length-1?a[i+1]:null};}
 
 Promise.all([j('curriculum.json'),j('lessons/index.json').catch(function(){return[];}),j('reviews/index.json').catch(function(){return[];})]).then(function(r){
@@ -214,8 +214,8 @@ function showMap(C,IDX,REV){
     d=IDX.filter(function(x){return x.book===b;}).length;
     h+='<div><b>'+esc(B.name)+'</b><span class="n en" style="color:var(--'+b+')">'+d+'</span><span class="en"> / '+tot+'</span><div class="bar"><i style="width:'+(d/tot*100)+'%;background:var(--'+b+')"></i></div></div>';});
   h+='</div>';
-  if(REV&&REV.length){h+='<div class="book"><h2><span class="chip" style="background:var(--review)">REVIEW</span>総復習</h2><div style="font-size:13px;color:var(--sub)">これまでの講を、要点だけまとめて聞き直す回</div><div class="ls">';
-    REV.forEach(function(x){h+='<a href="?r='+x.r+'"><i class="en">'+x.r+'</i><span>'+esc(x.title)+'</span><em>'+mmss(x.dur)+'</em></a>';});h+='</div></div>';}
+  if(REV&&REV.length){h+='<div class="book"><h2><span class="chip" style="background:var(--review)">REVIEW</span>総復習</h2><div style="font-size:13px;color:var(--sub)">これまでの講を、まとめて聞き直す回。「通しで聴く」は1冊を最初から最後まで、途中を聞いていなくても分かるようにまとめた回</div><div class="ls">';
+    REV.forEach(function(x){h+='<a href="?r='+x.r+'"><i class="en"'+(x.book?' style="color:var(--'+x.book+')"':'')+'>'+(x.book?C.books[x.book].en.slice(0,1):x.r)+'</i><span>'+esc(x.title)+'</span><em>'+mmss(x.dur)+'</em></a>';});h+='</div></div>';}
   ['design','video'].forEach(function(b){var B=C.books[b],part='';
     h+='<div class="book"><h2><span class="chip" style="background:var(--'+b+')">'+B.en+'</span>'+esc(B.name)+'</h2><div style="font-size:13px;color:var(--sub)">'+esc(B.sub)+'</div><div class="ls">';
     C.lessons.filter(function(x){return x.book===b;}).forEach(function(x){
@@ -255,7 +255,8 @@ function showLesson(L,auto){
   document.documentElement.style.setProperty('--bk','var(--'+L.book+')');
   document.title=(RV?'':'第'+L.n+'講 ')+L.title+'｜'+B.name;
   var h='<div class="cover"><div class="bkline"><span class="chip">'+B.en+'</span>'+esc(B.name)+(L.part?' ・ '+esc(L.part):'')+'</div>';
-  if(RV)h+='<div class="no">'+('0'+L.range[0]).slice(-2)+'–'+('0'+L.range[1]).slice(-2)+'<small>回</small></div>';
+  if(RV&&L.book!=='review')h+='<div class="no">'+L.range[1]+'<small>講 通し</small></div>';
+  else if(RV)h+='<div class="no">'+('0'+L.range[0]).slice(-2)+'–'+('0'+L.range[1]).slice(-2)+'<small>回</small></div>';
   else h+='<div class="no">'+('0'+L.n).slice(-2)+'<small>/ '+C.lessons.filter(function(x){return x.book===L.book;}).length+'</small></div>';
   if(L.kicker)h+='<div class="kicker">'+esc(L.kicker)+'</div>';
   h+='<h1 class="ttl">'+esc(L.title)+'</h1><div class="lede">'+paras(L.lead)+'</div>';
@@ -270,7 +271,7 @@ function showLesson(L,auto){
   L.sections.forEach(function(s,i){
     var sbk=C.books[s.book];
     h+='<section class="blk" id="s'+i+'" data-ch="'+esc(s.h)+'"'+(sbk?' style="--bk:var(--'+s.book+')"':'')+'><div class="bh en">'+(sbk&&s.n?sbk.en+' '+('0'+s.n).slice(-2)+'　<span style="font-family:var(--f-jp)">'+esc(sbk.name)+' 第'+s.n+'講「'+esc(s.title)+'」</span>':('0'+(i+1)).slice(-2))+'</div><h2>'+esc(s.h)+'</h2>';
-    var f=s.fig&&svg(s.fig.svg), body=paras(s.body), ps=body.split('</p>');
+    var f=s.fig&&svg(s.fig.svg), body=paras((s.part_intro?s.part_intro+'\n':'')+s.body), ps=body.split('</p>');
     // 図は最初の段落のあとに置く
     if(f){ps.splice(1,0,'<figure><div class="fg">'+f+'</div>'+(s.fig.cap?'<figcaption>'+esc(s.fig.cap)+'</figcaption>':'')+'</figure>');body=ps.join('</p>');}
     h+=body+(s.from?'<p><a href="?n='+s.from+'" style="font-weight:700;font-size:14px">この講を全部聞き直す →</a></p>':'')+'<a class="ask" href="#" data-ask-sec="'+i+'">この節についてClaudeに聞く</a></section>';});

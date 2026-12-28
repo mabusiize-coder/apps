@@ -13,10 +13,11 @@ import json, os, re, subprocess, sys, wave
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_lesson as ml
+ml.CHUNK = int(os.environ.get("REVIEW_CHUNK", ml.CHUNK))
 
 ROOT = ml.ROOT
 OUT = os.path.join(ROOT, "reviews")
-PACK = 700
+PACK = int(os.environ.get("REVIEW_PACK", 700))
 ml.MODELS[:] = [m for m in os.environ.get("GEMINI_TTS_MODELS",
                 "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts").split(",") if m]
 _gemini = ml.gemini
@@ -45,6 +46,8 @@ ml.gemini = gemini
 def script(d):
     cur = ml.CUR
     lo, hi = d["range"]
+    if d.get("book"):
+        return whole_book(d)
     ch = [{"title": "はじめに", "voice": "design",
            "text": f"毎日の講義、総復習。第{lo}回から第{hi}回まで。" + ml.raw(d["lead"])}]
     seen = set()
@@ -66,6 +69,26 @@ def script(d):
     t = "最後に、今日の課題です。" + ml.raw(p["title"]) + "。" + ml.raw(p["body"]) + "以上、総復習でした。"
     if nxt: t += f"次は、{cur['books'][nxt['book']]['name']}、第{nxt['n']}講、{nxt['title']}です。"
     ch.append({"title": "今日の課題", "voice": "design", "text": t})
+    return ch
+
+
+def whole_book(d):
+    """1冊を通しで聴く回（book を持つ復習）。声はその本の声だけ。部の頭では部の名前を読む"""
+    cur, b = ml.CUR, d["book"]
+    name = cur["books"][b]["name"]
+    ch = [{"title": "はじめに", "voice": b, "text": f"毎日の講義、{name}を通しで。" + ml.raw(d["lead"])}]
+    for s in d["sections"]:
+        body = ml.raw(s["body"])
+        head = f"第{s['n']}講。{ml.raw(s['title'])}。"
+        if s.get("part_intro"):
+            head = ml.raw(s["part_intro"]) + head
+        ch.append({"title": f"第{s['n']}講 {ml.raw(s['h'])}", "voice": b, "text": head + body})
+    nums = ["一つ目", "二つ目", "三つ目", "四つ目", "五つ目", "六つ目", "七つ目"]
+    ch.append({"title": "この本の要点", "voice": b, "text": "最後に、この本の要点です。" + "".join(
+        f"{nums[i] if i < 7 else ''}、{ml.raw(k).rstrip('。')}。" for i, k in enumerate(d["keys"]))})
+    p = d["practice"]
+    ch.append({"title": "課題", "voice": b, "text": "課題です。" + ml.raw(p["title"]) + "。" + ml.raw(p["body"]) +
+               f"以上、{name}を通しで聴く回でした。気になった講は、ページの目次から、その講だけ聞き直せます。"})
     return ch
 
 
@@ -109,7 +132,7 @@ def main(path):
     ip = os.path.join(OUT, "index.json")
     idx = json.load(open(ip, encoding="utf-8")) if os.path.exists(ip) else []
     idx = [x for x in idx if x["r"] != r] + [{"r": r, "range": d["range"], "title": d["title"],
-                                             "date": d.get("date", ""), "dur": round(pos)}]
+                                             "date": d.get("date", ""), "dur": round(pos), **({"book": d["book"]} if d.get("book") else {})}]
     json.dump(sorted(idx, key=lambda x: x["r"]), open(ip, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"ok 総復習{r}（第{d['range'][0]}〜{d['range'][1]}回） {pos/60:.1f}分")
 
